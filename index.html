@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BTEB Result & Re-scrutiny Portal | Diploma in Engineering</title>
+  <meta name="description" content="Official Diploma in Engineering Examination Result & Re-scrutiny verification portal for Bangladesh Technical Education Board (BTEB). Search by Roll Number or Institute.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient background glow -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <!-- Header -->
+  <header class="app-header" id="appHeader">
+    <div class="container header-inner">
+      <div class="header-top-bar">
+        <div class="brand-group">
+          <div class="brand-logo">
+            <svg class="bteb-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <div class="brand-title">BTEB Result Portal</div>
+            <div class="brand-subtitle">Bangladesh Technical Education Board • Diploma in Engineering</div>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <!-- Student Quick Profile Badge Button -->
+          <button class="student-profile-pill" id="btnOpenStudentProfileModal" title="Your Academic Profile (Click to change)">
+            <div class="profile-avatar-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="profile-info-text">
+              <span class="profile-tech-sem" id="headerProfileBadge">Select Profile</span>
+              <span class="profile-shift-badge" id="headerProfileShift">Shift</span>
+            </div>
+            <svg class="profile-edit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </button>
+
+          <div class="db-status-pill supabase" id="supabaseStatusBadge" title="Supabase Cloud PostgreSQL (beLovea) Active">
+            <span class="status-dot-emerald"></span>
+            <span class="status-pill-label">beLovea</span>
+          </div>
+          <div class="db-status-pill" id="dbStatusBadge" title="Official Database Synchronized">
+            <span class="status-dot"></span>
+            <span id="dbStatusText" class="status-pill-label">230,787 Records</span>
+          </div>
+          <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle dark/light theme" title="Toggle theme">
+            <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist">
+        <button class="nav-tab active" data-tab="single-search" id="tabSingleSearch">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Search Roll</span>
+        </button>
+        <button class="nav-tab" data-tab="calculator" id="tabCalculator">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
+          <span>CGPA Calculator</span>
+        </button>
+        <button class="nav-tab" data-tab="exam-routine" id="tabExamRoutine">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span>Exam Routine</span>
+        </button>
+        <button class="nav-tab" data-tab="class-routine" id="tabClassRoutine">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Class Routine</span>
+        </button>
+        <button class="nav-tab" data-tab="books" id="tabBooks">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Books & Syllabus</span>
+        </button>
+        <button class="nav-tab" data-tab="notices" id="tabNotices">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span>Notices</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container main-content">
+
+    <!-- =====================================================================
+         TAB: SINGLE ROLL SEARCH
+         ===================================================================== -->
+    <section class="tab-panel active" id="panelSingleSearch">
+      <div class="search-hero">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          <span>Official BTEB Diploma Results • 1st to 8th Semesters • 2010, 2016 & 2022 Regulations</span>
+        </div>
+        <h1 class="hero-title">
+          BTEB Diploma Semester Result & Marksheet Finder
+        </h1>
+        <p class="hero-subtitle">
+          Instant student result lookup for all semesters: Semester GPAs, Final CGPA, Referred Subjects, Institute details, and Re-scrutiny verification records.
+        </p>
+
+        <!-- Search Box -->
+        <form class="search-form-card" id="searchForm">
+          <div class="search-input-wrapper">
+            <div class="search-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+              </svg>
+            </div>
+            <input
+              type="text"
+              id="rollInput"
+              class="roll-search-input"
+              placeholder="Enter 6–Digit Roll Number (e.g. 700014, 500021, 200027)..."
+              maxlength="6"
+              inputmode="numeric"
+              autocomplete="off"
+              spellcheck="false"
+              required
+            >
+            <button type="button" class="clear-input-btn" id="clearRollBtn" aria-label="Clear input" style="display: none;">✕</button>
+          </div>
+          <button type="submit" class="search-submit-btn" id="searchSubmitBtn">
+            <span>Find Result</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </button>
+        </form>
+
+        <!-- Quick Demo Roll Chips -->
+        <div class="quick-chips-wrapper">
+          <span class="chips-label">Sample Student Rolls:</span>
+          <div class="chips-list" id="quickChips">
+            <button class="chip-btn" data-roll="700014">700014 (6 Semesters All GPAs)</button>
+            <button class="chip-btn" data-roll="500021">500021 (CGPA: 3.60 Graduate)</button>
+            <button class="chip-btn" data-roll="200027">200027 (2nd Sem GPA: 3.74)</button>
+            <button class="chip-btn" data-roll="300010">300010 (1st Sem GPA: 3.10)</button>
+            <button class="chip-btn" data-roll="200012">200012 (2nd Sem Ref + Scrutiny)</button>
+            <button class="chip-btn" data-roll="200013">200013 (1st Sem Ref Subjects)</button>
+            <button class="chip-btn" data-roll="234058">234058 (Faridpur Polytechnic)</button>
+            <button class="chip-btn" data-roll="686411">686411 (7th Sem Result)</button>
+          </div>
+        </div>
+
+        <!-- Search History / Recents -->
+        <div class="recent-searches-box" id="recentSearchesBox" style="display: none;">
+          <div class="recent-header">
+            <span>Recent Lookups:</span>
+            <button class="clear-history-btn" id="clearHistoryBtn">Clear History</button>
+          </div>
+          <div class="recent-chips" id="recentChipsList"></div>
+        </div>
+      </div>
+
+      <!-- Result Display Area -->
+      <div class="result-display-area" id="resultDisplayArea">
+        <div class="loading-state" id="loadingState" style="display: none;">
+          <div class="spinner-emerald"></div>
+          <div class="loading-text">Searching official examination records...</div>
+          <div class="loading-subtext">Scanning 230,787 BTEB semester results & re-scrutiny database</div>
+        </div>
+
+        <div class="empty-state-card" id="emptyState">
+          <div class="empty-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+              <polyline points="10 9 9 9 8 9"/>
+            </svg>
+          </div>
+          <h3>Ready to Search BTEB Diploma Results</h3>
+          <p>Enter any 6-digit polytechnic diploma roll number to retrieve official semester examination results, GPA breakdown, referred subjects, and re-scrutiny verification details.</p>
+        </div>
+
+        <div class="marksheet-wrapper" id="marksheetWrapper" style="display: none;">
+          <div class="marksheet-actions-bar">
+            <div class="action-bar-left">
+              <span class="verification-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <span>Official BTEB Verification Record</span>
+              </span>
+            </div>
+            <div class="action-bar-right">
+              <button class="action-btn secondary" id="btnCopyData">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <span>Copy Summary</span>
+              </button>
+              <button class="action-btn primary" id="btnPrintMarksheet">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                <span>Print / Save PDF</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="marksheet-card" id="marksheetCard">
+            <div class="marksheet-header">
+              <div class="marksheet-header-top">
+                <div class="marksheet-bteb-logo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                  </svg>
+                </div>
+                <div class="marksheet-header-text">
+                  <h2>BANGLADESH TECHNICAL EDUCATION BOARD</h2>
+                  <h3>Agargaon, Sher-E-Bangla Nagar, Dhaka-1207</h3>
+                  <div class="document-title">ACADEMIC TRANSCRIPT & SEMESTER EVALUATION</div>
+                  <div class="curriculum-title">DIPLOMA IN ENGINEERING EXAMINATION</div>
+                </div>
+                <div class="marksheet-qr-box" id="marksheetQrBox">
+                  <div class="qr-placeholder">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+                    </svg>
+                    <span>BTEB-VERIFIED</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="student-info-grid">
+              <div class="info-item">
+                <span class="info-label">Roll Number:</span>
+                <span class="info-value info-highlight" id="resRoll">000000</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Student Name:</span>
+                <span class="info-value" id="resName">Registered Candidate</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Technology / Dept:</span>
+                <span class="info-value" id="resTechnology">Diploma in Engineering</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Session / Regulation:</span>
+                <span class="info-value" id="resRegulation">2022 Regulation</span>
+              </div>
+              <div class="info-item full-width">
+                <span class="info-label">Institute Name:</span>
+                <div class="info-value" id="resInstituteWrapper">
+                  <span id="resInstitute">Polytechnic Institute</span>
+                  <button class="inst-browse-badge-btn" id="btnBrowseInstRolls" title="Browse all candidates from this institute">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    <span>Browse Institute</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="academic-summary-bar">
+              <div class="summary-kpi-item">
+                <span class="kpi-lbl">Overall Result Status</span>
+                <span class="kpi-val status-passed" id="resOverallStatus">PASSED</span>
+              </div>
+              <div class="summary-kpi-item">
+                <span class="kpi-lbl">Final CGPA (8 Semesters)</span>
+                <span class="kpi-val cgpa-highlight" id="resFinalCgpa">3.65</span>
+              </div>
+              <div class="summary-kpi-item">
+                <span class="kpi-lbl">Latest Semester</span>
+                <span class="kpi-val" id="resLatestSem">6th Semester</span>
+              </div>
+              <div class="summary-kpi-item">
+                <span class="kpi-lbl">Referred Subjects</span>
+                <span class="kpi-val ref-count-zero" id="resRefCount">None (0)</span>
+              </div>
+            </div>
+
+            <div class="semesters-breakdown-section">
+              <h4 class="section-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <span>Semester-wise Examination Performance Breakdown</span>
+              </h4>
+              <div class="semesters-grid" id="semestersGrid"></div>
+            </div>
+
+            <div class="referred-alert-box" id="referredAlertBox" style="display: none;">
+              <div class="alert-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              </div>
+              <div class="alert-content">
+                <div class="alert-title">Active Referred Subjects Pending</div>
+                <div class="alert-desc" id="referredAlertDesc">Student has failed subjects in previous semesters.</div>
+                <div class="referred-chips-list" id="referredChipsList"></div>
+              </div>
+            </div>
+
+            <div class="rescrutiny-card" id="rescrutinyCard" style="display: none;">
+              <div class="rescrutiny-header">
+                <div class="rescrutiny-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+                  <span>Re-Scrutiny Verification Record</span>
+                </div>
+                <span class="rescrutiny-session" id="rescrutinySession">2024 Examination</span>
+              </div>
+              <div class="rescrutiny-table-wrap">
+                <table class="rescrutiny-table">
+                  <thead>
+                    <tr>
+                      <th>Semester</th>
+                      <th>Subject Code</th>
+                      <th>Subject Name</th>
+                      <th>Previous Result</th>
+                      <th>Changed / Final Result</th>
+                    </tr>
+                  </thead>
+                  <tbody id="rescrutinyTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="marksheet-footer">
+              <div class="footer-note">
+                <strong>Disclaimer:</strong> This electronic academic evaluation transcript is computer-generated from official BTEB published result gazettes and re-scrutiny files. Bangladesh Technical Education Board reserves the right to correct any inadvertent error in the published results.
+              </div>
+              <div class="footer-signatures">
+                <div class="sig-block">
+                  <div class="sig-line">Prepared & Verified by</div>
+                  <div class="sig-title">BTEB Result Engine</div>
+                </div>
+                <div class="sig-block">
+                  <div class="sig-line">Controller of Examinations</div>
+                  <div class="sig-title">BTEB Dhaka</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="not-found-card" id="notFoundCard" style="display: none;">
+          <div class="not-found-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+          </div>
+          <h3>Roll <span id="notFoundRoll">000000</span> Not Found in Examination Database</h3>
+          <p id="notFoundMsg">This roll number was not found in the published semester result or re-scrutiny database.</p>
+          <div class="not-found-info-box">
+            <strong>Check the following:</strong>
+            <ul>
+              <li>Ensure the roll number is 6 digits (e.g. 700014, 500021, 200027).</li>
+              <li>The student's result may belong to another regulation or unindexed session.</li>
+            </ul>
+          </div>
+          <div class="suggestions-box" id="suggestionsBox" style="display: none;">
+            <span>Similar candidate rolls:</span>
+            <div class="suggestion-chips" id="suggestionChips"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB: CGPA CALCULATOR
+         ===================================================================== -->
+    <section class="tab-panel" id="panelCalculator">
+      <div class="calculator-container">
+        <div class="panel-header">
+          <h2>BTEB Diploma 8-Semester CGPA Calculator</h2>
+          <p>Calculate official cumulative grade point average based on BTEB 2016 and 2022 regulation weighting formulas.</p>
+        </div>
+
+        <div class="calc-regulation-card">
+          <div class="regulation-selector-group">
+            <span class="reg-label">Select Probidhan / Regulation:</span>
+            <div class="reg-btn-group">
+              <button class="reg-btn active" id="btnReg2022" data-reg="2022">2022 Regulation (5-5-5-10-15-20-25-15%)</button>
+              <button class="reg-btn" id="btnReg2016" data-reg="2016">2016 Regulation (5-5-5-10-15-15-25-20%)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-grid-wrapper">
+          <div class="sem-inputs-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+              <h3 style="font-size:1.15rem; font-weight:800; color:var(--text-primary);">Enter Semester GPAs (0.00 – 4.00)</h3>
+              <button class="clear-history-btn" id="btnResetCalc">Reset All</button>
+            </div>
+            
+            <div class="sem-inputs-grid" id="semInputsGrid">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+
+          <div class="calc-summary-card">
+            <div style="font-size:0.85rem; font-weight:800; color:#10b981; text-transform:uppercase; letter-spacing:0.05em;">Weighted Academic Standing</div>
+            <div class="calc-cgpa-display" id="calculatedCgpaDisplay">0.00</div>
+            <div class="calc-grade-label" id="calculatedGradeLabel">Incomplete / No Data</div>
+            <div class="calc-progress-bar-wrap">
+              <div class="calc-progress-bar-fill" id="calcProgressBar" style="width: 0%;"></div>
+            </div>
+
+            <div style="margin-top:1.5rem; border-top:1px solid var(--border-subtle); padding-top:1.25rem;">
+              <div style="font-size:0.85rem; font-weight:700; color:var(--text-primary); margin-bottom:0.6rem;">🎯 Target CGPA Planner</div>
+              <div style="display:flex; gap:0.5rem;">
+                <input type="number" id="targetCgpaInput" placeholder="Target CGPA (e.g. 3.75)" step="0.01" min="2.00" max="4.00" class="calc-gpa-input" style="flex:1;">
+                <button class="action-btn primary" id="btnPlanTarget" style="padding:0.6rem 1rem;">Calculate Target</button>
+              </div>
+              <div id="targetPlannerFeedback" style="font-size:0.8rem; color:var(--text-muted); margin-top:0.6rem; line-height:1.4;">
+                Enter your target final CGPA to see what average GPA you must achieve in upcoming semesters.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB: EXAM ROUTINE
+         ===================================================================== -->
+    <section class="tab-panel" id="panelExamRoutine">
+      <div class="calculator-container">
+        <div class="panel-header">
+          <h2>BTEB Diploma Exam Routine & Timetable</h2>
+          <p>Official Diploma in Engineering semester final exam routine with shift times and subject code search.</p>
+        </div>
+
+        <!-- Countdown Banner -->
+        <div class="exam-countdown-bar">
+          <div>
+            <div style="font-size:0.8rem; font-weight:800; color:#10b981; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:0.2rem;">Semester Final Examination 2026</div>
+            <h3 style="font-size:1.35rem; font-weight:800; color:var(--text-primary);">Diploma in Engineering Board Exams</h3>
+          </div>
+          <div class="countdown-timer-group">
+            <div class="timer-unit-box"><div class="timer-num" id="cdDays">00</div><div class="timer-lbl">Days</div></div>
+            <div class="timer-unit-box"><div class="timer-num" id="cdHours">10</div><div class="timer-lbl">Hours</div></div>
+            <div class="timer-unit-box"><div class="timer-num" id="cdMins">30</div><div class="timer-lbl">Mins</div></div>
+            <div class="timer-unit-box"><div class="timer-num" id="cdSecs">00</div><div class="timer-lbl">Secs</div></div>
+          </div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="routine-controls-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+            <div class="search-input-wrapper" style="flex:1; min-width:260px;">
+              <div class="search-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              </div>
+              <input type="text" id="examRoutineSearchInput" placeholder="Search by 5-digit subject code (e.g. 28551) or name..." class="calc-gpa-input" style="padding-left:3rem;">
+            </div>
+            <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+              <select id="examSemFilter" class="calc-gpa-input" style="width:auto; padding:0.6rem 1rem;">
+                <option value="all">All Semesters</option>
+                <option value="1st">1st Semester</option>
+                <option value="2nd">2nd Semester</option>
+                <option value="3rd">3rd Semester</option>
+                <option value="4th">4th Semester</option>
+                <option value="5th">5th Semester</option>
+                <option value="6th">6th Semester</option>
+                <option value="7th">7th Semester</option>
+                <option value="8th">8th Semester</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Department Pills -->
+          <div class="pills-scroll-wrap" id="examDeptPillsWrap">
+            <button class="filter-pill-btn active" data-dept="all">All Departments</button>
+            <button class="filter-pill-btn" data-dept="computer">Computer (CST)</button>
+            <button class="filter-pill-btn" data-dept="civil">Civil (CT)</button>
+            <button class="filter-pill-btn" data-dept="electrical">Electrical (ET)</button>
+            <button class="filter-pill-btn" data-dept="mechanical">Mechanical (MT)</button>
+            <button class="filter-pill-btn" data-dept="electronics">Electronics (ENT)</button>
+            <button class="filter-pill-btn" data-dept="mechatronics">Mechatronics (MCT)</button>
+            <button class="filter-pill-btn" data-dept="food">Food (FT)</button>
+            <button class="filter-pill-btn" data-dept="rac">RAC</button>
+            <button class="filter-pill-btn" data-dept="architecture">Architecture</button>
+            <button class="filter-pill-btn" data-dept="common">Common Subjects</button>
+          </div>
+        </div>
+
+        <!-- Schedule Cards List -->
+        <div class="exam-schedule-grid" id="examScheduleGrid">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB: CLASS ROUTINE
+         ===================================================================== -->
+    <section class="tab-panel" id="panelClassRoutine">
+      <div class="calculator-container">
+        <div class="panel-header">
+          <h2>Polytechnic Class Routine & Timetable</h2>
+          <p>Weekly period timetable, teacher short codes, lab rooms, and group schedules for Chapainawabganj Polytechnic Institute.</p>
+        </div>
+
+        <div class="routine-controls-card class-routine-controls">
+          <div class="class-controls-header">
+            <div class="class-group-selector-wrap">
+              <label for="classGroupSelect" class="control-label">Select Technology & Group:</label>
+              <select id="classGroupSelect" class="calc-gpa-input group-select-input">
+                <option value="CST 7/2">Computer 7th Sem (Group 2)</option>
+                <option value="CST 7/1">Computer 7th Sem (Group 1)</option>
+                <option value="ET 5/1">Electrical 5th Sem (Group 1)</option>
+                <option value="CT 3/1">Civil 3rd Sem (Group 1)</option>
+                <option value="MT 5/2">Mechanical 5th Sem (Group 2)</option>
+                <option value="ENT 3/2">Electronics 3rd Sem (Group 2)</option>
+              </select>
+            </div>
+            <button type="button" class="action-btn primary btn-print-routine" id="btnPrintClassRoutine" onclick="window.print()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              <span>Print Timetable</span>
+            </button>
+          </div>
+
+          <div class="pills-scroll-wrap class-day-pills-wrap" id="classDayPillsWrap">
+            <button class="filter-pill-btn active" data-day="Sunday">Sunday</button>
+            <button class="filter-pill-btn" data-day="Monday">Monday</button>
+            <button class="filter-pill-btn" data-day="Tuesday">Tuesday</button>
+            <button class="filter-pill-btn" data-day="Wednesday">Wednesday</button>
+            <button class="filter-pill-btn" data-day="Thursday">Thursday</button>
+            <button class="filter-pill-btn" data-day="all">All Days</button>
+          </div>
+        </div>
+
+        <!-- Class Routine Grid -->
+        <div class="class-routine-grid" id="classRoutineGrid">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB: BOOKS & SYLLABUS
+         ===================================================================== -->
+    <section class="tab-panel" id="panelBooks">
+      <div class="calculator-container">
+        <div class="panel-header">
+          <h2>Official Textbook & Syllabus Catalog</h2>
+          <p>Curriculum reference textbooks, course codes, theory/practical credit hours, and total marks across all semesters.</p>
+        </div>
+
+        <div class="routine-controls-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+            <div class="search-input-wrapper" style="flex:1; min-width:260px;">
+              <div class="search-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              </div>
+              <input type="text" id="booksSearchInput" placeholder="Search book by code (e.g. 25931) or subject name..." class="calc-gpa-input" style="padding-left:3rem;">
+            </div>
+            <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+              <select id="booksDeptFilter" class="calc-gpa-input" style="width:auto; padding:0.6rem 1rem;">
+                <option value="all">All Departments</option>
+                <option value="Computer">Computer (CST)</option>
+                <option value="Civil">Civil (CT)</option>
+                <option value="Electrical">Electrical (ET)</option>
+                <option value="Mechanical">Mechanical (MT)</option>
+                <option value="Electronics">Electronics (ENT)</option>
+                <option value="Mechatronics">Mechatronics (MCT)</option>
+                <option value="Food">Food (FT)</option>
+                <option value="RAC">RAC</option>
+              </select>
+              <select id="booksSemFilter" class="calc-gpa-input" style="width:auto; padding:0.6rem 1rem;">
+                <option value="all">All Semesters</option>
+                <option value="1st">1st Semester</option>
+                <option value="2nd">2nd Semester</option>
+                <option value="3rd">3rd Semester</option>
+                <option value="4th">4th Semester</option>
+                <option value="5th">5th Semester</option>
+                <option value="6th">6th Semester</option>
+                <option value="7th">7th Semester</option>
+                <option value="8th">8th Semester</option>
+              </select>
+              <button type="button" class="clear-history-btn" id="btnResetBooksFilter" style="padding:0.6rem 1rem; cursor:pointer;" onclick="resetBooksFilters()">Reset Filters</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Books Grid -->
+        <div class="books-catalog-grid" id="booksCatalogGrid">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB: NOTICE BOARD
+         ===================================================================== -->
+    <section class="tab-panel" id="panelNotices">
+      <div class="calculator-container">
+        <div class="panel-header">
+          <h2>Official Notice Board & Circulars</h2>
+          <p>Latest announcements, examination schedules, form fillup circulars, and academic notifications from BTEB & Campus.</p>
+        </div>
+
+        <div class="routine-controls-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+            <div class="pills-scroll-wrap" id="noticeCategoryPillsWrap">
+              <button class="filter-pill-btn active" data-cat="all">All Notices</button>
+              <button class="filter-pill-btn" data-cat="exam">Exam & Routine</button>
+              <button class="filter-pill-btn" data-cat="urgent">Urgent</button>
+              <button class="filter-pill-btn" data-cat="registration">Registration / Form Fillup</button>
+              <button class="filter-pill-btn" data-cat="academic">Academic Calendar</button>
+            </div>
+            <div class="search-input-wrapper" style="width:260px;">
+              <input type="text" id="noticeSearchInput" placeholder="Search notices..." class="calc-gpa-input">
+            </div>
+          </div>
+        </div>
+
+        <!-- Notices Masonry -->
+        <div class="notices-masonry" id="noticesGrid">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <div class="footer-title">BTEB Result & Verification Portal</div>
+        <p class="footer-text">
+          Official academic result & transcript portal for Bangladesh Technical Education Board (BTEB).
+        </p>
+      </div>
+      <div class="footer-col text-right">
+        <div class="footer-meta">
+          <span>Official Evaluation: Examination Controller Office, BTEB Dhaka</span>
+          <span>Published by Office of the Controller of Examinations, BTEB Dhaka</span>
+          <div style="margin-top: 0.5rem;">
+            <a href="/admin" style="color: #10b981; text-decoration: none; font-size: 0.8rem; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>Administrator Secure Control Center →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODERN STUDENT PROFILE / ONBOARDING LOGIN MODAL
+       ===================================================================== -->
+  <div class="modal-backdrop" id="studentProfileModal" style="display: none;">
+    <div class="modal-card modern-profile-modal-card">
+      <div class="modern-modal-header">
+        <div class="modal-header-badge">
+          <span class="pulse-dot"></span>
+          <span>ACADEMIC ONBOARDING</span>
+        </div>
+        <button class="modern-modal-close" id="btnCloseStudentProfileModal" style="display:none;" title="Close">✕</button>
+        <h2 class="modern-modal-title">Personalize Your Student Portal</h2>
+        <p class="modern-modal-subtitle">Select your technology, semester & shift to instantly customize your routines, books, and syllabus.</p>
+      </div>
+
+      <form id="studentProfileForm" class="modern-profile-form">
+        
+        <!-- STEP 1: TECHNOLOGY SELECTOR -->
+        <div class="modern-form-section">
+          <div class="section-label-row">
+            <span class="step-num">1</span>
+            <label class="section-label">Select Your Technology / Department</label>
+            <span class="selected-indicator-text" id="selectedTechLabel">Computer (CST)</span>
+          </div>
+
+          <div class="tech-card-grid" id="techCardsWrap">
+            <div class="modern-tech-card active" data-tech="Computer" data-short="CST">
+              <div class="tech-card-top">
+                <span class="tech-code-badge">CST</span>
+                <span class="tech-check-icon">✓</span>
+              </div>
+              <div class="tech-name">Computer Technology</div>
+            </div>
+
+            <div class="modern-tech-card" data-tech="Civil" data-short="CT">
+              <div class="tech-card-top">
+                <span class="tech-code-badge">CT</span>
+                <span class="tech-check-icon">✓</span>
+              </div>
+              <div class="tech-name">Civil Technology</div>
+            </div>
+
+            <div class="modern-tech-card" data-tech="Electrical" data-short="ET">
+              <div class="tech-card-top">
+                <span class="tech-code-badge">ET</span>
+                <span class="tech-check-icon">✓</span>
+              </div>
+              <div class="tech-name">Electrical Technology</div>
+            </div>
+
+            <div class="modern-tech-card" data-tech="Mechanical" data-short="MT">
+              <div class="tech-card-top">
+                <span class="tech-code-badge">MT</span>
+                <span class="tech-check-icon">✓</span>
+              </div>
+              <div class="tech-name">Mechanical Technology</div>
+            </div>
+
+            <div class="modern-tech-card" data-tech="Electronics" data-short="ENT">
+              <div class="tech-card-top">
+                <span class="tech-code-badge">ENT</span>
+                <span class="tech-check-icon">✓</span>
+              </div>
+              <div class="tech-name">Electronics Technology</div>
+            </div>
+
+            <div class="modern-tech-card" data-tech="Mechatronics" data-short="MCT">
+              <div class="tech-card-top">
+                <span class="tech-code-badge">MCT</span>
+                <span class="tech-check-icon">✓</span>
+              </div>
+              <div class="tech-name">Mechatronics Technology</div>
+            </div>
+
+            <div class="modern-tech-card" data-tech="Food" data-short="FT">
+              <div class="tech-card-top">
+                <span class="tech-code-badge">FT</span>
+                <span class="tech-check-icon">✓</span>
+              </div>
+              <div class="tech-name">Food Technology</div>
+            </div>
+
+            <div class="modern-tech-card" data-tech="RAC" data-short="RAC">
+              <div class="tech-card-top">
+                <span class="tech-code-badge">RAC</span>
+                <span class="tech-check-icon">✓</span>
+              </div>
+              <div class="tech-name">RAC Technology</div>
+            </div>
+
+            <div class="modern-tech-card" data-tech="Architecture" data-short="ARCH">
+              <div class="tech-card-top">
+                <span class="tech-code-badge">ARCH</span>
+                <span class="tech-check-icon">✓</span>
+              </div>
+              <div class="tech-name">Architecture Tech</div>
+            </div>
+          </div>
+          <!-- Hidden input for form submission -->
+          <input type="hidden" id="profSelectTech" value="Computer">
+        </div>
+
+        <!-- STEP 2: SEMESTER SELECTOR -->
+        <div class="modern-form-section">
+          <div class="section-label-row">
+            <span class="step-num">2</span>
+            <label class="section-label">Select Current Semester</label>
+            <span class="selected-indicator-text" id="selectedSemLabel">5th Semester</span>
+          </div>
+
+          <div class="sem-pills-grid" id="semPillsWrap">
+            <button type="button" class="modern-sem-pill" data-sem="1st">1st</button>
+            <button type="button" class="modern-sem-pill" data-sem="2nd">2nd</button>
+            <button type="button" class="modern-sem-pill" data-sem="3rd">3rd</button>
+            <button type="button" class="modern-sem-pill" data-sem="4th">4th</button>
+            <button type="button" class="modern-sem-pill active" data-sem="5th">5th</button>
+            <button type="button" class="modern-sem-pill" data-sem="6th">6th</button>
+            <button type="button" class="modern-sem-pill" data-sem="7th">7th</button>
+            <button type="button" class="modern-sem-pill" data-sem="8th">8th</button>
+          </div>
+          <input type="hidden" id="profSelectSem" value="5th">
+        </div>
+
+        <!-- STEP 3: SHIFT SELECTOR -->
+        <div class="modern-form-section">
+          <div class="section-label-row">
+            <span class="step-num">3</span>
+            <label class="section-label">Select Academic Shift</label>
+            <span class="selected-indicator-text" id="selectedShiftLabel">1st Shift (Morning)</span>
+          </div>
+
+          <div class="shift-cards-row" id="shiftCardsWrap">
+            <div class="modern-shift-card active" data-shift="1st Shift (Morning)">
+              <div class="shift-icon-box">🌅</div>
+              <div class="shift-info">
+                <div class="shift-title">1st Shift (Morning)</div>
+                <div class="shift-time">10:00 AM • Morning Session</div>
+              </div>
+              <div class="shift-radio-circle"></div>
+            </div>
+
+            <div class="modern-shift-card" data-shift="2nd Shift (Afternoon)">
+              <div class="shift-icon-box">🌇</div>
+              <div class="shift-info">
+                <div class="shift-title">2nd Shift (Afternoon)</div>
+                <div class="shift-time">02:00 PM • Afternoon Session</div>
+              </div>
+              <div class="shift-radio-circle"></div>
+            </div>
+          </div>
+          <input type="hidden" id="profSelectShift" value="1st Shift (Morning)">
+        </div>
+
+        <!-- LIVE SUMMARY BANNER -->
+        <div class="profile-live-summary-bar">
+          <div class="summary-left">
+            <span class="summary-pill-label">CONFIGURED PROFILE:</span>
+            <div class="summary-chips-wrap">
+              <span class="summary-chip" id="summaryChipTech">Computer (CST)</span>
+              <span class="summary-chip" id="summaryChipSem">5th Semester</span>
+              <span class="summary-chip" id="summaryChipShift">1st Shift (Morning)</span>
+            </div>
+          </div>
+          <div class="summary-cookie-hint">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>Saved in 365-day Cookie</span>
+          </div>
+        </div>
+
+        <!-- ACTION BUTTON -->
+        <div class="modal-actions" style="margin-top:0.5rem;">
+          <button type="submit" class="btn-modern-onboard" id="btnSaveStudentProfile">
+            <span>Save Profile & Enter Portal</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- NOTICE VIEW MODAL -->
+  <div class="modal-backdrop" id="noticeDetailModal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="btnCloseNoticeModal">✕</button>
+      <div id="noticeModalCategory" class="notice-cat-badge exam">Exam Notice</div>
+      <h3 id="noticeModalTitle" style="font-size:1.35rem; font-weight:800; color:var(--text-primary); line-height:1.3;">Notice Title</h3>
+      <div style="font-size:0.8rem; color:var(--text-muted);" id="noticeModalDate">Published: August 15, 2026</div>
+      <div id="noticeModalBody" style="font-size:0.92rem; color:var(--text-secondary); line-height:1.6; border-top:1px solid var(--border-card); padding-top:1rem; white-space:pre-line;">
+        Notice description content...
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1rem;">
+        <button class="btn-primary" id="btnDismissNoticeModal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
