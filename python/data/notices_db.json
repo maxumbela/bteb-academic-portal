@@ -1,0 +1,37 @@
+[
+  {
+    "title": "BTEB Diploma in Engineering Semester Final Exam Schedule 2026",
+    "category": "Exam",
+    "description": "All 1st, 3rd, 5th, and 7th semester students of Diploma in Engineering are hereby notified that the semester final examinations will commence from the announced date. Admit cards can be collected from the respective department office.",
+    "is_pinned": true,
+    "published_date": "2026-08-10T10:00:00Z"
+  },
+  {
+    "title": "7th Semester Midterm & Practical Evaluation Schedule",
+    "category": "Exam",
+    "description": "Midterm theory and practical sessional evaluation for CST, Civil, Electrical, and Mechanical departments will be held during regular class periods next week. 100% attendance is mandatory.",
+    "is_pinned": true,
+    "published_date": "2026-08-08T09:00:00Z"
+  },
+  {
+    "title": "Urgent: Industrial Training & Internship Project Submission for 8th Semester",
+    "category": "Urgent",
+    "description": "8th semester graduating students must submit their 3-month industrial attachment logbook, company evaluation certificate, and final thesis presentation slides to their supervisor by Thursday, 4:00 PM.",
+    "is_pinned": false,
+    "published_date": "2026-08-05T14:30:00Z"
+  },
+  {
+    "title": "Semester Registration & Online Form Fillup Notice (Probidhan 2022 & 2016)",
+    "category": "Registration",
+    "description": "Online examination form fillup and semester fees payment portal is now open. Irregular and backlog candidate fees must be cleared through online banking / Sonali e-Sheba before the deadline.",
+    "is_pinned": false,
+    "published_date": "2026-08-01T11:00:00Z"
+  },
+  {
+    "title": "BTEB Academic Calendar & Holiday Schedule 2026",
+    "category": "Academic",
+    "description": "Official notification regarding class schedules, academic break, summer vacation, and tentative publication of semester results by the Controller of Examinations, Dhaka.",
+    "is_pinned": false,
+    "published_date": "2026-07-28T08:30:00Z"
+  }
+]

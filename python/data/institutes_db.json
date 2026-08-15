@@ -1,0 +1,8571 @@
+[
+  {
+    "code": "37076",
+    "name": "A K M Hemayet Uddin Institute of Science and Technology",
+    "district": "Pirojpur",
+    "full_name": "37076 - A K M Hemayet Uddin Institute of Science and Technology, Pirojpur",
+    "total_rolls": 8,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 3
+    }
+  },
+  {
+    "code": "70302",
+    "name": "A.K Khan UCEP Non-Govt. Polytechnic Institute",
+    "district": "Chattogram",
+    "full_name": "70302 - A.K Khan UCEP Non-Govt. Polytechnic Institute, Chattogram",
+    "total_rolls": 132,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 48,
+      "2025": 84
+    }
+  },
+  {
+    "code": "13157",
+    "name": "ALFAH Polytechnic Institute",
+    "district": "Dinajpur",
+    "full_name": "13157 - ALFAH Polytechnic Institute, Dinajpur",
+    "total_rolls": 4,
+    "semesters_present": [
+      "1st"
+    ],
+    "sessions": {
+      "2025": 4
+    }
+  },
+  {
+    "code": "13268",
+    "name": "APOLO POLYTECHNIC ENGINEERING INSTITUTE",
+    "district": "Dinajpur",
+    "full_name": "13268 - APOLO POLYTECHNIC ENGINEERING INSTITUTE, Dinajpur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "64101",
+    "name": "Abdul Hai Bhuiyan Polytechnic Institute",
+    "district": "Brahmanbaria",
+    "full_name": "64101 - Abdul Hai Bhuiyan Polytechnic Institute, Brahmanbaria",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "65241",
+    "name": "Abdul Khaleq Polytechnic Institute",
+    "district": "Cumilla",
+    "full_name": "65241 - Abdul Khaleq Polytechnic Institute, Cumilla",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 5
+    }
+  },
+  {
+    "code": "70354",
+    "name": "Adhunagar Polytechnic Institute",
+    "district": "Chattogram",
+    "full_name": "70354 - Adhunagar Polytechnic Institute, Chattogram",
+    "total_rolls": 17,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 10
+    }
+  },
+  {
+    "code": "13274",
+    "name": "Advocate Md. Hamidul Islam Technical & Engineering Institute",
+    "district": "Dinajpur",
+    "full_name": "13274 - Advocate Md. Hamidul Islam Technical & Engineering Institute, Dinajpur",
+    "total_rolls": 10,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 5
+    }
+  },
+  {
+    "code": "50158",
+    "name": "Aeronautical Institute of Bangladesh (AIB)",
+    "district": "Dhaka",
+    "full_name": "50158 - Aeronautical Institute of Bangladesh (AIB), Dhaka",
+    "total_rolls": 8,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 3
+    }
+  },
+  {
+    "code": "55220",
+    "name": "Afroza Farid Polytechnic Institute (AFPI)",
+    "district": "Jamalpur",
+    "full_name": "55220 - Afroza Farid Polytechnic Institute (AFPI), Jamalpur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "13278",
+    "name": "Aheda Kafil Technical Institute (Akti)",
+    "district": "Dinajpur",
+    "full_name": "13278 - Aheda Kafil Technical Institute (Akti), Dinajpur",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "50528",
+    "name": "Ahsanullah Institute of Technical and Vocational Education and Training",
+    "district": "Dhaka",
+    "full_name": "50528 - Ahsanullah Institute of Technical and Vocational Education and Training, Dhaka",
+    "total_rolls": 302,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 136,
+      "2025": 166
+    }
+  },
+  {
+    "code": "33176",
+    "name": "Akij Engineering Institute",
+    "district": "Jashore",
+    "full_name": "33176 - Akij Engineering Institute, Jashore",
+    "total_rolls": 25,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 4,
+      "2025": 21
+    }
+  },
+  {
+    "code": "65232",
+    "name": "Alhaj Ayesha Khatun Polytechnic Institute",
+    "district": "Cumilla",
+    "full_name": "65232 - Alhaj Ayesha Khatun Polytechnic Institute, Cumilla",
+    "total_rolls": 54,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "sessions": {
+      "2024": 34,
+      "2025": 20
+    }
+  },
+  {
+    "code": "50070",
+    "name": "Alhaj Mockbul Hossain Degree College",
+    "district": "Dhaka",
+    "full_name": "50070 - Alhaj Mockbul Hossain Degree College, Dhaka",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 3
+    }
+  },
+  {
+    "code": "50456",
+    "name": "Amda Institute Of Engineering And Technology",
+    "district": "Dhaka",
+    "full_name": "50456 - Amda Institute Of Engineering And Technology, Dhaka",
+    "total_rolls": 24,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 17
+    }
+  },
+  {
+    "code": "50604",
+    "name": "Anjuman Mokhlesur Rahman Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50604 - Anjuman Mokhlesur Rahman Polytechnic Institute, Dhaka",
+    "total_rolls": 32,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 13,
+      "2025": 19
+    }
+  },
+  {
+    "code": "13212",
+    "name": "Anowara Polytechnic Institute",
+    "district": "Dinajpur",
+    "full_name": "13212 - Anowara Polytechnic Institute, Dinajpur",
+    "total_rolls": 80,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 29,
+      "2025": 51
+    }
+  },
+  {
+    "code": "13119",
+    "name": "Aptouch Polytechnic Institute",
+    "district": "Dinajpur",
+    "full_name": "13119 - Aptouch Polytechnic Institute, Dinajpur",
+    "total_rolls": 206,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 106,
+      "2025": 100
+    }
+  },
+  {
+    "code": "18144",
+    "name": "Arif Rabbi Polytechnic Institute",
+    "district": "Gaibandha",
+    "full_name": "18144 - Arif Rabbi Polytechnic Institute, Gaibandha",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 1
+    }
+  },
+  {
+    "code": "70361",
+    "name": "Ashab Siraj Polytechnic Institute",
+    "district": "Chattogram",
+    "full_name": "70361 - Ashab Siraj Polytechnic Institute, Chattogram",
+    "total_rolls": 24,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 19
+    }
+  },
+  {
+    "code": "50780",
+    "name": "Ashulia Private Institute of Science and Technology",
+    "district": "Dhaka",
+    "full_name": "50780 - Ashulia Private Institute of Science and Technology, Dhaka",
+    "total_rolls": 11,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 11
+    }
+  },
+  {
+    "code": "45066",
+    "name": "Asian Private Engineering Institute of Technology",
+    "district": "Gopalganj",
+    "full_name": "45066 - Asian Private Engineering Institute of Technology, Gopalganj",
+    "total_rolls": 2,
+    "semesters_present": [
+      "4th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2
+    }
+  },
+  {
+    "code": "501042",
+    "name": "Axis Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "501042 - Axis Polytechnic Institute, Dhaka",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "59072",
+    "name": "Ayub-Hena Polytechnic Institute",
+    "district": "Kishoreganj",
+    "full_name": "59072 - Ayub-Hena Polytechnic Institute, Kishoreganj",
+    "total_rolls": 55,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 20,
+      "2025": 35
+    }
+  },
+  {
+    "code": "33021",
+    "name": "BCMC College of Engineering & Technology",
+    "district": "Jashore",
+    "full_name": "33021 - BCMC College of Engineering & Technology, Jashore",
+    "total_rolls": 55,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 23,
+      "2025": 32
+    }
+  },
+  {
+    "code": "53098",
+    "name": "BGIFT Institute of Science and Technology (BIST)",
+    "district": "Gazipur",
+    "full_name": "53098 - BGIFT Institute of Science and Technology (BIST), Gazipur",
+    "total_rolls": 83,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 25,
+      "2025": 58
+    }
+  },
+  {
+    "code": "51069",
+    "name": "Bace Institute of Science And Technology",
+    "district": "Narayanganj",
+    "full_name": "51069 - Bace Institute of Science And Technology, Narayanganj",
+    "total_rolls": 22,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 14
+    }
+  },
+  {
+    "code": "70360",
+    "name": "Badarshah Institute of Science & Technology",
+    "district": "Chattogram",
+    "full_name": "70360 - Badarshah Institute of Science & Technology, Chattogram",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "64041",
+    "name": "Badiul Alam Science and Technology Institute",
+    "district": "Brahmanbaria",
+    "full_name": "64041 - Badiul Alam Science and Technology Institute, Brahmanbaria",
+    "total_rolls": 13,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 12
+    }
+  },
+  {
+    "code": "23243",
+    "name": "Bagmara Polytechnic Institute",
+    "district": "Rajshahi",
+    "full_name": "23243 - Bagmara Polytechnic Institute, Rajshahi",
+    "total_rolls": 2,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "5th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 1
+    }
+  },
+  {
+    "code": "51100",
+    "name": "Bahaul Huq NPI Institute of Science & Technology (BNIST)",
+    "district": "Narayanganj",
+    "full_name": "51100 - Bahaul Huq NPI Institute of Science & Technology (BNIST), Narayanganj",
+    "total_rolls": 64,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 32,
+      "2025": 32
+    }
+  },
+  {
+    "code": "",
+    "name": "Baily Bridge Agriculture And Polytechnic Institute",
+    "district": "Rangpur",
+    "full_name": "Baily Bridge Agriculture And Polytechnic Institute, Rangpur",
+    "total_rolls": 1,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 1
+    }
+  },
+  {
+    "code": "64047",
+    "name": "Bancharampur Polytechnic Institute",
+    "district": "Brahmanbaria",
+    "full_name": "64047 - Bancharampur Polytechnic Institute, Brahmanbaria",
+    "total_rolls": 12,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 5
+    }
+  },
+  {
+    "code": "53121",
+    "name": "Banga-Dharitree Textile Engineering Institute",
+    "district": "Gazipur",
+    "full_name": "53121 - Banga-Dharitree Textile Engineering Institute, Gazipur",
+    "total_rolls": 9,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 6
+    }
+  },
+  {
+    "code": "65056",
+    "name": "Bangladesh  Survey Institute",
+    "district": "Cumilla",
+    "full_name": "65056 - Bangladesh  Survey Institute, Cumilla",
+    "total_rolls": 171,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 171
+    }
+  },
+  {
+    "code": "20092",
+    "name": "Bangladesh Institute Of Information Technology",
+    "district": "Bogura",
+    "full_name": "20092 - Bangladesh Institute Of Information Technology, Bogura",
+    "total_rolls": 125,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 38,
+      "2025": 87
+    }
+  },
+  {
+    "code": "50003",
+    "name": "Bangladesh Institute of Glass & Ceramics",
+    "district": "Dhaka",
+    "full_name": "50003 - Bangladesh Institute of Glass & Ceramics, Dhaka",
+    "total_rolls": 152,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 44,
+      "2025": 108
+    }
+  },
+  {
+    "code": "51020",
+    "name": "Bangladesh Institute of Marine Technology",
+    "district": "Narayanganj",
+    "full_name": "51020 - Bangladesh Institute of Marine Technology, Narayanganj",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "23104",
+    "name": "Bangladesh Polytechnic Institute",
+    "district": "Rajshahi",
+    "full_name": "23104 - Bangladesh Polytechnic Institute, Rajshahi",
+    "total_rolls": 321,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 153,
+      "2025": 168
+    }
+  },
+  {
+    "code": "66075",
+    "name": "Bangladesh Skill Development Institute",
+    "district": "Chandpur",
+    "full_name": "66075 - Bangladesh Skill Development Institute, Chandpur",
+    "total_rolls": 90,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 42,
+      "2025": 48
+    }
+  },
+  {
+    "code": "65056",
+    "name": "Bangladesh Survey Institute",
+    "district": "Cumilla",
+    "full_name": "65056 - Bangladesh Survey Institute, Cumilla",
+    "total_rolls": 181,
+    "semesters_present": [],
+    "sessions": {
+      "2025": 181
+    }
+  },
+  {
+    "code": "33136",
+    "name": "Bangladesh Technical College",
+    "district": "Jashore",
+    "full_name": "33136 - Bangladesh Technical College, Jashore",
+    "total_rolls": 2,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "50130",
+    "name": "Bangladesh Textile Engineering College",
+    "district": "Dhaka",
+    "full_name": "50130 - Bangladesh Textile Engineering College, Dhaka",
+    "total_rolls": 0,
+    "semesters_present": [
+      "4th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "72007",
+    "name": "Bangladesh-Sweden Polytechnic Institute",
+    "district": "Rangamati",
+    "full_name": "72007 - Bangladesh-Sweden Polytechnic Institute, Rangamati",
+    "total_rolls": 804,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 317,
+      "2025": 487
+    }
+  },
+  {
+    "code": "26156",
+    "name": "Banglamotion Institute of Engineering and Technology",
+    "district": "Pabna",
+    "full_name": "26156 - Banglamotion Institute of Engineering and Technology, Pabna",
+    "total_rolls": 0,
+    "semesters_present": [
+      "4th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "70244",
+    "name": "Banskhali Private Polytechnic Institute",
+    "district": "Chattogram",
+    "full_name": "70244 - Banskhali Private Polytechnic Institute, Chattogram",
+    "total_rolls": 12,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 11
+    }
+  },
+  {
+    "code": "15092",
+    "name": "Barajan Polytechnic Institute",
+    "district": "Lalmanirhat",
+    "full_name": "15092 - Barajan Polytechnic Institute, Lalmanirhat",
+    "total_rolls": 0,
+    "semesters_present": [
+      "3rd"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "38033",
+    "name": "Barguna Polytechnic Institute",
+    "district": "Barguna",
+    "full_name": "38033 - Barguna Polytechnic Institute, Barguna",
+    "total_rolls": 289,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 120,
+      "2025": 169
+    }
+  },
+  {
+    "code": "42061",
+    "name": "Barisal Ideal Polytechnic Institute",
+    "district": "Barishal",
+    "full_name": "42061 - Barisal Ideal Polytechnic Institute, Barishal",
+    "total_rolls": 41,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 23,
+      "2025": 18
+    }
+  },
+  {
+    "code": "",
+    "name": "Barisal Polytechnic Institute",
+    "district": "Barishal",
+    "full_name": "Barisal Polytechnic Institute, Barishal",
+    "total_rolls": 663,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 663
+    }
+  },
+  {
+    "code": "42085",
+    "name": "Barisal Technocrats Polytechnic Institute",
+    "district": "Barishal",
+    "full_name": "42085 - Barisal Technocrats Polytechnic Institute, Barishal",
+    "total_rolls": 18,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 10
+    }
+  },
+  {
+    "code": "42045",
+    "name": "Barishal Polytechnic Institute",
+    "district": "Barishal",
+    "full_name": "42045 - Barishal Polytechnic Institute, Barishal",
+    "total_rolls": 900,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 900
+    }
+  },
+  {
+    "code": "50443",
+    "name": "Bashundhara Technical Institute",
+    "district": "Dhaka",
+    "full_name": "50443 - Bashundhara Technical Institute, Dhaka",
+    "total_rolls": 47,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 22,
+      "2025": 25
+    }
+  },
+  {
+    "code": "50107",
+    "name": "Bci Engineering Institute",
+    "district": "Dhaka",
+    "full_name": "50107 - Bci Engineering Institute, Dhaka",
+    "total_rolls": 34,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 18,
+      "2025": 16
+    }
+  },
+  {
+    "code": "39091",
+    "name": "Begum Fazilatunessa Polytechnic Institute",
+    "district": "Patuakhali",
+    "full_name": "39091 - Begum Fazilatunessa Polytechnic Institute, Patuakhali",
+    "total_rolls": 10,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 7
+    }
+  },
+  {
+    "code": "69078",
+    "name": "Begum Showket Ara Polytechnic Institute",
+    "district": "Feni",
+    "full_name": "69078 - Begum Showket Ara Polytechnic Institute, Feni",
+    "total_rolls": 8,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {
+      "2025": 8
+    }
+  },
+  {
+    "code": "52089",
+    "name": "Bengal Institute of Technology",
+    "district": "Narsingdi",
+    "full_name": "52089 - Bengal Institute of Technology, Narsingdi",
+    "total_rolls": 20,
+    "semesters_present": [
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 13,
+      "2025": 7
+    }
+  },
+  {
+    "code": "53114",
+    "name": "Bhawal Polytechnic Institute",
+    "district": "Gazipur",
+    "full_name": "53114 - Bhawal Polytechnic Institute, Gazipur",
+    "total_rolls": 13,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 5
+    }
+  },
+  {
+    "code": "40029",
+    "name": "Bhola Polytechnic Institute",
+    "district": "Bhola",
+    "full_name": "40029 - Bhola Polytechnic Institute, Bhola",
+    "total_rolls": 361,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 154,
+      "2025": 207
+    }
+  },
+  {
+    "code": "40043",
+    "name": "Bhola Sadar Polytechnic Institute",
+    "district": "Bhola",
+    "full_name": "40043 - Bhola Sadar Polytechnic Institute, Bhola",
+    "total_rolls": 0,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "56059",
+    "name": "Bir Muktijodda Atiur Rahaman Model Polytechnic Institute",
+    "district": "Sherpur",
+    "full_name": "56059 - Bir Muktijodda Atiur Rahaman Model Polytechnic Institute, Sherpur",
+    "total_rolls": 4,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 4
+    }
+  },
+  {
+    "code": "46083",
+    "name": "Boalmari Institute of Engineering and Technology",
+    "district": "Faridpur",
+    "full_name": "46083 - Boalmari Institute of Engineering and Technology, Faridpur",
+    "total_rolls": 9,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 7
+    }
+  },
+  {
+    "code": "20200",
+    "name": "Bogra Institute of Technical Education",
+    "district": "Bogura",
+    "full_name": "20200 - Bogra Institute of Technical Education, Bogura",
+    "total_rolls": 22,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 16
+    }
+  },
+  {
+    "code": "",
+    "name": "Bogra Polytechnic Institute",
+    "district": "Bogura",
+    "full_name": "Bogra Polytechnic Institute, Bogura",
+    "total_rolls": 398,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 398
+    }
+  },
+  {
+    "code": "20189",
+    "name": "Bogra YMCA Polytechnic Institute",
+    "district": "Bogura",
+    "full_name": "20189 - Bogra YMCA Polytechnic Institute, Bogura",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 3
+    }
+  },
+  {
+    "code": "20099",
+    "name": "Bogura Polytechnic Institute",
+    "district": "Bogura",
+    "full_name": "20099 - Bogura Polytechnic Institute, Bogura",
+    "total_rolls": 837,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 837
+    }
+  },
+  {
+    "code": "27077",
+    "name": "Bolidapara Polytechnic Institute",
+    "district": "Kushtia",
+    "full_name": "27077 - Bolidapara Polytechnic Institute, Kushtia",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "50650",
+    "name": "Borak Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50650 - Borak Polytechnic Institute, Dhaka",
+    "total_rolls": 168,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 60,
+      "2025": 108
+    }
+  },
+  {
+    "code": "64024",
+    "name": "Brahmanbaria Polytechnic Institute",
+    "district": "Brahmanbaria",
+    "full_name": "64024 - Brahmanbaria Polytechnic Institute, Brahmanbaria",
+    "total_rolls": 355,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 201,
+      "2025": 154
+    }
+  },
+  {
+    "code": "67040",
+    "name": "Brilliant Engineering Institute",
+    "district": "Lakshmipur",
+    "full_name": "67040 - Brilliant Engineering Institute, Lakshmipur",
+    "total_rolls": 30,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 17,
+      "2025": 13
+    }
+  },
+  {
+    "code": "53050",
+    "name": "British American Technology And Management Institute",
+    "district": "Gazipur",
+    "full_name": "53050 - British American Technology And Management Institute, Gazipur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "57144",
+    "name": "Bromoputro Polytecnic Institute",
+    "district": "Mymensingh",
+    "full_name": "57144 - Bromoputro Polytecnic Institute, Mymensingh",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 1
+    }
+  },
+  {
+    "code": "65183",
+    "name": "Burichang Model Polytechnic Institute",
+    "district": "Cumilla",
+    "full_name": "65183 - Burichang Model Polytechnic Institute, Cumilla",
+    "total_rolls": 35,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 21,
+      "2025": 14
+    }
+  },
+  {
+    "code": "50241",
+    "name": "C P I Management And Technology",
+    "district": "Dhaka",
+    "full_name": "50241 - C P I Management And Technology, Dhaka",
+    "total_rolls": 111,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 49,
+      "2025": 62
+    }
+  },
+  {
+    "code": "50649",
+    "name": "CCER Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50649 - CCER Polytechnic Institute, Dhaka",
+    "total_rolls": 23,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 17
+    }
+  },
+  {
+    "code": "65055",
+    "name": "CCN Polytechnic Institute",
+    "district": "Cumilla",
+    "full_name": "65055 - CCN Polytechnic Institute, Cumilla",
+    "total_rolls": 176,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 67,
+      "2025": 109
+    }
+  },
+  {
+    "code": "53091",
+    "name": "Centre For Technology Transfer",
+    "district": "Gazipur",
+    "full_name": "53091 - Centre For Technology Transfer, Gazipur",
+    "total_rolls": 24,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 12,
+      "2025": 12
+    }
+  },
+  {
+    "code": "74042",
+    "name": "Chakria Polytechnic Institute",
+    "district": "Cox's Bazar",
+    "full_name": "74042 - Chakria Polytechnic Institute, Cox's Bazar",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 5
+    }
+  },
+  {
+    "code": "66057",
+    "name": "Chandpur Engineering Institute",
+    "district": "Chandpur",
+    "full_name": "66057 - Chandpur Engineering Institute, Chandpur",
+    "total_rolls": 2,
+    "semesters_present": [
+      "2nd",
+      "4th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "66035",
+    "name": "Chandpur Polytechnic Institute",
+    "district": "Chandpur",
+    "full_name": "66035 - Chandpur Polytechnic Institute, Chandpur",
+    "total_rolls": 422,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 207,
+      "2025": 215
+    }
+  },
+  {
+    "code": "22052",
+    "name": "Chapai Nawabganj Polytechnic Institute",
+    "district": "Chapai Nawabganj",
+    "full_name": "22052 - Chapai Nawabganj Polytechnic Institute, Chapai Nawabganj",
+    "total_rolls": 886,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 404,
+      "2025": 482
+    }
+  },
+  {
+    "code": "40065",
+    "name": "Charfassion Polytechnic Institute",
+    "district": "Bhola",
+    "full_name": "40065 - Charfassion Polytechnic Institute, Bhola",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "26147",
+    "name": "Chatmohar Polytechnic and Textile Engineering Institute",
+    "district": "Pabna",
+    "full_name": "26147 - Chatmohar Polytechnic and Textile Engineering Institute, Pabna",
+    "total_rolls": 90,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 65,
+      "2025": 25
+    }
+  },
+  {
+    "code": "70061",
+    "name": "Chattogram Mohila Polytechnic Institute",
+    "district": "Chattogram",
+    "full_name": "70061 - Chattogram Mohila Polytechnic Institute, Chattogram",
+    "total_rolls": 143,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 143
+    }
+  },
+  {
+    "code": "70048",
+    "name": "Chattogram Polytechnic Institute",
+    "district": "Chattogram",
+    "full_name": "70048 - Chattogram Polytechnic Institute, Chattogram",
+    "total_rolls": 786,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 786
+    }
+  },
+  {
+    "code": "70050",
+    "name": "Chittagong Institute Of Science And Technology",
+    "district": "Chattogram",
+    "full_name": "70050 - Chittagong Institute Of Science And Technology, Chattogram",
+    "total_rolls": 20,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "6th",
+      "7th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 14
+    }
+  },
+  {
+    "code": "70222",
+    "name": "Chittagong Institute of Engineering and Technology",
+    "district": "Chattogram",
+    "full_name": "70222 - Chittagong Institute of Engineering and Technology, Chattogram",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1
+    }
+  },
+  {
+    "code": "",
+    "name": "Chittagong Mohila Polytechnic Institute",
+    "district": "Chattogram",
+    "full_name": "Chittagong Mohila Polytechnic Institute, Chattogram",
+    "total_rolls": 60,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 60
+    }
+  },
+  {
+    "code": "",
+    "name": "Chittagong Polytechnic Institute",
+    "district": "Chattogram",
+    "full_name": "Chittagong Polytechnic Institute, Chattogram",
+    "total_rolls": 559,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 559
+    }
+  },
+  {
+    "code": "70027",
+    "name": "Chittagong Science And Technology Institute",
+    "district": "Chattogram",
+    "full_name": "70027 - Chittagong Science And Technology Institute, Chattogram",
+    "total_rolls": 116,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 37,
+      "2025": 79
+    }
+  },
+  {
+    "code": "70062",
+    "name": "Chittagong Technical College",
+    "district": "Chattogram",
+    "full_name": "70062 - Chittagong Technical College, Chattogram",
+    "total_rolls": 50,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 29,
+      "2025": 21
+    }
+  },
+  {
+    "code": "33216",
+    "name": "Chowgacha Marks Institute And Technology",
+    "district": "Jashore",
+    "full_name": "33216 - Chowgacha Marks Institute And Technology, Jashore",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 2
+    }
+  },
+  {
+    "code": "29043",
+    "name": "Chuadanga Polytechnic Institute",
+    "district": "Chuadanga",
+    "full_name": "29043 - Chuadanga Polytechnic Institute, Chuadanga",
+    "total_rolls": 1,
+    "semesters_present": [
+      "2nd",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1
+    }
+  },
+  {
+    "code": "50444",
+    "name": "City Institute of Technology",
+    "district": "Dhaka",
+    "full_name": "50444 - City Institute of Technology, Dhaka",
+    "total_rolls": 31,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 11,
+      "2025": 20
+    }
+  },
+  {
+    "code": "35047",
+    "name": "City Polytechnic Institute",
+    "district": "Khulna",
+    "full_name": "35047 - City Polytechnic Institute, Khulna",
+    "total_rolls": 103,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 54,
+      "2025": 49
+    }
+  },
+  {
+    "code": "23239",
+    "name": "City Polytechnic and Textile Institute",
+    "district": "Rajshahi",
+    "full_name": "23239 - City Polytechnic and Textile Institute, Rajshahi",
+    "total_rolls": 48,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 40
+    }
+  },
+  {
+    "code": "25150",
+    "name": "Classic Engineering Institute of Technology",
+    "district": "Sirajganj",
+    "full_name": "25150 - Classic Engineering Institute of Technology, Sirajganj",
+    "total_rolls": 22,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 22
+    }
+  },
+  {
+    "code": "",
+    "name": "Comilla Polytechnic Institute",
+    "district": "Cumilla",
+    "full_name": "Comilla Polytechnic Institute, Cumilla",
+    "total_rolls": 420,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 420
+    }
+  },
+  {
+    "code": "65097",
+    "name": "Comilla Private Polytechnic Institute",
+    "district": "Cumilla",
+    "full_name": "65097 - Comilla Private Polytechnic Institute, Cumilla",
+    "total_rolls": 39,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 19,
+      "2025": 20
+    }
+  },
+  {
+    "code": "69039",
+    "name": "Compact Polytechnic Institute",
+    "district": "Feni",
+    "full_name": "69039 - Compact Polytechnic Institute, Feni",
+    "total_rolls": 58,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 29,
+      "2025": 29
+    }
+  },
+  {
+    "code": "68075",
+    "name": "Companyganj Private Engineering Institute",
+    "district": "Noakhali",
+    "full_name": "68075 - Companyganj Private Engineering Institute, Noakhali",
+    "total_rolls": 20,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 18
+    }
+  },
+  {
+    "code": "20095",
+    "name": "Computer Science And Business Studies Institute",
+    "district": "Bogura",
+    "full_name": "20095 - Computer Science And Business Studies Institute, Bogura",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "25152",
+    "name": "Confidence Institute of Technology (C I T)",
+    "district": "Sirajganj",
+    "full_name": "25152 - Confidence Institute of Technology (C I T), Sirajganj",
+    "total_rolls": 18,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 10,
+      "2025": 8
+    }
+  },
+  {
+    "code": "48042",
+    "name": "Confidence Polytechnic Institute",
+    "district": "Manikganj",
+    "full_name": "48042 - Confidence Polytechnic Institute, Manikganj",
+    "total_rolls": 99,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 10,
+      "2025": 89
+    }
+  },
+  {
+    "code": "74026",
+    "name": "Cox's Bazar Model Polytechnic Institute",
+    "district": "Cox's Bazar",
+    "full_name": "74026 - Cox's Bazar Model Polytechnic Institute, Cox's Bazar",
+    "total_rolls": 36,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 16,
+      "2025": 20
+    }
+  },
+  {
+    "code": "74009",
+    "name": "Cox's Bazar Polytechnic Institute",
+    "district": "Cox's Bazar",
+    "full_name": "74009 - Cox's Bazar Polytechnic Institute, Cox's Bazar",
+    "total_rolls": 354,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 118,
+      "2025": 236
+    }
+  },
+  {
+    "code": "65054",
+    "name": "Cumilla Polytechnic Institute",
+    "district": "Cumilla",
+    "full_name": "65054 - Cumilla Polytechnic Institute, Cumilla",
+    "total_rolls": 775,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 775
+    }
+  },
+  {
+    "code": "19057",
+    "name": "Cybertech Polytecnic Institute",
+    "district": "Joypurhat",
+    "full_name": "19057 - Cybertech Polytecnic Institute, Joypurhat",
+    "total_rolls": 13,
+    "semesters_present": [
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 5
+    }
+  },
+  {
+    "code": "50243",
+    "name": "Daffodil Institute of Engineering And Technology",
+    "district": "Dhaka",
+    "full_name": "50243 - Daffodil Institute of Engineering And Technology, Dhaka",
+    "total_rolls": 98,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 24,
+      "2025": 74
+    }
+  },
+  {
+    "code": "70095",
+    "name": "Daffodil Institute of IT-Chittagong",
+    "district": "Chattogram",
+    "full_name": "70095 - Daffodil Institute of IT-Chittagong, Chattogram",
+    "total_rolls": 86,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 48,
+      "2025": 38
+    }
+  },
+  {
+    "code": "50238",
+    "name": "Daffodil Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50238 - Daffodil Polytechnic Institute, Dhaka",
+    "total_rolls": 305,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 97,
+      "2025": 208
+    }
+  },
+  {
+    "code": "45044",
+    "name": "Daffodil Science and Technology Institute",
+    "district": "Gopalganj",
+    "full_name": "45044 - Daffodil Science and Technology Institute, Gopalganj",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "50673",
+    "name": "Daffodil Technical Institute",
+    "district": "Dhaka",
+    "full_name": "50673 - Daffodil Technical Institute, Dhaka",
+    "total_rolls": 170,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 74,
+      "2025": 96
+    }
+  },
+  {
+    "code": "69049",
+    "name": "Dagonbhuiyan Science and Engineering Institute",
+    "district": "Feni",
+    "full_name": "69049 - Dagonbhuiyan Science and Engineering Institute, Feni",
+    "total_rolls": 38,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 19,
+      "2025": 19
+    }
+  },
+  {
+    "code": "40052",
+    "name": "Dakkhinbango Polytechnic Institute",
+    "district": "Bhola",
+    "full_name": "40052 - Dakkhinbango Polytechnic Institute, Bhola",
+    "total_rolls": 35,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 18,
+      "2025": 17
+    }
+  },
+  {
+    "code": "27074",
+    "name": "Darpon Polytechnic Institute",
+    "district": "Kushtia",
+    "full_name": "27074 - Darpon Polytechnic Institute, Kushtia",
+    "total_rolls": 72,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 21,
+      "2025": 51
+    }
+  },
+  {
+    "code": "50159",
+    "name": "Desh Polytechnic College",
+    "district": "Dhaka",
+    "full_name": "50159 - Desh Polytechnic College, Dhaka",
+    "total_rolls": 40,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 18,
+      "2025": 22
+    }
+  },
+  {
+    "code": "50239",
+    "name": "Dhaka Central Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50239 - Dhaka Central Polytechnic Institute, Dhaka",
+    "total_rolls": 11,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 5
+    }
+  },
+  {
+    "code": "50095",
+    "name": "Dhaka Institute Of Engineering And Technology",
+    "district": "Dhaka",
+    "full_name": "50095 - Dhaka Institute Of Engineering And Technology, Dhaka",
+    "total_rolls": 10,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 7
+    }
+  },
+  {
+    "code": "50510",
+    "name": "Dhaka Institute of Technology",
+    "district": "Dhaka",
+    "full_name": "50510 - Dhaka Institute of Technology, Dhaka",
+    "total_rolls": 15,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 14
+    }
+  },
+  {
+    "code": "50117",
+    "name": "Dhaka Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50117 - Dhaka Polytechnic Institute, Dhaka",
+    "total_rolls": 3007,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1183,
+      "2025": 1824
+    }
+  },
+  {
+    "code": "50656",
+    "name": "Dhamrai Engineering Institute",
+    "district": "Dhaka",
+    "full_name": "50656 - Dhamrai Engineering Institute, Dhaka",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "50451",
+    "name": "Dhamrai Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50451 - Dhamrai Polytechnic Institute, Dhaka",
+    "total_rolls": 24,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 21
+    }
+  },
+  {
+    "code": "25151",
+    "name": "Dhanbandi Polytechnic Institute",
+    "district": "Sirajganj",
+    "full_name": "25151 - Dhanbandi Polytechnic Institute, Sirajganj",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 1
+    }
+  },
+  {
+    "code": "35174",
+    "name": "Digital Polytechnic Institute",
+    "district": "Khulna",
+    "full_name": "35174 - Digital Polytechnic Institute, Khulna",
+    "total_rolls": 0,
+    "semesters_present": [
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "14090",
+    "name": "Dimla Computer Science and Polytechnic College",
+    "district": "Nilphamari",
+    "full_name": "14090 - Dimla Computer Science and Polytechnic College, Nilphamari",
+    "total_rolls": 29,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 15,
+      "2025": 14
+    }
+  },
+  {
+    "code": "13145",
+    "name": "Dinajpur Institute Of Science And Technology",
+    "district": "Dinajpur",
+    "full_name": "13145 - Dinajpur Institute Of Science And Technology, Dinajpur",
+    "total_rolls": 181,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 61,
+      "2025": 120
+    }
+  },
+  {
+    "code": "13085",
+    "name": "Dinajpur Polytechnic Institute",
+    "district": "Dinajpur",
+    "full_name": "13085 - Dinajpur Polytechnic Institute, Dinajpur",
+    "total_rolls": 1095,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 411,
+      "2025": 684
+    }
+  },
+  {
+    "code": "25280",
+    "name": "Dipto Chetona Science & Technology Institute",
+    "district": "Sirajganj",
+    "full_name": "25280 - Dipto Chetona Science & Technology Institute, Sirajganj",
+    "total_rolls": 23,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 16
+    }
+  },
+  {
+    "code": "30022",
+    "name": "Dishari Institute Of Science And Engineering",
+    "district": "Jhenaidah",
+    "full_name": "30022 - Dishari Institute Of Science And Engineering, Jhenaidah",
+    "total_rolls": 5,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 3
+    }
+  },
+  {
+    "code": "44040",
+    "name": "Doctor Abdus Sobhan Golap Polytechnic Institutte",
+    "district": "Madaripur",
+    "full_name": "44040 - Doctor Abdus Sobhan Golap Polytechnic Institutte, Madaripur",
+    "total_rolls": 20,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 11,
+      "2025": 9
+    }
+  },
+  {
+    "code": "13271",
+    "name": "Dr Amjad Polytechnic Institute",
+    "district": "Dinajpur",
+    "full_name": "13271 - Dr Amjad Polytechnic Institute, Dinajpur",
+    "total_rolls": 29,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 21,
+      "2025": 8
+    }
+  },
+  {
+    "code": "",
+    "name": "Dr. Engineer Mamunur Rashid Science And Technology Institute",
+    "district": "Dinajpur",
+    "full_name": "Dr. Engineer Mamunur Rashid Science And Technology Institute, Dinajpur",
+    "total_rolls": 2,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 2
+    }
+  },
+  {
+    "code": "18188",
+    "name": "Dr. MI Patwary Private Engineering Institute",
+    "district": "Gaibandha",
+    "full_name": "18188 - Dr. MI Patwary Private Engineering Institute, Gaibandha",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "50975",
+    "name": "Dr. Mahbubur Rahman Mollah Institute of Science & Technology",
+    "district": "Dhaka",
+    "full_name": "50975 - Dr. Mahbubur Rahman Mollah Institute of Science & Technology, Dhaka",
+    "total_rolls": 70,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 12,
+      "2025": 58
+    }
+  },
+  {
+    "code": "21136",
+    "name": "Dynamic Polytechnic Institute",
+    "district": "Naogaon",
+    "full_name": "21136 - Dynamic Polytechnic Institute, Naogaon",
+    "total_rolls": 40,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 14,
+      "2025": 26
+    }
+  },
+  {
+    "code": "12154",
+    "name": "Eco Institute of Engineering And Technology",
+    "district": "Thakurgaon",
+    "full_name": "12154 - Eco Institute of Engineering And Technology, Thakurgaon",
+    "total_rolls": 20,
+    "semesters_present": [
+      "1st"
+    ],
+    "sessions": {
+      "2025": 20
+    }
+  },
+  {
+    "code": "13147",
+    "name": "Ecosurv Polytechnic Institute",
+    "district": "Dinajpur",
+    "full_name": "13147 - Ecosurv Polytechnic Institute, Dinajpur",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 3
+    }
+  },
+  {
+    "code": "38054",
+    "name": "Emerging Technology and Engineering Institute",
+    "district": "Barguna",
+    "full_name": "38054 - Emerging Technology and Engineering Institute, Barguna",
+    "total_rolls": 2,
+    "semesters_present": [
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "70043",
+    "name": "Empac College Of Technology",
+    "district": "Chattogram",
+    "full_name": "70043 - Empac College Of Technology, Chattogram",
+    "total_rolls": 33,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 26
+    }
+  },
+  {
+    "code": "27113",
+    "name": "Engineering And Technology Institute",
+    "district": "Kushtia",
+    "full_name": "27113 - Engineering And Technology Institute, Kushtia",
+    "total_rolls": 8,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 5
+    }
+  },
+  {
+    "code": "47043",
+    "name": "Engineers Polytechnic Institute",
+    "district": "Rajbari",
+    "full_name": "47043 - Engineers Polytechnic Institute, Rajbari",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 4
+    }
+  },
+  {
+    "code": "54175",
+    "name": "Eugenic Institute of Science and Engineering",
+    "district": "Tangail",
+    "full_name": "54175 - Eugenic Institute of Science and Engineering, Tangail",
+    "total_rolls": 12,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 7
+    }
+  },
+  {
+    "code": "42110",
+    "name": "Eureka Polytechnic Institute",
+    "district": "Barishal",
+    "full_name": "42110 - Eureka Polytechnic Institute, Barishal",
+    "total_rolls": 5,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 3
+    }
+  },
+  {
+    "code": "54064",
+    "name": "Exalt Institute Of Technology",
+    "district": "Tangail",
+    "full_name": "54064 - Exalt Institute Of Technology, Tangail",
+    "total_rolls": 1,
+    "semesters_present": [
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1
+    }
+  },
+  {
+    "code": "",
+    "name": "Expelled: (Combined Disciplinary Rule 1.2) -",
+    "district": "",
+    "full_name": "Expelled: (Combined Disciplinary Rule 1.2) -",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "",
+    "name": "Expelled: (Combined Disciplinary Rule 1.2) - Expelled: (Combined Disciplinary Rule 1.3) -",
+    "district": "",
+    "full_name": "Expelled: (Combined Disciplinary Rule 1.2) - Expelled: (Combined Disciplinary Rule 1.3) -",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "",
+    "name": "Expelled: (Combined Disciplinary Rule 1.3) -",
+    "district": "",
+    "full_name": "Expelled: (Combined Disciplinary Rule 1.3) -",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "",
+    "name": "Expelled: (Combined Disciplinary Rule 1.4) -",
+    "district": "",
+    "full_name": "Expelled: (Combined Disciplinary Rule 1.4) -",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "17077",
+    "name": "F A Technical And It Institute",
+    "district": "Kurigram",
+    "full_name": "17077 - F A Technical And It Institute, Kurigram",
+    "total_rolls": 43,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 26,
+      "2025": 17
+    }
+  },
+  {
+    "code": "50104",
+    "name": "F. K. Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50104 - F. K. Polytechnic Institute, Dhaka",
+    "total_rolls": 21,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 13
+    }
+  },
+  {
+    "code": "46026",
+    "name": "Faridpur Polytechnic Institute",
+    "district": "Faridpur",
+    "full_name": "46026 - Faridpur Polytechnic Institute, Faridpur",
+    "total_rolls": 1357,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 479,
+      "2025": 878
+    }
+  },
+  {
+    "code": "69019",
+    "name": "Feni Computer Institute",
+    "district": "Feni",
+    "full_name": "69019 - Feni Computer Institute, Feni",
+    "total_rolls": 359,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 95,
+      "2025": 264
+    }
+  },
+  {
+    "code": "69041",
+    "name": "Feni Engineering Institute",
+    "district": "Feni",
+    "full_name": "69041 - Feni Engineering Institute, Feni",
+    "total_rolls": 3,
+    "semesters_present": [
+      "3rd",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 3
+    }
+  },
+  {
+    "code": "69037",
+    "name": "Feni Ideal Polytechnic Institute",
+    "district": "Feni",
+    "full_name": "69037 - Feni Ideal Polytechnic Institute, Feni",
+    "total_rolls": 33,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 16,
+      "2025": 17
+    }
+  },
+  {
+    "code": "69015",
+    "name": "Feni Polytechnic Institute",
+    "district": "Feni",
+    "full_name": "69015 - Feni Polytechnic Institute, Feni",
+    "total_rolls": 1260,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 456,
+      "2025": 804
+    }
+  },
+  {
+    "code": "18145",
+    "name": "GUK Institute of Engineering and Technology",
+    "district": "Gaibandha",
+    "full_name": "18145 - GUK Institute of Engineering and Technology, Gaibandha",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1
+    }
+  },
+  {
+    "code": "18132",
+    "name": "Gaibandha Institute of Engineering and Technology",
+    "district": "Gaibandha",
+    "full_name": "18132 - Gaibandha Institute of Engineering and Technology, Gaibandha",
+    "total_rolls": 20,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 17
+    }
+  },
+  {
+    "code": "39152",
+    "name": "Galachipa Polytechnic Institute",
+    "district": "Patuakhali",
+    "full_name": "39152 - Galachipa Polytechnic Institute, Patuakhali",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "4th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "70251",
+    "name": "Gausul Azam Maizbhandari Polytechnic Institute",
+    "district": "Chattogram",
+    "full_name": "70251 - Gausul Azam Maizbhandari Polytechnic Institute, Chattogram",
+    "total_rolls": 31,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 11,
+      "2025": 20
+    }
+  },
+  {
+    "code": "49035",
+    "name": "Gazaria Private Institute of Science and Technology (GIST)",
+    "district": "Munshiganj",
+    "full_name": "49035 - Gazaria Private Institute of Science and Technology (GIST), Munshiganj",
+    "total_rolls": 14,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 9,
+      "2025": 5
+    }
+  },
+  {
+    "code": "53081",
+    "name": "Gazipur Engineering Institute",
+    "district": "Gazipur",
+    "full_name": "53081 - Gazipur Engineering Institute, Gazipur",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 3
+    }
+  },
+  {
+    "code": "53090",
+    "name": "Gazipur Ideal Polytechnic Institute",
+    "district": "Gazipur",
+    "full_name": "53090 - Gazipur Ideal Polytechnic Institute, Gazipur",
+    "total_rolls": 79,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 16,
+      "2025": 63
+    }
+  },
+  {
+    "code": "53122",
+    "name": "Gazipur Institute of Sciene and Technology",
+    "district": "Gazipur",
+    "full_name": "53122 - Gazipur Institute of Sciene and Technology, Gazipur",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 5
+    }
+  },
+  {
+    "code": "53082",
+    "name": "Gazipur Polytechnic Institute",
+    "district": "Gazipur",
+    "full_name": "53082 - Gazipur Polytechnic Institute, Gazipur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "53101",
+    "name": "Gazipur Technical Institute",
+    "district": "Gazipur",
+    "full_name": "53101 - Gazipur Technical Institute, Gazipur",
+    "total_rolls": 16,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 10
+    }
+  },
+  {
+    "code": "53037",
+    "name": "Gazipur Textile Engineering And Technology (Gtet)",
+    "district": "Gazipur",
+    "full_name": "53037 - Gazipur Textile Engineering And Technology (Gtet), Gazipur",
+    "total_rolls": 7,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 6
+    }
+  },
+  {
+    "code": "65146",
+    "name": "Genetic Polytechnic Institute",
+    "district": "Cumilla",
+    "full_name": "65146 - Genetic Polytechnic Institute, Cumilla",
+    "total_rolls": 20,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 15
+    }
+  },
+  {
+    "code": "48097",
+    "name": "Gior Non Govt. Polytechnic Institute",
+    "district": "Manikganj",
+    "full_name": "48097 - Gior Non Govt. Polytechnic Institute, Manikganj",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "13215",
+    "name": "Global Institute of Science and Technology",
+    "district": "Dinajpur",
+    "full_name": "13215 - Global Institute of Science and Technology, Dinajpur",
+    "total_rolls": 198,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 89,
+      "2025": 109
+    }
+  },
+  {
+    "code": "22074",
+    "name": "Global Polytechnic and Engineering Institute",
+    "district": "Chapai Nawabganj",
+    "full_name": "22074 - Global Polytechnic and Engineering Institute, Chapai Nawabganj",
+    "total_rolls": 5,
+    "semesters_present": [
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 5
+    }
+  },
+  {
+    "code": "69042",
+    "name": "Golden Polytechnic Institute",
+    "district": "Feni",
+    "full_name": "69042 - Golden Polytechnic Institute, Feni",
+    "total_rolls": 7,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 6
+    }
+  },
+  {
+    "code": "45024",
+    "name": "Gopalganj Biggan & Projukti Mohabiddaloy",
+    "district": "Gopalganj",
+    "full_name": "45024 - Gopalganj Biggan & Projukti Mohabiddaloy, Gopalganj",
+    "total_rolls": 23,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 12,
+      "2025": 11
+    }
+  },
+  {
+    "code": "45021",
+    "name": "Gopalganj Model Polytechnic Institute",
+    "district": "Gopalganj",
+    "full_name": "45021 - Gopalganj Model Polytechnic Institute, Gopalganj",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 5
+    }
+  },
+  {
+    "code": "45015",
+    "name": "Gopalganj Polytechnic Institute",
+    "district": "Gopalganj",
+    "full_name": "45015 - Gopalganj Polytechnic Institute, Gopalganj",
+    "total_rolls": 467,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 198,
+      "2025": 269
+    }
+  },
+  {
+    "code": "45053",
+    "name": "Gopalgonj City Polytechnic Institute",
+    "district": "Gopalganj",
+    "full_name": "45053 - Gopalgonj City Polytechnic Institute, Gopalganj",
+    "total_rolls": 0,
+    "semesters_present": [
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "27107",
+    "name": "Gorai Survey Engineering Institute",
+    "district": "Kushtia",
+    "full_name": "27107 - Gorai Survey Engineering Institute, Kushtia",
+    "total_rolls": 14,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 9
+    }
+  },
+  {
+    "code": "50087",
+    "name": "Graphic Arts Institute",
+    "district": "Dhaka",
+    "full_name": "50087 - Graphic Arts Institute, Dhaka",
+    "total_rolls": 336,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 172,
+      "2025": 164
+    }
+  },
+  {
+    "code": "46027",
+    "name": "Grassroots College Of Technology",
+    "district": "Faridpur",
+    "full_name": "46027 - Grassroots College Of Technology, Faridpur",
+    "total_rolls": 59,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 27,
+      "2025": 32
+    }
+  },
+  {
+    "code": "50454",
+    "name": "Greenland Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50454 - Greenland Polytechnic Institute, Dhaka",
+    "total_rolls": 38,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 17,
+      "2025": 21
+    }
+  },
+  {
+    "code": "63010",
+    "name": "Habiganj Polytechnic Institute",
+    "district": "Habiganj",
+    "full_name": "63010 - Habiganj Polytechnic Institute, Habiganj",
+    "total_rolls": 539,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 219,
+      "2025": 320
+    }
+  },
+  {
+    "code": "54050",
+    "name": "Haji Abul Hossain Institute Of Technology",
+    "district": "Tangail",
+    "full_name": "54050 - Haji Abul Hossain Institute Of Technology, Tangail",
+    "total_rolls": 158,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 67,
+      "2025": 91
+    }
+  },
+  {
+    "code": "66065",
+    "name": "Hajigonj Polytechnic Institute",
+    "district": "Chandpur",
+    "full_name": "66065 - Hajigonj Polytechnic Institute, Chandpur",
+    "total_rolls": 30,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 24
+    }
+  },
+  {
+    "code": "15076",
+    "name": "Halima Polytechnic Institute",
+    "district": "Lalmanirhat",
+    "full_name": "15076 - Halima Polytechnic Institute, Lalmanirhat",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "15095",
+    "name": "Hatibandha Science and Technology Institute",
+    "district": "Lalmanirhat",
+    "full_name": "15095 - Hatibandha Science and Technology Institute, Lalmanirhat",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "3rd",
+      "5th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "52125",
+    "name": "Hazi Afsar Uddin Bhuiyan Private Science and Technology Institute",
+    "district": "Narsingdi",
+    "full_name": "52125 - Hazi Afsar Uddin Bhuiyan Private Science and Technology Institute, Narsingdi",
+    "total_rolls": 23,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 16,
+      "2025": 7
+    }
+  },
+  {
+    "code": "65216",
+    "name": "Hazi MD. Fazlul Haque Polytechnic",
+    "district": "Cumilla",
+    "full_name": "65216 - Hazi MD. Fazlul Haque Polytechnic, Cumilla",
+    "total_rolls": 9,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 3
+    }
+  },
+  {
+    "code": "61069",
+    "name": "Headway Engineering Institute",
+    "district": "Sylhet",
+    "full_name": "61069 - Headway Engineering Institute, Sylhet",
+    "total_rolls": 66,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 30,
+      "2025": 36
+    }
+  },
+  {
+    "code": "40075",
+    "name": "Heed Private Polytechnic Institute",
+    "district": "Bhola",
+    "full_name": "40075 - Heed Private Polytechnic Institute, Bhola",
+    "total_rolls": 17,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 9,
+      "2025": 8
+    }
+  },
+  {
+    "code": "20310",
+    "name": "Hemayetunnesa Memorial Polytechnic Institute",
+    "district": "Bogura",
+    "full_name": "20310 - Hemayetunnesa Memorial Polytechnic Institute, Bogura",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "11044",
+    "name": "Himaloy Polytechnic Institute of Technology",
+    "district": "Panchagarh",
+    "full_name": "11044 - Himaloy Polytechnic Institute of Technology, Panchagarh",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 3
+    }
+  },
+  {
+    "code": "35143",
+    "name": "Hope Polytechnic Institute",
+    "district": "Khulna",
+    "full_name": "35143 - Hope Polytechnic Institute, Khulna",
+    "total_rolls": 64,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 35,
+      "2025": 29
+    }
+  },
+  {
+    "code": "50077",
+    "name": "Ideal Institute Of Science And Technology (IIST)",
+    "district": "Dhaka",
+    "full_name": "50077 - Ideal Institute Of Science And Technology (IIST), Dhaka",
+    "total_rolls": 41,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 22,
+      "2025": 19
+    }
+  },
+  {
+    "code": "27089",
+    "name": "Ideal Polytechnic Institute",
+    "district": "Kushtia",
+    "full_name": "27089 - Ideal Polytechnic Institute, Kushtia",
+    "total_rolls": 36,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 28
+    }
+  },
+  {
+    "code": "51107",
+    "name": "Ideal Private Polytechnic Institute",
+    "district": "Narayanganj",
+    "full_name": "51107 - Ideal Private Polytechnic Institute, Narayanganj",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 1
+    }
+  },
+  {
+    "code": "49036",
+    "name": "Idris Ali Madbor Private Polytechnic Institute",
+    "district": "Munshiganj",
+    "full_name": "49036 - Idris Ali Madbor Private Polytechnic Institute, Munshiganj",
+    "total_rolls": 50,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 32,
+      "2025": 18
+    }
+  },
+  {
+    "code": "16132",
+    "name": "Image Institute of Textile Engineering",
+    "district": "Rangpur",
+    "full_name": "16132 - Image Institute of Textile Engineering, Rangpur",
+    "total_rolls": 47,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 25,
+      "2025": 22
+    }
+  },
+  {
+    "code": "16113",
+    "name": "Image Polytechnic Institute",
+    "district": "Rangpur",
+    "full_name": "16113 - Image Polytechnic Institute, Rangpur",
+    "total_rolls": 327,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 119,
+      "2025": 208
+    }
+  },
+  {
+    "code": "22080",
+    "name": "Imperial Polytechnic Institute",
+    "district": "Chapai Nawabganj",
+    "full_name": "22080 - Imperial Polytechnic Institute, Chapai Nawabganj",
+    "total_rolls": 39,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 18,
+      "2025": 21
+    }
+  },
+  {
+    "code": "42044",
+    "name": "Infra Polytechnic Institute",
+    "district": "Barishal",
+    "full_name": "42044 - Infra Polytechnic Institute, Barishal",
+    "total_rolls": 461,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 179,
+      "2025": 282
+    }
+  },
+  {
+    "code": "24137",
+    "name": "Innovative Polytechnic Institute",
+    "district": "Natore",
+    "full_name": "24137 - Innovative Polytechnic Institute, Natore",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "50040",
+    "name": "Institute Of Business And Technology (Ibt)",
+    "district": "Dhaka",
+    "full_name": "50040 - Institute Of Business And Technology (Ibt), Dhaka",
+    "total_rolls": 4,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 2
+    }
+  },
+  {
+    "code": "50045",
+    "name": "Institute Of Communication Technology",
+    "district": "Dhaka",
+    "full_name": "50045 - Institute Of Communication Technology, Dhaka",
+    "total_rolls": 10,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 9
+    }
+  },
+  {
+    "code": "69016",
+    "name": "Institute Of Computer Science And Technology",
+    "district": "Feni",
+    "full_name": "69016 - Institute Of Computer Science And Technology, Feni",
+    "total_rolls": 480,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 188,
+      "2025": 292
+    }
+  },
+  {
+    "code": "16057",
+    "name": "Institute Of Engineering And Technology",
+    "district": "Rangpur",
+    "full_name": "16057 - Institute Of Engineering And Technology, Rangpur",
+    "total_rolls": 130,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 52,
+      "2025": 78
+    }
+  },
+  {
+    "code": "20096",
+    "name": "Institute Of Information Technology Bogra",
+    "district": "Bogura",
+    "full_name": "20096 - Institute Of Information Technology Bogra, Bogura",
+    "total_rolls": 96,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 29,
+      "2025": 67
+    }
+  },
+  {
+    "code": "50102",
+    "name": "Institute Of Science And Information Technology",
+    "district": "Dhaka",
+    "full_name": "50102 - Institute Of Science And Information Technology, Dhaka",
+    "total_rolls": 124,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 61,
+      "2025": 63
+    }
+  },
+  {
+    "code": "50157",
+    "name": "Institute Of Science And Technology",
+    "district": "Dhaka",
+    "full_name": "50157 - Institute Of Science And Technology, Dhaka",
+    "total_rolls": 27,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 20
+    }
+  },
+  {
+    "code": "26126",
+    "name": "Institute Of Technology And Textile Engineering",
+    "district": "Pabna",
+    "full_name": "26126 - Institute Of Technology And Textile Engineering, Pabna",
+    "total_rolls": 68,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 34,
+      "2025": 34
+    }
+  },
+  {
+    "code": "53038",
+    "name": "Institute Of Textile Engineering And Information Technology (I-Teit)",
+    "district": "Gazipur",
+    "full_name": "53038 - Institute Of Textile Engineering And Information Technology (I-Teit), Gazipur",
+    "total_rolls": 52,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 11,
+      "2025": 41
+    }
+  },
+  {
+    "code": "53036",
+    "name": "Institute Of Textile Engineering And Technology",
+    "district": "Gazipur",
+    "full_name": "53036 - Institute Of Textile Engineering And Technology, Gazipur",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "53163",
+    "name": "Institute of Engineering Science and Technology",
+    "district": "Gazipur",
+    "full_name": "53163 - Institute of Engineering Science and Technology, Gazipur",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 1
+    }
+  },
+  {
+    "code": "21161",
+    "name": "Institute of Information Technology Naogaon",
+    "district": "Naogaon",
+    "full_name": "21161 - Institute of Information Technology Naogaon, Naogaon",
+    "total_rolls": 2,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 1,
+      "2025": 1
+    }
+  },
+  {
+    "code": "49031",
+    "name": "Institute of Marine Technology",
+    "district": "Munshiganj",
+    "full_name": "49031 - Institute of Marine Technology, Munshiganj",
+    "total_rolls": 91,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 27,
+      "2025": 64
+    }
+  },
+  {
+    "code": "36108",
+    "name": "Institute of Marine Technology, Bagerhat",
+    "district": "Bagerhat",
+    "full_name": "36108 - Institute of Marine Technology, Bagerhat, Bagerhat",
+    "total_rolls": 21,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 20
+    }
+  },
+  {
+    "code": "46075",
+    "name": "Institute of Marine Technology, Faridpur",
+    "district": "Faridpur",
+    "full_name": "46075 - Institute of Marine Technology, Faridpur, Faridpur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "25176",
+    "name": "Institute of Marine Technology, Sirajganj",
+    "district": "Sirajganj",
+    "full_name": "25176 - Institute of Marine Technology, Sirajganj, Sirajganj",
+    "total_rolls": 46,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 12,
+      "2025": 34
+    }
+  },
+  {
+    "code": "50051",
+    "name": "Institute of Science, Trade and Technology",
+    "district": "Dhaka",
+    "full_name": "50051 - Institute of Science, Trade and Technology, Dhaka",
+    "total_rolls": 71,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 31,
+      "2025": 40
+    }
+  },
+  {
+    "code": "50844",
+    "name": "International Modern Base (IMB) Non Govt. Institute of Management Science and Technology",
+    "district": "Dhaka",
+    "full_name": "50844 - International Modern Base (IMB) Non Govt. Institute of Management Science and Technology, Dhaka",
+    "total_rolls": 64,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 31,
+      "2025": 33
+    }
+  },
+  {
+    "code": "20094",
+    "name": "Islami Bank Institute Of Technology",
+    "district": "Bogura",
+    "full_name": "20094 - Islami Bank Institute Of Technology, Bogura",
+    "total_rolls": 153,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 61,
+      "2025": 92
+    }
+  },
+  {
+    "code": "55081",
+    "name": "Islampur Polytechnic Institute",
+    "district": "Jamalpur",
+    "full_name": "55081 - Islampur Polytechnic Institute, Jamalpur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "64046",
+    "name": "Jahanara Quddus Engineering Institute",
+    "district": "Brahmanbaria",
+    "full_name": "64046 - Jahanara Quddus Engineering Institute, Brahmanbaria",
+    "total_rolls": 14,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 4,
+      "2025": 10
+    }
+  },
+  {
+    "code": "55104",
+    "name": "Jamalpur College of Engineering and Technology",
+    "district": "Jamalpur",
+    "full_name": "55104 - Jamalpur College of Engineering and Technology, Jamalpur",
+    "total_rolls": 4,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 2
+    }
+  },
+  {
+    "code": "55053",
+    "name": "Jamalpur Institute Of Science & Technology",
+    "district": "Jamalpur",
+    "full_name": "55053 - Jamalpur Institute Of Science & Technology, Jamalpur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "2nd"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "55161",
+    "name": "Jamalpur Model Polytechnic Institute",
+    "district": "Jamalpur",
+    "full_name": "55161 - Jamalpur Model Polytechnic Institute, Jamalpur",
+    "total_rolls": 31,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 9,
+      "2025": 22
+    }
+  },
+  {
+    "code": "25126",
+    "name": "Jamuna Polytechnic Institute",
+    "district": "Sirajganj",
+    "full_name": "25126 - Jamuna Polytechnic Institute, Sirajganj",
+    "total_rolls": 1,
+    "semesters_present": [],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "55101",
+    "name": "Jashimuddin Polytechnic Institute",
+    "district": "Jamalpur",
+    "full_name": "55101 - Jashimuddin Polytechnic Institute, Jamalpur",
+    "total_rolls": 87,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 23,
+      "2025": 64
+    }
+  },
+  {
+    "code": "33282",
+    "name": "Jashore Government Survey Institute",
+    "district": "Jashore",
+    "full_name": "33282 - Jashore Government Survey Institute, Jashore",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st"
+    ],
+    "sessions": {
+      "2025": 6
+    }
+  },
+  {
+    "code": "33053",
+    "name": "Jashore Polytechnic Institute",
+    "district": "Jashore",
+    "full_name": "33053 - Jashore Polytechnic Institute, Jashore",
+    "total_rolls": 1038,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 389,
+      "2025": 649
+    }
+  },
+  {
+    "code": "30023",
+    "name": "Jhenaidah Polytechnic Institute",
+    "district": "Jhenaidah",
+    "full_name": "30023 - Jhenaidah Polytechnic Institute, Jhenaidah",
+    "total_rolls": 235,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 235
+    }
+  },
+  {
+    "code": "",
+    "name": "Jhenidha Polytechnic Institute",
+    "district": "Jhenaidah",
+    "full_name": "Jhenidha Polytechnic Institute, Jhenaidah",
+    "total_rolls": 133,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 133
+    }
+  },
+  {
+    "code": "27158",
+    "name": "Justice Abu Zafor Siddique Polytechnic Institute",
+    "district": "Kushtia",
+    "full_name": "27158 - Justice Abu Zafor Siddique Polytechnic Institute, Kushtia",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "15078",
+    "name": "Kaligonj Polytechnic Institute",
+    "district": "Lalmanirhat",
+    "full_name": "15078 - Kaligonj Polytechnic Institute, Lalmanirhat",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1
+    }
+  },
+  {
+    "code": "20344",
+    "name": "Karatoa  Polytechnic  Institute",
+    "district": "Bogura",
+    "full_name": "20344 - Karatoa  Polytechnic  Institute, Bogura",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "4th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "31057",
+    "name": "Kashbon Polytechnic Institute(KPIM)",
+    "district": "Magura",
+    "full_name": "31057 - Kashbon Polytechnic Institute(KPIM), Magura",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 2
+    }
+  },
+  {
+    "code": "",
+    "name": "Kazipur polytechnic And Textile Engineering Institute",
+    "district": "Sirajganj",
+    "full_name": "Kazipur polytechnic And Textile Engineering Institute, Sirajganj",
+    "total_rolls": 1,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 1
+    }
+  },
+  {
+    "code": "16118",
+    "name": "Keramotia Institute of Science and Technology",
+    "district": "Rangpur",
+    "full_name": "16118 - Keramotia Institute of Science and Technology, Rangpur",
+    "total_rolls": 3,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 1,
+      "2025": 2
+    }
+  },
+  {
+    "code": "36081",
+    "name": "Khan Jahan Ali Polytechnic Institute",
+    "district": "Bagerhat",
+    "full_name": "36081 - Khan Jahan Ali Polytechnic Institute, Bagerhat",
+    "total_rolls": 11,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 6
+    }
+  },
+  {
+    "code": "35049",
+    "name": "Khanjahan Ali College Of Science And Technology",
+    "district": "Khulna",
+    "full_name": "35049 - Khanjahan Ali College Of Science And Technology, Khulna",
+    "total_rolls": 11,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 4,
+      "2025": 7
+    }
+  },
+  {
+    "code": "50474",
+    "name": "Khawja Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50474 - Khawja Polytechnic Institute, Dhaka",
+    "total_rolls": 22,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 17
+    }
+  },
+  {
+    "code": "39093",
+    "name": "Khepupara Institute Of Information Technology",
+    "district": "Patuakhali",
+    "full_name": "39093 - Khepupara Institute Of Information Technology, Patuakhali",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 4
+    }
+  },
+  {
+    "code": "35064",
+    "name": "Khulna Mohila Polytechnic Institute",
+    "district": "Khulna",
+    "full_name": "35064 - Khulna Mohila Polytechnic Institute, Khulna",
+    "total_rolls": 153,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 91,
+      "2025": 62
+    }
+  },
+  {
+    "code": "35048",
+    "name": "Khulna Polytechnic Institute",
+    "district": "Khulna",
+    "full_name": "35048 - Khulna Polytechnic Institute, Khulna",
+    "total_rolls": 962,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 385,
+      "2025": 577
+    }
+  },
+  {
+    "code": "35050",
+    "name": "Khulna Technical And Engineering College",
+    "district": "Khulna",
+    "full_name": "35050 - Khulna Technical And Engineering College, Khulna",
+    "total_rolls": 5,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 4
+    }
+  },
+  {
+    "code": "42196",
+    "name": "Kirtankhola Survey & Polytechnic Institute",
+    "district": "Barishal",
+    "full_name": "42196 - Kirtankhola Survey & Polytechnic Institute, Barishal",
+    "total_rolls": 9,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 8
+    }
+  },
+  {
+    "code": "59060",
+    "name": "Kishoreganj Polytechnic Institute",
+    "district": "Kishoreganj",
+    "full_name": "59060 - Kishoreganj Polytechnic Institute, Kishoreganj",
+    "total_rolls": 521,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 200,
+      "2025": 321
+    }
+  },
+  {
+    "code": "33150",
+    "name": "Kopotakkho Polytecnic College",
+    "district": "Jashore",
+    "full_name": "33150 - Kopotakkho Polytecnic College, Jashore",
+    "total_rolls": 2,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 1,
+      "2025": 1
+    }
+  },
+  {
+    "code": "24088",
+    "name": "Krishi Diploma Institute",
+    "district": "Natore",
+    "full_name": "24088 - Krishi Diploma Institute, Natore",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "3rd",
+      "4th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "17057",
+    "name": "Kurigram Polytechnic Institute",
+    "district": "Kurigram",
+    "full_name": "17057 - Kurigram Polytechnic Institute, Kurigram",
+    "total_rolls": 833,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 364,
+      "2025": 469
+    }
+  },
+  {
+    "code": "27085",
+    "name": "Kushtia City Polytechnic and Engineering Institute",
+    "district": "Kushtia",
+    "full_name": "27085 - Kushtia City Polytechnic and Engineering Institute, Kushtia",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "27079",
+    "name": "Kushtia Hazi Abul Hossain Institute of Technology",
+    "district": "Kushtia",
+    "full_name": "27079 - Kushtia Hazi Abul Hossain Institute of Technology, Kushtia",
+    "total_rolls": 28,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 21
+    }
+  },
+  {
+    "code": "27040",
+    "name": "Kushtia Polytechnic Institute",
+    "district": "Kushtia",
+    "full_name": "27040 - Kushtia Polytechnic Institute, Kushtia",
+    "total_rolls": 1035,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 315,
+      "2025": 720
+    }
+  },
+  {
+    "code": "27070",
+    "name": "Kustia Institute Of Science And Technology",
+    "district": "Kushtia",
+    "full_name": "27070 - Kustia Institute Of Science And Technology, Kushtia",
+    "total_rolls": 60,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 16,
+      "2025": 44
+    }
+  },
+  {
+    "code": "27078",
+    "name": "Kustia Institute of Engineering And Technology",
+    "district": "Kushtia",
+    "full_name": "27078 - Kustia Institute of Engineering And Technology, Kushtia",
+    "total_rolls": 11,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 8
+    }
+  },
+  {
+    "code": "67016",
+    "name": "Lakshmipur Polytechnic Institute",
+    "district": "Lakshmipur",
+    "full_name": "67016 - Lakshmipur Polytechnic Institute, Lakshmipur",
+    "total_rolls": 625,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 295,
+      "2025": 330
+    }
+  },
+  {
+    "code": "15077",
+    "name": "Lalmanirhat Ideal Polytechnic Institute",
+    "district": "Lalmanirhat",
+    "full_name": "15077 - Lalmanirhat Ideal Polytechnic Institute, Lalmanirhat",
+    "total_rolls": 27,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 11,
+      "2025": 16
+    }
+  },
+  {
+    "code": "12100",
+    "name": "Life Line Polytechnic Institute",
+    "district": "Thakurgaon",
+    "full_name": "12100 - Life Line Polytechnic Institute, Thakurgaon",
+    "total_rolls": 10,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 2
+    }
+  },
+  {
+    "code": "32040",
+    "name": "Lohagara Science And Technology Institute",
+    "district": "Narail",
+    "full_name": "32040 - Lohagara Science And Technology Institute, Narail",
+    "total_rolls": 0,
+    "semesters_present": [
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "65209",
+    "name": "MD. ABUL KALAM POLYTECHNIC INSTITUTE",
+    "district": "Cumilla",
+    "full_name": "65209 - MD. ABUL KALAM POLYTECHNIC INSTITUTE, Cumilla",
+    "total_rolls": 43,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 19,
+      "2025": 24
+    }
+  },
+  {
+    "code": "61014",
+    "name": "Madan Mohan College",
+    "district": "Sylhet",
+    "full_name": "61014 - Madan Mohan College, Sylhet",
+    "total_rolls": 4,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 1
+    }
+  },
+  {
+    "code": "52056",
+    "name": "Madhabdi Textile Engineering Institute",
+    "district": "Narsingdi",
+    "full_name": "52056 - Madhabdi Textile Engineering Institute, Narsingdi",
+    "total_rolls": 0,
+    "semesters_present": [
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "31041",
+    "name": "Magura College Of Engineering And Technology",
+    "district": "Magura",
+    "full_name": "31041 - Magura College Of Engineering And Technology, Magura",
+    "total_rolls": 37,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 10,
+      "2025": 27
+    }
+  },
+  {
+    "code": "31036",
+    "name": "Magura Polytechnic Institute",
+    "district": "Magura",
+    "full_name": "31036 - Magura Polytechnic Institute, Magura",
+    "total_rolls": 604,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 242,
+      "2025": 362
+    }
+  },
+  {
+    "code": "35066",
+    "name": "Mangrove Institute Of Science And Technology",
+    "district": "Khulna",
+    "full_name": "35066 - Mangrove Institute Of Science And Technology, Khulna",
+    "total_rolls": 323,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 149,
+      "2025": 174
+    }
+  },
+  {
+    "code": "37100",
+    "name": "Mathbaria Samabay Non Govt. Polytechnic Institute",
+    "district": "Pirojpur",
+    "full_name": "37100 - Mathbaria Samabay Non Govt. Polytechnic Institute, Pirojpur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "50123",
+    "name": "Mawts Institute Of Technology- Bangladesh (Mitb)",
+    "district": "Dhaka",
+    "full_name": "50123 - Mawts Institute Of Technology- Bangladesh (Mitb), Dhaka",
+    "total_rolls": 269,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 74,
+      "2025": 195
+    }
+  },
+  {
+    "code": "28024",
+    "name": "Meherpur College Of Engineering And Technology",
+    "district": "Meherpur",
+    "full_name": "28024 - Meherpur College Of Engineering And Technology, Meherpur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "16187",
+    "name": "Metropolitan Private Polytechnic Institute",
+    "district": "Rangpur",
+    "full_name": "16187 - Metropolitan Private Polytechnic Institute, Rangpur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "50112",
+    "name": "Micro Institute Of Technology",
+    "district": "Dhaka",
+    "full_name": "50112 - Micro Institute Of Technology, Dhaka",
+    "total_rolls": 23,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 15,
+      "2025": 8
+    }
+  },
+  {
+    "code": "70044",
+    "name": "Mips Institute Of Management And Technology",
+    "district": "Chattogram",
+    "full_name": "70044 - Mips Institute Of Management And Technology, Chattogram",
+    "total_rolls": 35,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 15,
+      "2025": 20
+    }
+  },
+  {
+    "code": "29022",
+    "name": "Mir Samsul Islam Polytechnic Institute",
+    "district": "Chuadanga",
+    "full_name": "29022 - Mir Samsul Islam Polytechnic Institute, Chuadanga",
+    "total_rolls": 11,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 11
+    }
+  },
+  {
+    "code": "50091",
+    "name": "Mirpur Institute Of Science And Technology",
+    "district": "Dhaka",
+    "full_name": "50091 - Mirpur Institute Of Science And Technology, Dhaka",
+    "total_rolls": 9,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 8
+    }
+  },
+  {
+    "code": "50455",
+    "name": "Mirpur Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50455 - Mirpur Polytechnic Institute, Dhaka",
+    "total_rolls": 44,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 15,
+      "2025": 29
+    }
+  },
+  {
+    "code": "16186",
+    "name": "Mithapukur Private Polytechnic Institute",
+    "district": "Rangpur",
+    "full_name": "16186 - Mithapukur Private Polytechnic Institute, Rangpur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "53222",
+    "name": "Model Institute Of Engineering And Technology",
+    "district": "Gazipur",
+    "full_name": "53222 - Model Institute Of Engineering And Technology, Gazipur",
+    "total_rolls": 12,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 7
+    }
+  },
+  {
+    "code": "53033",
+    "name": "Model Institute Of Science And Technology",
+    "district": "Gazipur",
+    "full_name": "53033 - Model Institute Of Science And Technology, Gazipur",
+    "total_rolls": 306,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 99,
+      "2025": 207
+    }
+  },
+  {
+    "code": "16224",
+    "name": "Model Polytechnic Institute",
+    "district": "Rangpur",
+    "full_name": "16224 - Model Polytechnic Institute, Rangpur",
+    "total_rolls": 59,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 16,
+      "2025": 43
+    }
+  },
+  {
+    "code": "58058",
+    "name": "Modern Institute of Science and Technology",
+    "district": "Netrokona",
+    "full_name": "58058 - Modern Institute of Science and Technology, Netrokona",
+    "total_rolls": 0,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "54136",
+    "name": "Modhupur Engineering College",
+    "district": "Tangail",
+    "full_name": "54136 - Modhupur Engineering College, Tangail",
+    "total_rolls": 0,
+    "semesters_present": [
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "50088",
+    "name": "Mohila Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50088 - Mohila Polytechnic Institute, Dhaka",
+    "total_rolls": 403,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 132,
+      "2025": 271
+    }
+  },
+  {
+    "code": "44048",
+    "name": "Mokarram-Hoorun Technical Institute (Mhti)",
+    "district": "Madaripur",
+    "full_name": "44048 - Mokarram-Hoorun Technical Institute (Mhti), Madaripur",
+    "total_rolls": 5,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 4
+    }
+  },
+  {
+    "code": "57128",
+    "name": "Momenshahi Technical And Engineering Institute",
+    "district": "Mymensingh",
+    "full_name": "57128 - Momenshahi Technical And Engineering Institute, Mymensingh",
+    "total_rolls": 64,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 15,
+      "2025": 49
+    }
+  },
+  {
+    "code": "33175",
+    "name": "Monirampur Model Polytechnic Institute (MMPI)",
+    "district": "Jashore",
+    "full_name": "33175 - Monirampur Model Polytechnic Institute (MMPI), Jashore",
+    "total_rolls": 0,
+    "semesters_present": [
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "53125",
+    "name": "Montage Polytechnic Institute",
+    "district": "Gazipur",
+    "full_name": "53125 - Montage Polytechnic Institute, Gazipur",
+    "total_rolls": 14,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 12
+    }
+  },
+  {
+    "code": "62024",
+    "name": "Moulvibazar Polytechnic Institute",
+    "district": "Moulvibazar",
+    "full_name": "62024 - Moulvibazar Polytechnic Institute, Moulvibazar",
+    "total_rolls": 318,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 189,
+      "2025": 129
+    }
+  },
+  {
+    "code": "65129",
+    "name": "Moynamoti Polytechnic Institute",
+    "district": "Cumilla",
+    "full_name": "65129 - Moynamoti Polytechnic Institute, Cumilla",
+    "total_rolls": 0,
+    "semesters_present": [
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "55123",
+    "name": "Muktijoddha Science and Technology College",
+    "district": "Jamalpur",
+    "full_name": "55123 - Muktijoddha Science and Technology College, Jamalpur",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 1
+    }
+  },
+  {
+    "code": "49021",
+    "name": "Munshiganj Polytechnic Institute",
+    "district": "Munshiganj",
+    "full_name": "49021 - Munshiganj Polytechnic Institute, Munshiganj",
+    "total_rolls": 899,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 443,
+      "2025": 456
+    }
+  },
+  {
+    "code": "54336",
+    "name": "Mushuddi Engineering And Technology Institute",
+    "district": "Tangail",
+    "full_name": "54336 - Mushuddi Engineering And Technology Institute, Tangail",
+    "total_rolls": 30,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th"
+    ],
+    "sessions": {
+      "2024": 16,
+      "2025": 14
+    }
+  },
+  {
+    "code": "33106",
+    "name": "Muslim Aid Institute Of Technology",
+    "district": "Jashore",
+    "full_name": "33106 - Muslim Aid Institute Of Technology, Jashore",
+    "total_rolls": 10,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 5
+    }
+  },
+  {
+    "code": "57118",
+    "name": "Mymensingh Institute Of Modern Technology",
+    "district": "Mymensingh",
+    "full_name": "57118 - Mymensingh Institute Of Modern Technology, Mymensingh",
+    "total_rolls": 8,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 4,
+      "2025": 4
+    }
+  },
+  {
+    "code": "57068",
+    "name": "Mymensingh Institute Of Science And Technology",
+    "district": "Mymensingh",
+    "full_name": "57068 - Mymensingh Institute Of Science And Technology, Mymensingh",
+    "total_rolls": 0,
+    "semesters_present": [
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "57067",
+    "name": "Mymensingh Polytechnic Institute",
+    "district": "Mymensingh",
+    "full_name": "57067 - Mymensingh Polytechnic Institute, Mymensingh",
+    "total_rolls": 1547,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 683,
+      "2025": 864
+    }
+  },
+  {
+    "code": "57175",
+    "name": "Mymensingh Private Polytechnic Institute",
+    "district": "Mymensingh",
+    "full_name": "57175 - Mymensingh Private Polytechnic Institute, Mymensingh",
+    "total_rolls": 10,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 4
+    }
+  },
+  {
+    "code": "50760",
+    "name": "N. Islam Institute of Science & Technology",
+    "district": "Dhaka",
+    "full_name": "50760 - N. Islam Institute of Science & Technology, Dhaka",
+    "total_rolls": 24,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 16,
+      "2025": 8
+    }
+  },
+  {
+    "code": "57352",
+    "name": "NANDAIL IDEAL POLYTECNIC INSTITUTE",
+    "district": "Mymensingh",
+    "full_name": "57352 - NANDAIL IDEAL POLYTECNIC INSTITUTE, Mymensingh",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "70316",
+    "name": "NON.GOVERNMENT SOUTHERN POLYTECNIC INSTITUTE",
+    "district": "Chattogram",
+    "full_name": "70316 - NON.GOVERNMENT SOUTHERN POLYTECNIC INSTITUTE, Chattogram",
+    "total_rolls": 9,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 8
+    }
+  },
+  {
+    "code": "50514",
+    "name": "Nabarun Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50514 - Nabarun Polytechnic Institute, Dhaka",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "21064",
+    "name": "Naogaon Polytechnic Institute",
+    "district": "Naogaon",
+    "full_name": "21064 - Naogaon Polytechnic Institute, Naogaon",
+    "total_rolls": 388,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 127,
+      "2025": 261
+    }
+  },
+  {
+    "code": "32030",
+    "name": "Narail Science and Technology Institute",
+    "district": "Narail",
+    "full_name": "32030 - Narail Science and Technology Institute, Narail",
+    "total_rolls": 2,
+    "semesters_present": [
+      "6th"
+    ],
+    "sessions": {
+      "2024": 2
+    }
+  },
+  {
+    "code": "51040",
+    "name": "Narayanganj Polytechnic Institute",
+    "district": "Narayanganj",
+    "full_name": "51040 - Narayanganj Polytechnic Institute, Narayanganj",
+    "total_rolls": 48,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 16,
+      "2025": 32
+    }
+  },
+  {
+    "code": "51043",
+    "name": "Narayangonj Engineering College",
+    "district": "Narayanganj",
+    "full_name": "51043 - Narayangonj Engineering College, Narayanganj",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "52034",
+    "name": "Narshingdi Polytechnic Academy",
+    "district": "Narsingdi",
+    "full_name": "52034 - Narshingdi Polytechnic Academy, Narsingdi",
+    "total_rolls": 130,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 75,
+      "2025": 55
+    }
+  },
+  {
+    "code": "52068",
+    "name": "Narsingdi Institute of Science and Technology",
+    "district": "Narsingdi",
+    "full_name": "52068 - Narsingdi Institute of Science and Technology, Narsingdi",
+    "total_rolls": 9,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 2
+    }
+  },
+  {
+    "code": "52041",
+    "name": "Narsingdi Polytechnic Institute",
+    "district": "Narsingdi",
+    "full_name": "52041 - Narsingdi Polytechnic Institute, Narsingdi",
+    "total_rolls": 511,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 218,
+      "2025": 293
+    }
+  },
+  {
+    "code": "52081",
+    "name": "Narsingdi Science and Engineering Institute",
+    "district": "Narsingdi",
+    "full_name": "52081 - Narsingdi Science and Engineering Institute, Narsingdi",
+    "total_rolls": 19,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 14
+    }
+  },
+  {
+    "code": "27145",
+    "name": "Nasir Uddin Biswas Non Govt. Polytechnic Institute",
+    "district": "Kushtia",
+    "full_name": "27145 - Nasir Uddin Biswas Non Govt. Polytechnic Institute, Kushtia",
+    "total_rolls": 82,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 35,
+      "2025": 47
+    }
+  },
+  {
+    "code": "57226",
+    "name": "Nasirabad Model Polytechnic Institute",
+    "district": "Mymensingh",
+    "full_name": "57226 - Nasirabad Model Polytechnic Institute, Mymensingh",
+    "total_rolls": 0,
+    "semesters_present": [
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "50402",
+    "name": "National Institute Of Engineering And Technology(NIET)",
+    "district": "Dhaka",
+    "full_name": "50402 - National Institute Of Engineering And Technology(NIET), Dhaka",
+    "total_rolls": 68,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 28,
+      "2025": 40
+    }
+  },
+  {
+    "code": "24127",
+    "name": "National Institute of Science and Technology",
+    "district": "Natore",
+    "full_name": "24127 - National Institute of Science and Technology, Natore",
+    "total_rolls": 4,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 4
+    }
+  },
+  {
+    "code": "70047",
+    "name": "National Institute of Technology",
+    "district": "Chattogram",
+    "full_name": "70047 - National Institute of Technology, Chattogram",
+    "total_rolls": 330,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 88,
+      "2025": 242
+    }
+  },
+  {
+    "code": "70049",
+    "name": "National Polytechnic College",
+    "district": "Chattogram",
+    "full_name": "70049 - National Polytechnic College, Chattogram",
+    "total_rolls": 337,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 164,
+      "2025": 173
+    }
+  },
+  {
+    "code": "46028",
+    "name": "National Polytechnic Institute",
+    "district": "Faridpur",
+    "full_name": "46028 - National Polytechnic Institute, Faridpur",
+    "total_rolls": 290,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 124,
+      "2025": 166
+    }
+  },
+  {
+    "code": "48035",
+    "name": "National Polytechnic Institute Manikganj",
+    "district": "Manikganj",
+    "full_name": "48035 - National Polytechnic Institute Manikganj, Manikganj",
+    "total_rolls": 420,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 190,
+      "2025": 230
+    }
+  },
+  {
+    "code": "50513",
+    "name": "National Professional Institute (NPI)",
+    "district": "Dhaka",
+    "full_name": "50513 - National Professional Institute (NPI), Dhaka",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "23071",
+    "name": "National Science Research And Technology College",
+    "district": "Rajshahi",
+    "full_name": "23071 - National Science Research And Technology College, Rajshahi",
+    "total_rolls": 16,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 9
+    }
+  },
+  {
+    "code": "24122",
+    "name": "Natore Engineering and Technology Institute",
+    "district": "Natore",
+    "full_name": "24122 - Natore Engineering and Technology Institute, Natore",
+    "total_rolls": 9,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 6
+    }
+  },
+  {
+    "code": "58041",
+    "name": "Netrakona Institute Of Science & Technology",
+    "district": "Netrokona",
+    "full_name": "58041 - Netrakona Institute Of Science & Technology, Netrokona",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "58053",
+    "name": "Netrakona Polytechnic and Textile Institute",
+    "district": "Netrokona",
+    "full_name": "58053 - Netrakona Polytechnic and Textile Institute, Netrokona",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 3
+    }
+  },
+  {
+    "code": "48045",
+    "name": "New Ideal Polytechnic Institute",
+    "district": "Manikganj",
+    "full_name": "48045 - New Ideal Polytechnic Institute, Manikganj",
+    "total_rolls": 5,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 3
+    }
+  },
+  {
+    "code": "25200",
+    "name": "New Model Polytechnic Institute",
+    "district": "Sirajganj",
+    "full_name": "25200 - New Model Polytechnic Institute, Sirajganj",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "14104",
+    "name": "Nilphamari Institute of Science and Technology (IST)",
+    "district": "Nilphamari",
+    "full_name": "14104 - Nilphamari Institute of Science and Technology (IST), Nilphamari",
+    "total_rolls": 65,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 39,
+      "2025": 26
+    }
+  },
+  {
+    "code": "68027",
+    "name": "Noakhali Ideal Polytechnic Institute",
+    "district": "Noakhali",
+    "full_name": "68027 - Noakhali Ideal Polytechnic Institute, Noakhali",
+    "total_rolls": 126,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 51,
+      "2025": 75
+    }
+  },
+  {
+    "code": "68073",
+    "name": "Noakhali Private Science and Engineering Institute",
+    "district": "Noakhali",
+    "full_name": "68073 - Noakhali Private Science and Engineering Institute, Noakhali",
+    "total_rolls": 9,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 1
+    }
+  },
+  {
+    "code": "68052",
+    "name": "Noakhali Universal Polytechnic Institute and Engineering College (NUPIEC)",
+    "district": "Noakhali",
+    "full_name": "68052 - Noakhali Universal Polytechnic Institute and Engineering College (NUPIEC), Noakhali",
+    "total_rolls": 1,
+    "semesters_present": [
+      "2nd",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "39132",
+    "name": "Nobarun Survey Institute",
+    "district": "Patuakhali",
+    "full_name": "39132 - Nobarun Survey Institute, Patuakhali",
+    "total_rolls": 20,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 14
+    }
+  },
+  {
+    "code": "19067",
+    "name": "Noble Polytechnic Institute",
+    "district": "Joypurhat",
+    "full_name": "19067 - Noble Polytechnic Institute, Joypurhat",
+    "total_rolls": 1,
+    "semesters_present": [
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "34097",
+    "name": "Nobojibon Polytechnic Institute",
+    "district": "Satkhira",
+    "full_name": "34097 - Nobojibon Polytechnic Institute, Satkhira",
+    "total_rolls": 14,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 9
+    }
+  },
+  {
+    "code": "15096",
+    "name": "North Bengal Islamic Institute of Science and Technology",
+    "district": "Lalmanirhat",
+    "full_name": "15096 - North Bengal Islamic Institute of Science and Technology, Lalmanirhat",
+    "total_rolls": 4,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 2
+    }
+  },
+  {
+    "code": "63029",
+    "name": "North East Ideal Polytechnic Institute",
+    "district": "Habiganj",
+    "full_name": "63029 - North East Ideal Polytechnic Institute, Habiganj",
+    "total_rolls": 18,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 12
+    }
+  },
+  {
+    "code": "35115",
+    "name": "North South Polytechnic Institute",
+    "district": "Khulna",
+    "full_name": "35115 - North South Polytechnic Institute, Khulna",
+    "total_rolls": 13,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 5
+    }
+  },
+  {
+    "code": "20093",
+    "name": "North-Bengle Institute Of Technology",
+    "district": "Bogura",
+    "full_name": "20093 - North-Bengle Institute Of Technology, Bogura",
+    "total_rolls": 46,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 10,
+      "2025": 36
+    }
+  },
+  {
+    "code": "50981",
+    "name": "Northern Institute Of Engineering & Technology",
+    "district": "Dhaka",
+    "full_name": "50981 - Northern Institute Of Engineering & Technology, Dhaka",
+    "total_rolls": 20,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 12
+    }
+  },
+  {
+    "code": "50160",
+    "name": "Northern Institute Of Science And Technology",
+    "district": "Dhaka",
+    "full_name": "50160 - Northern Institute Of Science And Technology, Dhaka",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "35176",
+    "name": "Northern Polytechnic Institute",
+    "district": "Khulna",
+    "full_name": "35176 - Northern Polytechnic Institute, Khulna",
+    "total_rolls": 0,
+    "semesters_present": [
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "30060",
+    "name": "Novel Polytechnic and Textile Institute",
+    "district": "Jhenaidah",
+    "full_name": "30060 - Novel Polytechnic and Textile Institute, Jhenaidah",
+    "total_rolls": 4,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 2
+    }
+  },
+  {
+    "code": "14147",
+    "name": "OFP NON.GOVERNMENT  INSTITUTE OF SCIENCE & TECHNOLOGY",
+    "district": "Nilphamari",
+    "full_name": "14147 - OFP NON.GOVERNMENT  INSTITUTE OF SCIENCE & TECHNOLOGY, Nilphamari",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 1
+    }
+  },
+  {
+    "code": "52062",
+    "name": "Orbit Institute of Engineering and Technology",
+    "district": "Narsingdi",
+    "full_name": "52062 - Orbit Institute of Engineering and Technology, Narsingdi",
+    "total_rolls": 34,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 26
+    }
+  },
+  {
+    "code": "13206",
+    "name": "Oriental Polytechnic Institute",
+    "district": "Dinajpur",
+    "full_name": "13206 - Oriental Polytechnic Institute, Dinajpur",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 3
+    }
+  },
+  {
+    "code": "",
+    "name": "Oxford Polytechnic Institute",
+    "district": "Magura",
+    "full_name": "Oxford Polytechnic Institute, Magura",
+    "total_rolls": 1,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 1
+    }
+  },
+  {
+    "code": "39156",
+    "name": "PDO Private Polytechnic Institute",
+    "district": "Patuakhali",
+    "full_name": "39156 - PDO Private Polytechnic Institute, Patuakhali",
+    "total_rolls": 0,
+    "semesters_present": [
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "26063",
+    "name": "Pabna Institute Of Science And Technology",
+    "district": "Pabna",
+    "full_name": "26063 - Pabna Institute Of Science And Technology, Pabna",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 5
+    }
+  },
+  {
+    "code": "26062",
+    "name": "Pabna Polytechnic Institute",
+    "district": "Pabna",
+    "full_name": "26062 - Pabna Polytechnic Institute, Pabna",
+    "total_rolls": 1509,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 705,
+      "2025": 804
+    }
+  },
+  {
+    "code": "26103",
+    "name": "Pabna Textile Engineering Institute",
+    "district": "Pabna",
+    "full_name": "26103 - Pabna Textile Engineering Institute, Pabna",
+    "total_rolls": 86,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 32,
+      "2025": 54
+    }
+  },
+  {
+    "code": "",
+    "name": "Pacific Engineering Institute",
+    "district": "Rangpur",
+    "full_name": "Pacific Engineering Institute, Rangpur",
+    "total_rolls": 2,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 2
+    }
+  },
+  {
+    "code": "23242",
+    "name": "Padma Institute of Technology",
+    "district": "Rajshahi",
+    "full_name": "23242 - Padma Institute of Technology, Rajshahi",
+    "total_rolls": 4,
+    "semesters_present": [
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 4
+    }
+  },
+  {
+    "code": "59076",
+    "name": "Pakundia Institute Of Technology",
+    "district": "Kishoreganj",
+    "full_name": "59076 - Pakundia Institute Of Technology, Kishoreganj",
+    "total_rolls": 10,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 8
+    }
+  },
+  {
+    "code": "47049",
+    "name": "Pangsha Polytechnic Institute",
+    "district": "Rajbari",
+    "full_name": "47049 - Pangsha Polytechnic Institute, Rajbari",
+    "total_rolls": 9,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 3
+    }
+  },
+  {
+    "code": "51045",
+    "name": "Park Polytechnic Institute",
+    "district": "Narayanganj",
+    "full_name": "51045 - Park Polytechnic Institute, Narayanganj",
+    "total_rolls": 80,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 25,
+      "2025": 55
+    }
+  },
+  {
+    "code": "39118",
+    "name": "Patuakhali Ideal Polytechnic Institute",
+    "district": "Patuakhali",
+    "full_name": "39118 - Patuakhali Ideal Polytechnic Institute, Patuakhali",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "39119",
+    "name": "Patuakhali Institute of Science and Technology (PIST)",
+    "district": "Patuakhali",
+    "full_name": "39119 - Patuakhali Institute of Science and Technology (PIST), Patuakhali",
+    "total_rolls": 0,
+    "semesters_present": [
+      "4th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "39051",
+    "name": "Patuakhali Polytechnic Institute",
+    "district": "Patuakhali",
+    "full_name": "39051 - Patuakhali Polytechnic Institute, Patuakhali",
+    "total_rolls": 580,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 266,
+      "2025": 314
+    }
+  },
+  {
+    "code": "15122",
+    "name": "Perfect Institute Of Science & Technology",
+    "district": "Lalmanirhat",
+    "full_name": "15122 - Perfect Institute Of Science & Technology, Lalmanirhat",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "18135",
+    "name": "Pioneer Polytechnic Institute",
+    "district": "Gaibandha",
+    "full_name": "18135 - Pioneer Polytechnic Institute, Gaibandha",
+    "total_rolls": 0,
+    "semesters_present": [
+      "4th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "12097",
+    "name": "Pirgonj Polytechnic Institute",
+    "district": "Thakurgaon",
+    "full_name": "12097 - Pirgonj Polytechnic Institute, Thakurgaon",
+    "total_rolls": 35,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 22,
+      "2025": 13
+    }
+  },
+  {
+    "code": "18065",
+    "name": "Polashbari Polytechnic Institute",
+    "district": "Gaibandha",
+    "full_name": "18065 - Polashbari Polytechnic Institute, Gaibandha",
+    "total_rolls": 29,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 26
+    }
+  },
+  {
+    "code": "22114",
+    "name": "Pollimangal Institute of Science and Technology",
+    "district": "Chapai Nawabganj",
+    "full_name": "22114 - Pollimangal Institute of Science and Technology, Chapai Nawabganj",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "5th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "26182",
+    "name": "Polytechnic Institute, Malifa",
+    "district": "Pabna",
+    "full_name": "26182 - Polytechnic Institute, Malifa, Pabna",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "5th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "23256",
+    "name": "Popular Polytechnic Institute",
+    "district": "Rajshahi",
+    "full_name": "23256 - Popular Polytechnic Institute, Rajshahi",
+    "total_rolls": 0,
+    "semesters_present": [
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "31074",
+    "name": "Presidency Private Institute of Technology",
+    "district": "Magura",
+    "full_name": "31074 - Presidency Private Institute of Technology, Magura",
+    "total_rolls": 2,
+    "semesters_present": [
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "29046",
+    "name": "Prime Institute of Science and Technology",
+    "district": "Chuadanga",
+    "full_name": "29046 - Prime Institute of Science and Technology, Chuadanga",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "50697",
+    "name": "Prince Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50697 - Prince Polytechnic Institute, Dhaka",
+    "total_rolls": 36,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 19,
+      "2025": 17
+    }
+  },
+  {
+    "code": "67053",
+    "name": "Principal Kazi Faruky Institute Of Science & Technology",
+    "district": "Lakshmipur",
+    "full_name": "67053 - Principal Kazi Faruky Institute Of Science & Technology, Lakshmipur",
+    "total_rolls": 55,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 21,
+      "2025": 34
+    }
+  },
+  {
+    "code": "70046",
+    "name": "Progressive Polytechnic Institute",
+    "district": "Chattogram",
+    "full_name": "70046 - Progressive Polytechnic Institute, Chattogram",
+    "total_rolls": 8,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 8
+    }
+  },
+  {
+    "code": "52167",
+    "name": "Protiva Polytechnic Institute",
+    "district": "Narsingdi",
+    "full_name": "52167 - Protiva Polytechnic Institute, Narsingdi",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "51042",
+    "name": "Pubergaon Polytechnic Institute",
+    "district": "Narayanganj",
+    "full_name": "51042 - Pubergaon Polytechnic Institute, Narayanganj",
+    "total_rolls": 36,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 15,
+      "2025": 21
+    }
+  },
+  {
+    "code": "13237",
+    "name": "Punarbhaba Private Institute of Science and Technology",
+    "district": "Dinajpur",
+    "full_name": "13237 - Punarbhaba Private Institute of Science and Technology, Dinajpur",
+    "total_rolls": 10,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 5
+    }
+  },
+  {
+    "code": "51062",
+    "name": "Purbachal Engineering Institute",
+    "district": "Narayanganj",
+    "full_name": "51062 - Purbachal Engineering Institute, Narayanganj",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "20253",
+    "name": "Purbo Bogra Polytechnic Institute",
+    "district": "Bogura",
+    "full_name": "20253 - Purbo Bogra Polytechnic Institute, Bogura",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 3
+    }
+  },
+  {
+    "code": "23119",
+    "name": "Puthia Polytechnic Institute",
+    "district": "Rajshahi",
+    "full_name": "23119 - Puthia Polytechnic Institute, Rajshahi",
+    "total_rolls": 7,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 2
+    }
+  },
+  {
+    "code": "27071",
+    "name": "Quamrul Islam Siddique Institute",
+    "district": "Kushtia",
+    "full_name": "27071 - Quamrul Islam Siddique Institute, Kushtia",
+    "total_rolls": 24,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 18
+    }
+  },
+  {
+    "code": "24193",
+    "name": "RDO Polytechnic Institute",
+    "district": "Natore",
+    "full_name": "24193 - RDO Polytechnic Institute, Natore",
+    "total_rolls": 10,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 9
+    }
+  },
+  {
+    "code": "11047",
+    "name": "Rainbow Polytechnic Institute",
+    "district": "Panchagarh",
+    "full_name": "11047 - Rainbow Polytechnic Institute, Panchagarh",
+    "total_rolls": 0,
+    "semesters_present": [
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "47037",
+    "name": "Rajbari College of Engineering And Technology",
+    "district": "Rajbari",
+    "full_name": "47037 - Rajbari College of Engineering And Technology, Rajbari",
+    "total_rolls": 5,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 3
+    }
+  },
+  {
+    "code": "47039",
+    "name": "Rajbari Non Govt. Polytechnic Institute",
+    "district": "Rajbari",
+    "full_name": "47039 - Rajbari Non Govt. Polytechnic Institute, Rajbari",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "50094",
+    "name": "Rajdhani Polytechnic And Textile College",
+    "district": "Dhaka",
+    "full_name": "50094 - Rajdhani Polytechnic And Textile College, Dhaka",
+    "total_rolls": 22,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 9,
+      "2025": 13
+    }
+  },
+  {
+    "code": "23287",
+    "name": "Rajshahi Engineering Institute",
+    "district": "Rajshahi",
+    "full_name": "23287 - Rajshahi Engineering Institute, Rajshahi",
+    "total_rolls": 0,
+    "semesters_present": [
+      "5th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "23106",
+    "name": "Rajshahi Govt. Survey Institute",
+    "district": "Rajshahi",
+    "full_name": "23106 - Rajshahi Govt. Survey Institute, Rajshahi",
+    "total_rolls": 138,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 64,
+      "2025": 74
+    }
+  },
+  {
+    "code": "23189",
+    "name": "Rajshahi Haji Abul Hossen Institute Of Technology",
+    "district": "Rajshahi",
+    "full_name": "23189 - Rajshahi Haji Abul Hossen Institute Of Technology, Rajshahi",
+    "total_rolls": 42,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 17,
+      "2025": 25
+    }
+  },
+  {
+    "code": "23204",
+    "name": "Rajshahi Institute Of Technology",
+    "district": "Rajshahi",
+    "full_name": "23204 - Rajshahi Institute Of Technology, Rajshahi",
+    "total_rolls": 44,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 11,
+      "2025": 33
+    }
+  },
+  {
+    "code": "23117",
+    "name": "Rajshahi Mohila Polytechnic Institute",
+    "district": "Rajshahi",
+    "full_name": "23117 - Rajshahi Mohila Polytechnic Institute, Rajshahi",
+    "total_rolls": 223,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 93,
+      "2025": 130
+    }
+  },
+  {
+    "code": "23105",
+    "name": "Rajshahi Polytechnic Institute",
+    "district": "Rajshahi",
+    "full_name": "23105 - Rajshahi Polytechnic Institute, Rajshahi",
+    "total_rolls": 1214,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 551,
+      "2025": 663
+    }
+  },
+  {
+    "code": "72017",
+    "name": "Rangamati CHT Polytechnic Institute",
+    "district": "Rangamati",
+    "full_name": "72017 - Rangamati CHT Polytechnic Institute, Rangamati",
+    "total_rolls": 28,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 16,
+      "2025": 12
+    }
+  },
+  {
+    "code": "16121",
+    "name": "Rangpur City Institute of Technology",
+    "district": "Rangpur",
+    "full_name": "16121 - Rangpur City Institute of Technology, Rangpur",
+    "total_rolls": 37,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 31
+    }
+  },
+  {
+    "code": "16154",
+    "name": "Rangpur Haji Abul Hossain Institute of Technology",
+    "district": "Rangpur",
+    "full_name": "16154 - Rangpur Haji Abul Hossain Institute of Technology, Rangpur",
+    "total_rolls": 24,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 4,
+      "2025": 20
+    }
+  },
+  {
+    "code": "",
+    "name": "Rangpur Ideal Institute Of  Technology",
+    "district": "Rangpur",
+    "full_name": "Rangpur Ideal Institute Of  Technology, Rangpur",
+    "total_rolls": 170,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 170
+    }
+  },
+  {
+    "code": "16100",
+    "name": "Rangpur Ideal Institute Of Technology",
+    "district": "Rangpur",
+    "full_name": "16100 - Rangpur Ideal Institute Of Technology, Rangpur",
+    "total_rolls": 257,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 257
+    }
+  },
+  {
+    "code": "16106",
+    "name": "Rangpur Institute Of Technology",
+    "district": "Rangpur",
+    "full_name": "16106 - Rangpur Institute Of Technology, Rangpur",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "16058",
+    "name": "Rangpur Polytechnic Institute",
+    "district": "Rangpur",
+    "full_name": "16058 - Rangpur Polytechnic Institute, Rangpur",
+    "total_rolls": 1420,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 497,
+      "2025": 923
+    }
+  },
+  {
+    "code": "12143",
+    "name": "Ranisankail Ideal Non-Govt. Polytechnic Institute",
+    "district": "Thakurgaon",
+    "full_name": "12143 - Ranisankail Ideal Non-Govt. Polytechnic Institute, Thakurgaon",
+    "total_rolls": 40,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 12,
+      "2025": 28
+    }
+  },
+  {
+    "code": "12122",
+    "name": "Ranisonkoil Polytechnic Institute",
+    "district": "Thakurgaon",
+    "full_name": "12122 - Ranisonkoil Polytechnic Institute, Thakurgaon",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 3
+    }
+  },
+  {
+    "code": "48043",
+    "name": "Raylla Abdul Jabbar Polytechnic Institute",
+    "district": "Manikganj",
+    "full_name": "48043 - Raylla Abdul Jabbar Polytechnic Institute, Manikganj",
+    "total_rolls": 5,
+    "semesters_present": [
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 2
+    }
+  },
+  {
+    "code": "53042",
+    "name": "Royal Institute Of Technology",
+    "district": "Gazipur",
+    "full_name": "53042 - Royal Institute Of Technology, Gazipur",
+    "total_rolls": 14,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 6
+    }
+  },
+  {
+    "code": "58059",
+    "name": "Rujal Shikka Polli Polytechnic Institute",
+    "district": "Netrokona",
+    "full_name": "58059 - Rujal Shikka Polli Polytechnic Institute, Netrokona",
+    "total_rolls": 10,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 9,
+      "2025": 1
+    }
+  },
+  {
+    "code": "57091",
+    "name": "Rumdo Institute Of Modern Technology",
+    "district": "Mymensingh",
+    "full_name": "57091 - Rumdo Institute Of Modern Technology, Mymensingh",
+    "total_rolls": 410,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 154,
+      "2025": 256
+    }
+  },
+  {
+    "code": "16119",
+    "name": "S F Ideal Polytecnic Institute",
+    "district": "Rangpur",
+    "full_name": "16119 - S F Ideal Polytecnic Institute, Rangpur",
+    "total_rolls": 1,
+    "semesters_present": [
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1
+    }
+  },
+  {
+    "code": "13158",
+    "name": "S R A Institute of Science and Technology",
+    "district": "Dinajpur",
+    "full_name": "13158 - S R A Institute of Science and Technology, Dinajpur",
+    "total_rolls": 121,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 54,
+      "2025": 67
+    }
+  },
+  {
+    "code": "50672",
+    "name": "S.M Tofazzal Hossain Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50672 - S.M Tofazzal Hossain Polytechnic Institute, Dhaka",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "50306",
+    "name": "S.S.R. Institute Of Technology And Management",
+    "district": "Dhaka",
+    "full_name": "50306 - S.S.R. Institute Of Technology And Management, Dhaka",
+    "total_rolls": 71,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 26,
+      "2025": 45
+    }
+  },
+  {
+    "code": "20192",
+    "name": "SAIC POLYTECHNIC INSTITUTE",
+    "district": "Bogura",
+    "full_name": "20192 - SAIC POLYTECHNIC INSTITUTE, Bogura",
+    "total_rolls": 33,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 16,
+      "2025": 17
+    }
+  },
+  {
+    "code": "70317",
+    "name": "SHIKALBAHA PRIVATE POLYTECNIC INSTITUTE",
+    "district": "Chattogram",
+    "full_name": "70317 - SHIKALBAHA PRIVATE POLYTECNIC INSTITUTE, Chattogram",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 2
+    }
+  },
+  {
+    "code": "54282",
+    "name": "SSS Non-Govt. Polytechnic Institute",
+    "district": "Tangail",
+    "full_name": "54282 - SSS Non-Govt. Polytechnic Institute, Tangail",
+    "total_rolls": 19,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 17
+    }
+  },
+  {
+    "code": "59089",
+    "name": "ST Institute of Science and Technology",
+    "district": "Kishoreganj",
+    "full_name": "59089 - ST Institute of Science and Technology, Kishoreganj",
+    "total_rolls": 4,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 2
+    }
+  },
+  {
+    "code": "65207",
+    "name": "SURHID A.K  POLYTECHNIC INSTITUTE",
+    "district": "Cumilla",
+    "full_name": "65207 - SURHID A.K  POLYTECHNIC INSTITUTE, Cumilla",
+    "total_rolls": 1,
+    "semesters_present": [
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "50116",
+    "name": "Saic Institute Of Management And Technology",
+    "district": "Dhaka",
+    "full_name": "50116 - Saic Institute Of Management And Technology, Dhaka",
+    "total_rolls": 220,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 74,
+      "2025": 146
+    }
+  },
+  {
+    "code": "74040",
+    "name": "Saikat Polytechnic Institute",
+    "district": "Cox's Bazar",
+    "full_name": "74040 - Saikat Polytechnic Institute, Cox's Bazar",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 3
+    }
+  },
+  {
+    "code": "50146",
+    "name": "Saj Institute Of Business And Technology",
+    "district": "Dhaka",
+    "full_name": "50146 - Saj Institute Of Business And Technology, Dhaka",
+    "total_rolls": 14,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 13
+    }
+  },
+  {
+    "code": "36005",
+    "name": "Sakina Azhar Technical  College",
+    "district": "Bagerhat",
+    "full_name": "36005 - Sakina Azhar Technical  College, Bagerhat",
+    "total_rolls": 0,
+    "semesters_present": [
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "17175",
+    "name": "Samia Azad Peivate Polytechnic Institute",
+    "district": "Kurigram",
+    "full_name": "17175 - Samia Azad Peivate Polytechnic Institute, Kurigram",
+    "total_rolls": 4,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 4
+    }
+  },
+  {
+    "code": "55160",
+    "name": "Sananda Bari Polytechnic Institute",
+    "district": "Jamalpur",
+    "full_name": "55160 - Sananda Bari Polytechnic Institute, Jamalpur",
+    "total_rolls": 0,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "55100",
+    "name": "Sarishabari Science and Technology College",
+    "district": "Jamalpur",
+    "full_name": "55100 - Sarishabari Science and Technology College, Jamalpur",
+    "total_rolls": 7,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 1
+    }
+  },
+  {
+    "code": "34048",
+    "name": "Satkhira Polytechnic Institute",
+    "district": "Satkhira",
+    "full_name": "34048 - Satkhira Polytechnic Institute, Satkhira",
+    "total_rolls": 356,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 163,
+      "2025": 193
+    }
+  },
+  {
+    "code": "52090",
+    "name": "Scholar Polytechnic Institute",
+    "district": "Narsingdi",
+    "full_name": "52090 - Scholar Polytechnic Institute, Narsingdi",
+    "total_rolls": 10,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 4
+    }
+  },
+  {
+    "code": "23217",
+    "name": "Shah Mokdum Polytechnic Institute Of Engineering Technology",
+    "district": "Rajshahi",
+    "full_name": "23217 - Shah Mokdum Polytechnic Institute Of Engineering Technology, Rajshahi",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "14103",
+    "name": "Shahebpara Polytechnic Institute",
+    "district": "Nilphamari",
+    "full_name": "14103 - Shahebpara Polytechnic Institute, Nilphamari",
+    "total_rolls": 2,
+    "semesters_present": [
+      "3rd",
+      "4th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 2
+    }
+  },
+  {
+    "code": "50518",
+    "name": "Shahid S.A Memorial Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50518 - Shahid S.A Memorial Polytechnic Institute, Dhaka",
+    "total_rolls": 25,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 18
+    }
+  },
+  {
+    "code": "63028",
+    "name": "Shahjalal Polytechnic Institute",
+    "district": "Habiganj",
+    "full_name": "63028 - Shahjalal Polytechnic Institute, Habiganj",
+    "total_rolls": 27,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 22
+    }
+  },
+  {
+    "code": "25174",
+    "name": "Shahzadpur Institute of Engineering & Technology",
+    "district": "Sirajganj",
+    "full_name": "25174 - Shahzadpur Institute of Engineering & Technology, Sirajganj",
+    "total_rolls": 18,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 10
+    }
+  },
+  {
+    "code": "16117",
+    "name": "Shamoly Ideal Textile and Engineering College",
+    "district": "Rangpur",
+    "full_name": "16117 - Shamoly Ideal Textile and Engineering College, Rangpur",
+    "total_rolls": 28,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 12,
+      "2025": 16
+    }
+  },
+  {
+    "code": "70235",
+    "name": "Shamshun Nahar Haroon Private Polytechnic Institute",
+    "district": "Chattogram",
+    "full_name": "70235 - Shamshun Nahar Haroon Private Polytechnic Institute, Chattogram",
+    "total_rolls": 39,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 21,
+      "2025": 18
+    }
+  },
+  {
+    "code": "43014",
+    "name": "Shariatpur Polytechnic Institute",
+    "district": "Shariatpur",
+    "full_name": "43014 - Shariatpur Polytechnic Institute, Shariatpur",
+    "total_rolls": 297,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 135,
+      "2025": 162
+    }
+  },
+  {
+    "code": "67014",
+    "name": "Shaymoli Ideal Engineering College",
+    "district": "Lakshmipur",
+    "full_name": "67014 - Shaymoli Ideal Engineering College, Lakshmipur",
+    "total_rolls": 93,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 44,
+      "2025": 49
+    }
+  },
+  {
+    "code": "64057",
+    "name": "Shebapolly Science And Polytechnic Institute",
+    "district": "Brahmanbaria",
+    "full_name": "64057 - Shebapolly Science And Polytechnic Institute, Brahmanbaria",
+    "total_rolls": 9,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 8
+    }
+  },
+  {
+    "code": "56038",
+    "name": "Sherpur Institute Of Information Technology",
+    "district": "Sherpur",
+    "full_name": "56038 - Sherpur Institute Of Information Technology, Sherpur",
+    "total_rolls": 2,
+    "semesters_present": [],
+    "sessions": {
+      "2024": 1,
+      "2025": 1
+    }
+  },
+  {
+    "code": "56037",
+    "name": "Sherpur Institute Of Science And Technology",
+    "district": "Sherpur",
+    "full_name": "56037 - Sherpur Institute Of Science And Technology, Sherpur",
+    "total_rolls": 50,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 17,
+      "2025": 33
+    }
+  },
+  {
+    "code": "56018",
+    "name": "Sherpur Polytechnic Institute",
+    "district": "Sherpur",
+    "full_name": "56018 - Sherpur Polytechnic Institute, Sherpur",
+    "total_rolls": 472,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 173,
+      "2025": 299
+    }
+  },
+  {
+    "code": "52123",
+    "name": "Shibpur Private Polytechnic Institute",
+    "district": "Narsingdi",
+    "full_name": "52123 - Shibpur Private Polytechnic Institute, Narsingdi",
+    "total_rolls": 5,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 5
+    }
+  },
+  {
+    "code": "50099",
+    "name": "Shyamoli Ideal Polytechnic Institute",
+    "district": "Dhaka",
+    "full_name": "50099 - Shyamoli Ideal Polytechnic Institute, Dhaka",
+    "total_rolls": 969,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 336,
+      "2025": 633
+    }
+  },
+  {
+    "code": "50956",
+    "name": "Simec Institute Of Technology",
+    "district": "Dhaka",
+    "full_name": "50956 - Simec Institute Of Technology, Dhaka",
+    "total_rolls": 5,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {
+      "2025": 5
+    }
+  },
+  {
+    "code": "25116",
+    "name": "Sirajganj Ideal Textile Engineering Institute",
+    "district": "Sirajganj",
+    "full_name": "25116 - Sirajganj Ideal Textile Engineering Institute, Sirajganj",
+    "total_rolls": 79,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 17,
+      "2025": 62
+    }
+  },
+  {
+    "code": "25117",
+    "name": "Sirajganj Institute Of Technology",
+    "district": "Sirajganj",
+    "full_name": "25117 - Sirajganj Institute Of Technology, Sirajganj",
+    "total_rolls": 23,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 15
+    }
+  },
+  {
+    "code": "25084",
+    "name": "Sirajganj Institute Of Textile Engineering And Technology",
+    "district": "Sirajganj",
+    "full_name": "25084 - Sirajganj Institute Of Textile Engineering And Technology, Sirajganj",
+    "total_rolls": 54,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 22,
+      "2025": 32
+    }
+  },
+  {
+    "code": "25064",
+    "name": "Sirajganj Polytechnic Institute",
+    "district": "Sirajganj",
+    "full_name": "25064 - Sirajganj Polytechnic Institute, Sirajganj",
+    "total_rolls": 488,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 227,
+      "2025": 261
+    }
+  },
+  {
+    "code": "57153",
+    "name": "Skabo Textile Engineering and Polytechnic Institute",
+    "district": "Mymensingh",
+    "full_name": "57153 - Skabo Textile Engineering and Polytechnic Institute, Mymensingh",
+    "total_rolls": 14,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 8,
+      "2025": 6
+    }
+  },
+  {
+    "code": "52165",
+    "name": "Smart Polytechnic Institute",
+    "district": "Narsingdi",
+    "full_name": "52165 - Smart Polytechnic Institute, Narsingdi",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "12119",
+    "name": "Social Polytechnic Institute",
+    "district": "Thakurgaon",
+    "full_name": "12119 - Social Polytechnic Institute, Thakurgaon",
+    "total_rolls": 27,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 24
+    }
+  },
+  {
+    "code": "23342",
+    "name": "Sopnochura Polytechnic Institute",
+    "district": "Rajshahi",
+    "full_name": "23342 - Sopnochura Polytechnic Institute, Rajshahi",
+    "total_rolls": 24,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 17,
+      "2025": 7
+    }
+  },
+  {
+    "code": "38074",
+    "name": "South Bangla Private Polytechnic Institute",
+    "district": "Barguna",
+    "full_name": "38074 - South Bangla Private Polytechnic Institute, Barguna",
+    "total_rolls": 13,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 11
+    }
+  },
+  {
+    "code": "30061",
+    "name": "South West Institute of Technology",
+    "district": "Jhenaidah",
+    "full_name": "30061 - South West Institute of Technology, Jhenaidah",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 6
+    }
+  },
+  {
+    "code": "20294",
+    "name": "Square Private Engineering Institute",
+    "district": "Bogura",
+    "full_name": "20294 - Square Private Engineering Institute, Bogura",
+    "total_rolls": 13,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 7
+    }
+  },
+  {
+    "code": "53041",
+    "name": "Sreepur Engineering College",
+    "district": "Gazipur",
+    "full_name": "53041 - Sreepur Engineering College, Gazipur",
+    "total_rolls": 2,
+    "semesters_present": [
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "19063",
+    "name": "Srijonshil Polytechnic Institute",
+    "district": "Joypurhat",
+    "full_name": "19063 - Srijonshil Polytechnic Institute, Joypurhat",
+    "total_rolls": 2,
+    "semesters_present": [],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "30125",
+    "name": "Srizony Polytechnic Institute",
+    "district": "Jhenaidah",
+    "full_name": "30125 - Srizony Polytechnic Institute, Jhenaidah",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "49046",
+    "name": "Standard Polytechnic Institute",
+    "district": "Munshiganj",
+    "full_name": "49046 - Standard Polytechnic Institute, Munshiganj",
+    "total_rolls": 16,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 4,
+      "2025": 12
+    }
+  },
+  {
+    "code": "34120",
+    "name": "Sundarban College of Technology",
+    "district": "Satkhira",
+    "full_name": "34120 - Sundarban College of Technology, Satkhira",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "35130",
+    "name": "Sundarban Institute Of Technology",
+    "district": "Khulna",
+    "full_name": "35130 - Sundarban Institute Of Technology, Khulna",
+    "total_rolls": 0,
+    "semesters_present": [
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "60022",
+    "name": "Suranjit Sen Gupta Polytechnic Institute",
+    "district": "Sunamganj",
+    "full_name": "60022 - Suranjit Sen Gupta Polytechnic Institute, Sunamganj",
+    "total_rolls": 24,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 15,
+      "2025": 9
+    }
+  },
+  {
+    "code": "61016",
+    "name": "Sylhet Polytechnic Institute",
+    "district": "Sylhet",
+    "full_name": "61016 - Sylhet Polytechnic Institute, Sylhet",
+    "total_rolls": 1190,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 395,
+      "2025": 795
+    }
+  },
+  {
+    "code": "61081",
+    "name": "Sylhet Professional Technical Institute",
+    "district": "Sylhet",
+    "full_name": "61081 - Sylhet Professional Technical Institute, Sylhet",
+    "total_rolls": 23,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 16
+    }
+  },
+  {
+    "code": "16167",
+    "name": "TMSS Polytechnic Institute",
+    "district": "Rangpur",
+    "full_name": "16167 - TMSS Polytechnic Institute, Rangpur",
+    "total_rolls": 223,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 100,
+      "2025": 123
+    }
+  },
+  {
+    "code": "20287",
+    "name": "TMSS Private Institute of Science and ICT",
+    "district": "Bogura",
+    "full_name": "20287 - TMSS Private Institute of Science and ICT, Bogura",
+    "total_rolls": 95,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 36,
+      "2025": 59
+    }
+  },
+  {
+    "code": "19086",
+    "name": "TMSS Private Polytechnic Institute (TPI), Joypurhat",
+    "district": "Joypurhat",
+    "full_name": "19086 - TMSS Private Polytechnic Institute (TPI), Joypurhat, Joypurhat",
+    "total_rolls": 70,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 42,
+      "2025": 28
+    }
+  },
+  {
+    "code": "20097",
+    "name": "TMSS Technical Institute",
+    "district": "Bogura",
+    "full_name": "20097 - TMSS Technical Institute, Bogura",
+    "total_rolls": 230,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 96,
+      "2025": 134
+    }
+  },
+  {
+    "code": "20202",
+    "name": "TMSS Textile Engineering Institute",
+    "district": "Bogura",
+    "full_name": "20202 - TMSS Textile Engineering Institute, Bogura",
+    "total_rolls": 116,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 46,
+      "2025": 70
+    }
+  },
+  {
+    "code": "54131",
+    "name": "Tangail Institute Of Science And Technology",
+    "district": "Tangail",
+    "full_name": "54131 - Tangail Institute Of Science And Technology, Tangail",
+    "total_rolls": 8,
+    "semesters_present": [
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 8
+    }
+  },
+  {
+    "code": "54049",
+    "name": "Tangail Polytechnic Institute",
+    "district": "Tangail",
+    "full_name": "54049 - Tangail Polytechnic Institute, Tangail",
+    "total_rolls": 976,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 390,
+      "2025": 586
+    }
+  },
+  {
+    "code": "19078",
+    "name": "Technological Institute Joypurhat",
+    "district": "Joypurhat",
+    "full_name": "19078 - Technological Institute Joypurhat, Joypurhat",
+    "total_rolls": 9,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 3
+    }
+  },
+  {
+    "code": "12110",
+    "name": "Thakurgaon Polytechnic And Textile Institute",
+    "district": "Thakurgaon",
+    "full_name": "12110 - Thakurgaon Polytechnic And Textile Institute, Thakurgaon",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st",
+      "3rd",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "12053",
+    "name": "Thakurgaon Polytechnic Institute",
+    "district": "Thakurgaon",
+    "full_name": "12053 - Thakurgaon Polytechnic Institute, Thakurgaon",
+    "total_rolls": 642,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 264,
+      "2025": 378
+    }
+  },
+  {
+    "code": "23107",
+    "name": "The North Polytechnic Institute",
+    "district": "Rajshahi",
+    "full_name": "23107 - The North Polytechnic Institute, Rajshahi",
+    "total_rolls": 2,
+    "semesters_present": [
+      "3rd",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "33158",
+    "name": "Tokyo Bangla Polytechnic Institute",
+    "district": "Jashore",
+    "full_name": "33158 - Tokyo Bangla Polytechnic Institute, Jashore",
+    "total_rolls": 0,
+    "semesters_present": [
+      "6th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "61170",
+    "name": "UCEP Hafiz Mazumdar Institute of Science & Technology, Sylhet",
+    "district": "Sylhet",
+    "full_name": "61170 - UCEP Hafiz Mazumdar Institute of Science & Technology, Sylhet, Sylhet",
+    "total_rolls": 1,
+    "semesters_present": [
+      "1st"
+    ],
+    "sessions": {
+      "2025": 1
+    }
+  },
+  {
+    "code": "70359",
+    "name": "UCEP Institute of Science & Technology, Ambagan",
+    "district": "Chattogram",
+    "full_name": "70359 - UCEP Institute of Science & Technology, Ambagan, Chattogram",
+    "total_rolls": 7,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {
+      "2025": 7
+    }
+  },
+  {
+    "code": "53238",
+    "name": "UCEP Institute of Science & Technology, Gazipur",
+    "district": "Gazipur",
+    "full_name": "53238 - UCEP Institute of Science & Technology, Gazipur, Gazipur",
+    "total_rolls": 26,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {
+      "2024": 3,
+      "2025": 23
+    }
+  },
+  {
+    "code": "501054",
+    "name": "UCEP Institute of Science & Technology, Jatrabari",
+    "district": "Dhaka",
+    "full_name": "501054 - UCEP Institute of Science & Technology, Jatrabari, Dhaka",
+    "total_rolls": 7,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {
+      "2025": 7
+    }
+  },
+  {
+    "code": "16234",
+    "name": "UCEP Institute of Science & Technology, Rangpur",
+    "district": "Rangpur",
+    "full_name": "16234 - UCEP Institute of Science & Technology, Rangpur, Rangpur",
+    "total_rolls": 25,
+    "semesters_present": [
+      "1st",
+      "2nd"
+    ],
+    "sessions": {
+      "2024": 2,
+      "2025": 23
+    }
+  },
+  {
+    "code": "50597",
+    "name": "UCEP Institute of Science And Technology",
+    "district": "Dhaka",
+    "full_name": "50597 - UCEP Institute of Science And Technology, Dhaka",
+    "total_rolls": 374,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 135,
+      "2025": 239
+    }
+  },
+  {
+    "code": "35286",
+    "name": "UCEP Mohsin Institute of Science & Technology, Khulna",
+    "district": "Khulna",
+    "full_name": "35286 - UCEP Mohsin Institute of Science & Technology, Khulna, Khulna",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "14139",
+    "name": "UST Non Govt. Polytechnic Institute",
+    "district": "Nilphamari",
+    "full_name": "14139 - UST Non Govt. Polytechnic Institute, Nilphamari",
+    "total_rolls": 30,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 18,
+      "2025": 12
+    }
+  },
+  {
+    "code": "17049",
+    "name": "Ulipur Science And Technology Institute",
+    "district": "Kurigram",
+    "full_name": "17049 - Ulipur Science And Technology Institute, Kurigram",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "3rd",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "25125",
+    "name": "Ullahpara Polytechnic and Textile Engineering Institute",
+    "district": "Sirajganj",
+    "full_name": "25125 - Ullahpara Polytechnic and Textile Engineering Institute, Sirajganj",
+    "total_rolls": 11,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 10
+    }
+  },
+  {
+    "code": "18136",
+    "name": "Unique Polytechnic Institute",
+    "district": "Gaibandha",
+    "full_name": "18136 - Unique Polytechnic Institute, Gaibandha",
+    "total_rolls": 3,
+    "semesters_present": [
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 2
+    }
+  },
+  {
+    "code": "50416",
+    "name": "United College Of Aviation Science And Management",
+    "district": "Dhaka",
+    "full_name": "50416 - United College Of Aviation Science And Management, Dhaka",
+    "total_rolls": 6,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th"
+    ],
+    "sessions": {
+      "2024": 1,
+      "2025": 5
+    }
+  },
+  {
+    "code": "42099",
+    "name": "United Polytechnic Institute",
+    "district": "Barishal",
+    "full_name": "42099 - United Polytechnic Institute, Barishal",
+    "total_rolls": 16,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 10
+    }
+  },
+  {
+    "code": "50155",
+    "name": "Universal Institute Of Business And Technology",
+    "district": "Dhaka",
+    "full_name": "50155 - Universal Institute Of Business And Technology, Dhaka",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "4th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "21133",
+    "name": "Universal Polytecnic Institute",
+    "district": "Naogaon",
+    "full_name": "21133 - Universal Polytecnic Institute, Naogaon",
+    "total_rolls": 4,
+    "semesters_present": [
+      "5th"
+    ],
+    "sessions": {
+      "2024": 4
+    }
+  },
+  {
+    "code": "13140",
+    "name": "Upa Shaher Textile Engineering Institute",
+    "district": "Dinajpur",
+    "full_name": "13140 - Upa Shaher Textile Engineering Institute, Dinajpur",
+    "total_rolls": 19,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 5,
+      "2025": 14
+    }
+  },
+  {
+    "code": "18101",
+    "name": "Uttar Bango Engineering Institute",
+    "district": "Gaibandha",
+    "full_name": "18101 - Uttar Bango Engineering Institute, Gaibandha",
+    "total_rolls": 20,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 11,
+      "2025": 9
+    }
+  },
+  {
+    "code": "50276",
+    "name": "Uttara Engineering College",
+    "district": "Dhaka",
+    "full_name": "50276 - Uttara Engineering College, Dhaka",
+    "total_rolls": 46,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 12,
+      "2025": 34
+    }
+  },
+  {
+    "code": "16126",
+    "name": "Uttara Polytechnic Institute",
+    "district": "Rangpur",
+    "full_name": "16126 - Uttara Polytechnic Institute, Rangpur",
+    "total_rolls": 48,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 14,
+      "2025": 34
+    }
+  },
+  {
+    "code": "13204",
+    "name": "Uttaron Polytechnic Institute",
+    "district": "Dinajpur",
+    "full_name": "13204 - Uttaron Polytechnic Institute, Dinajpur",
+    "total_rolls": 16,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 9
+    }
+  },
+  {
+    "code": "57174",
+    "name": "Valuka Engineering Institute",
+    "district": "Mymensingh",
+    "full_name": "57174 - Valuka Engineering Institute, Mymensingh",
+    "total_rolls": 14,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 7
+    }
+  },
+  {
+    "code": "57156",
+    "name": "Valuka Institute of Modern Technology",
+    "district": "Mymensingh",
+    "full_name": "57156 - Valuka Institute of Modern Technology, Mymensingh",
+    "total_rolls": 2,
+    "semesters_present": [
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "57143",
+    "name": "Valuka Textile Engineering Institute",
+    "district": "Mymensingh",
+    "full_name": "57143 - Valuka Textile Engineering Institute, Mymensingh",
+    "total_rolls": 3,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "6th"
+    ],
+    "sessions": {
+      "2025": 3
+    }
+  },
+  {
+    "code": "17103",
+    "name": "Vesspar Institute of Engineering and Technology",
+    "district": "Kurigram",
+    "full_name": "17103 - Vesspar Institute of Engineering and Technology, Kurigram",
+    "total_rolls": 2,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2025": 2
+    }
+  },
+  {
+    "code": "17093",
+    "name": "Vision Polytechnic Institute",
+    "district": "Kurigram",
+    "full_name": "17093 - Vision Polytechnic Institute, Kurigram",
+    "total_rolls": 13,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 6,
+      "2025": 7
+    }
+  },
+  {
+    "code": "29044",
+    "name": "Vqueen's Institute of Technology",
+    "district": "Chuadanga",
+    "full_name": "29044 - Vqueen's Institute of Technology, Chuadanga",
+    "total_rolls": 0,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "6th",
+      "8th"
+    ],
+    "sessions": {}
+  },
+  {
+    "code": "51050",
+    "name": "Western Ideal Institute",
+    "district": "Narayanganj",
+    "full_name": "51050 - Western Ideal Institute, Narayanganj",
+    "total_rolls": 27,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 14,
+      "2025": 13
+    }
+  },
+  {
+    "code": "50512",
+    "name": "Western Ideal Institute(WII)",
+    "district": "Dhaka",
+    "full_name": "50512 - Western Ideal Institute(WII), Dhaka",
+    "total_rolls": 25,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 12,
+      "2025": 13
+    }
+  },
+  {
+    "code": "25169",
+    "name": "Western Institute of Science And Technology",
+    "district": "Sirajganj",
+    "full_name": "25169 - Western Institute of Science And Technology, Sirajganj",
+    "total_rolls": 18,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 7,
+      "2025": 11
+    }
+  },
+  {
+    "code": "23281",
+    "name": "Xylia Institute of Engineering Science and Technology",
+    "district": "Rajshahi",
+    "full_name": "23281 - Xylia Institute of Engineering Science and Technology, Rajshahi",
+    "total_rolls": 28,
+    "semesters_present": [
+      "1st",
+      "2nd",
+      "3rd",
+      "6th",
+      "8th"
+    ],
+    "sessions": {
+      "2024": 14,
+      "2025": 14
+    }
+  }
+]

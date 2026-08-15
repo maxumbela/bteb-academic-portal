@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BTEB Admin Portal • Secure Control Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. AUTHENTICATION & LOGIN GATE (Appears when not authenticated)
+       ========================================================================= -->
+  <div class="auth-overlay" id="authOverlay">
+    <div class="auth-card">
+      <div class="auth-header">
+        <div class="auth-logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M12 8v4M12 16h.01"/>
+          </svg>
+        </div>
+        <h2>BTEB Admin Portal</h2>
+        <p>Restricted Access • Supabase Enterprise Security Gate</p>
+      </div>
+
+      <form id="adminLoginForm" class="auth-form" onsubmit="return false;">
+        <div class="form-group">
+          <label for="adminUsername">Admin Username or Email</label>
+          <div class="input-with-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <input type="text" id="adminUsername" placeholder="e.g. admin" required autofocus autocomplete="username" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="adminPassword">Security Password</label>
+          <div class="input-with-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <input type="password" id="adminPassword" placeholder="••••••••••••" required autocomplete="current-password" />
+          </div>
+        </div>
+
+        <div class="auth-alert" id="loginErrorAlert" style="display: none;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <span id="loginErrorMsg">Invalid credentials. Access denied.</span>
+        </div>
+
+        <button type="submit" class="btn-auth-submit" id="btnAdminLogin">
+          <span>Authenticate & Access Dashboard</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+
+        <div class="auth-footer-hint">
+          <span>Protected by Supabase Relational Auth & RLS Policies.</span>
+          <a href="/" class="back-link">← Return to Public User Portal</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       2. MAIN PROTECTED ADMIN APP LAYOUT (Hidden until authenticated)
+       ========================================================================= -->
+  <div class="admin-app" id="adminApp" style="display: none;">
+
+    <!-- Mobile Backdrop Overlay -->
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside class="admin-sidebar" id="adminSidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h3>BTEB Admin</h3>
+          <span class="badge-role">SUPERADMIN</span>
+        </div>
+        <button class="sidebar-close-btn" id="btnCloseSidebar" aria-label="Close menu">✕</button>
+      </div>
+
+      <div class="sidebar-cloud-status">
+        <span class="status-dot-emerald"></span>
+        <div class="cloud-status-text">
+          <strong>Supabase: beLovea</strong>
+          <span>Connected • 230k+ Rows</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-menu">
+        <button class="nav-item active" data-view="view-overview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span>Dashboard Overview</span>
+        </button>
+        <button class="nav-item" data-view="view-candidates">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Candidates Manager</span>
+        </button>
+        <button class="nav-item" data-view="view-notices">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span>Notices Manager</span>
+        </button>
+        <button class="nav-item" data-view="view-exam-routines">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span>Exam Routines</span>
+        </button>
+        <button class="nav-item" data-view="view-books">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Booklist Manager</span>
+        </button>
+        <button class="nav-item" data-view="view-institutes">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 11h4M6 15h4M14 11h4M14 15h4M12 3l9 4H3l9-4z"/></svg>
+          <span>Institutes Directory</span>
+        </button>
+        <button class="nav-item" data-view="view-subjects">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10M6 10h10M6 14h6"/></svg>
+          <span>Subject Directory</span>
+        </button>
+        <button class="nav-item" data-view="view-sync">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          <span>Result Ingest & Sync</span>
+        </button>
+        <button class="nav-item" data-view="view-audit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          <span>Audit Logs & Security</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="/" target="_blank" class="sidebar-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          <span>Open Public Portal</span>
+        </a>
+        <button class="btn-logout" id="btnLogout">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          <span>Sign Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="admin-main">
+      <!-- Top Bar -->
+      <header class="admin-topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle-btn" id="btnToggleSidebar" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div class="page-breadcrumb">
+            <span class="bread-root">Admin</span> / <span class="bread-active" id="currentViewTitle">Dashboard Overview</span>
+          </div>
+          <div class="mobile-brand-title">
+            <span class="main-title" id="mobileMainTitle">Candidate Records</span>
+            <span class="sub-title" id="mobileSubTitle">Manager</span>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="cloud-indicator-pill">
+            <span class="status-dot-emerald"></span>
+            <span>Supabase PostgreSQL (beLovea)</span>
+          </div>
+          <button class="theme-btn" id="adminThemeToggle" title="Toggle theme">
+            <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <div class="user-profile-badge">
+            <div class="user-avatar">AD</div>
+            <div class="user-info">
+              <strong id="loggedAdminName">Administrator</strong>
+              <span>admin@bteb.gov.bd</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- View Containers -->
+      <div class="admin-content-wrap">
+
+        <!-- VIEW 1: OVERVIEW DASHBOARD -->
+        <section class="admin-view active" id="view-overview">
+          <div class="view-header">
+            <div>
+              <h2>BTEB System Control & Supabase Metrics</h2>
+              <p>Real-time relational database state, cloud telemetry, and system actions.</p>
+            </div>
+            <div class="view-actions">
+              <button class="btn btn-emerald" id="btnQuickSync">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+                <span>Fast Supabase Sync</span>
+              </button>
+              <button class="btn btn-secondary" id="btnRefreshAdminData">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+                <span>Refresh Metrics</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- KPI Cards Grid -->
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-icon bg-emerald"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+              <div class="metric-data">
+                <span class="metric-label">TOTAL CANDIDATES (ROLLS)</span>
+                <strong class="metric-value" id="ovCandidatesCount">182,860</strong>
+                <span class="metric-sub">Supabase `public.candidates`</span>
+              </div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-icon bg-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/></svg></div>
+              <div class="metric-data">
+                <span class="metric-label">SEMESTER EXAM RECORDS</span>
+                <strong class="metric-value" id="ovSemResultsCount">175,799</strong>
+                <span class="metric-sub">Supabase `public.semester_results`</span>
+              </div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-icon bg-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+              <div class="metric-data">
+                <span class="metric-label">RE-SCRUTINY RECORDS</span>
+                <strong class="metric-value" id="ovRescrutinyCount">55,002</strong>
+                <span class="metric-sub">Supabase `public.rescrutiny_records`</span>
+              </div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-icon bg-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 7v14M21 7v14M6 11h4M6 15h4M14 11h4M14 15h4M12 3l9 4H3l9-4z"/></svg></div>
+              <div class="metric-data">
+                <span class="metric-label">POLYTECHNIC INSTITUTES</span>
+                <strong class="metric-value" id="ovInstitutesCount">491</strong>
+                <span class="metric-sub">Supabase `public.institutes`</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Overview Grid (Recent Activity & Health) -->
+          <div class="dash-two-col">
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>System Status & Cloud Coordinates</h3>
+                <span class="badge-tag">ONLINE</span>
+              </div>
+              <div class="config-table-wrap">
+                <table class="config-table">
+                  <tbody>
+                    <tr><td>Supabase Project ID:</td><td><code>ttxbystyaiqhdisdhxvj</code> (Belovea)</td></tr>
+                    <tr><td>PostgreSQL Endpoint:</td><td><code>https://ttxbystyaiqhdisdhxvj.supabase.co</code></td></tr>
+                    <tr><td>Auth Engine:</td><td>PostgreSQL RLS & Service Role Tokens</td></tr>
+                    <tr><td>Curriculum Subjects:</td><td><strong id="ovSubjectsCount">527</strong> Verified BTEB Courses</td></tr>
+                    <tr><td>Local In-Memory Cache:</td><td>Active (Instant &lt;1ms search speed)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>Recent Admin Actions & Audit Trail</h3>
+                <button class="btn-text" onclick="switchAdminView('view-audit')">View All →</button>
+              </div>
+              <div class="mini-audit-list" id="miniAuditList">
+                <div class="audit-item">
+                  <span class="audit-dot"></span>
+                  <div class="audit-info">
+                    <strong>Admin System Login</strong>
+                    <span>Authenticated via Supabase admin_users</span>
+                  </div>
+                  <time>Just now</time>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             VIEW 2: CANDIDATES MANAGER (EXACT SCREENSHOT REDESIGN)
+             =================================================================== -->
+        <section class="admin-view" id="view-candidates">
+          <div class="view-header cand-desktop-header">
+            <div>
+              <h2>Candidate Records Management</h2>
+              <p>Direct roll search, GPA editor, referred subject management, and Supabase cloud synchronization.</p>
+            </div>
+            <div class="view-actions">
+              <button class="btn btn-emerald" id="btnAddNewCandidateModalDesk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                <span>+ Add New Candidate</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Top 4-Column KPI Stats Card (Matches Screenshot Exactly) -->
+          <div class="cand-kpi-bar-mobile">
+            <div class="cand-kpi-item active" data-status="all">
+              <div class="cand-kpi-icon bg-emerald-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <span class="cand-kpi-label">All Candidates</span>
+              <strong class="cand-kpi-num text-emerald" id="candStatAllCount">182,860</strong>
+            </div>
+
+            <div class="cand-kpi-item" data-status="passed">
+              <div class="cand-kpi-icon bg-emerald-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <span class="cand-kpi-label">Passed</span>
+              <strong class="cand-kpi-num text-emerald" id="candStatPassedCount">165,240</strong>
+            </div>
+
+            <div class="cand-kpi-item" data-status="referred">
+              <div class="cand-kpi-icon bg-amber-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="18" y1="8" x2="23" y2="13"/><line x1="23" y1="8" x2="18" y2="13"/></svg>
+              </div>
+              <span class="cand-kpi-label">Referred Backlogs</span>
+              <strong class="cand-kpi-num text-amber" id="candStatReferredCount">17,620</strong>
+            </div>
+
+            <div class="cand-kpi-item" id="candKpiSyncBtn">
+              <div class="cand-kpi-icon bg-purple-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+              </div>
+              <span class="cand-kpi-label">Synced</span>
+              <strong class="cand-kpi-num text-purple">Supabase</strong>
+            </div>
+          </div>
+
+          <!-- Mobile Search & Filter Toolbar -->
+          <div class="cand-mobile-search-section">
+            <div class="cand-mobile-search-row">
+              <div class="cand-mobile-search-input-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="text" id="candSearchInput" placeholder="Search by roll no. or institute name..." />
+              </div>
+              <button class="cand-mobile-filter-btn" id="btnToggleCandFilterSheet" title="Filter Settings">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+              </button>
+            </div>
+
+            <!-- Full Width Add Button -->
+            <button class="btn btn-emerald cand-mobile-add-btn" id="btnAddNewCandidateModal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <span>+ Add New Candidate</span>
+            </button>
+          </div>
+
+          <!-- Mobile Section Title Bar -->
+          <div class="cand-section-header-row">
+            <h3 class="cand-section-title">Candidates</h3>
+            <button class="cand-sort-btn" id="btnSortCandidates">
+              <span>Sort</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="6" y1="12" x2="18" y2="12"/><line x1="8" y1="18" x2="16" y2="18"/></svg>
+            </button>
+          </div>
+
+          <select id="candStatusFilter" class="filter-select" style="display:none;">
+            <option value="all">All Statuses</option>
+            <option value="passed">Passed Only</option>
+            <option value="referred">Referred Backlogs Only</option>
+          </select>
+
+          <!-- Adaptive Candidate Views (Desktop Table + Mobile Exact Card Feed) -->
+          <div class="cand-view-container">
+            
+            <!-- DESKTOP VIEW: Data Table (Auto active on >= 900px) -->
+            <div class="cand-desktop-table-wrap">
+              <div class="table-responsive">
+                <table class="admin-table" id="candidatesTable">
+                  <thead>
+                    <tr>
+                      <th style="width: 110px;">Roll Number</th>
+                      <th>Polytechnic Institute Name</th>
+                      <th style="width: 120px;">District</th>
+                      <th style="width: 130px;">Status</th>
+                      <th style="width: 100px;">CGPA</th>
+                      <th>Referred Subjects</th>
+                      <th style="width: 140px; text-align:right;">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="candidatesTbody">
+                    <!-- Injected dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- MOBILE VIEW: Exact Pixel-Perfect Candidate Cards Feed (Auto active on <= 899px) -->
+            <div class="cand-mobile-cards-feed" id="candidatesMobileFeed">
+              <!-- Injected dynamically on mobile -->
+            </div>
+
+            <!-- Pagination Bar -->
+            <div class="pagination-bar" id="candidatesPagination">
+              <span id="candPageInfo">Showing 1 to 50 of candidates</span>
+              <div class="pagination-controls">
+                <button class="btn btn-secondary" id="btnPrevPage">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+                  <span>Previous</span>
+                </button>
+                <button class="btn btn-emerald" id="btnNextPage">
+                  <span>Next Page</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 3: INSTITUTES DIRECTORY -->
+        <section class="admin-view" id="view-institutes">
+          <div class="view-header">
+            <div>
+              <h2>Polytechnic Institutes Directory</h2>
+              <p>All 491 government and private technical institutions registered in Supabase.</p>
+            </div>
+          </div>
+
+          <div class="admin-filter-bar">
+            <div class="search-input-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="text" id="adminInstSearch" placeholder="Search institute name or code..." />
+            </div>
+            <select id="adminDistrictFilter" class="filter-select">
+              <option value="all">All Districts (64)</option>
+            </select>
+          </div>
+
+          <div class="panel-card">
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Code</th>
+                    <th>Institute Name</th>
+                    <th>District</th>
+                    <th>Enrolled Candidates</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="adminInstTbody">
+                  <!-- Injected dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 4: SUBJECT DIRECTORY -->
+        <section class="admin-view" id="view-subjects">
+          <div class="view-header">
+            <div>
+              <h2>BTEB Curriculum Subject Catalog</h2>
+              <p>Manage 5-digit course codes and subject titles synchronized with Supabase `bteb_subjects`.</p>
+            </div>
+            <div class="view-actions">
+              <button class="btn btn-emerald" id="btnAddSubjectBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                <span>Add Subject Code</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="admin-filter-bar">
+            <div class="search-input-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="text" id="subjectSearchInput" placeholder="Search subject code (e.g. 25931) or subject name..." />
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Subject Code</th>
+                    <th>Full Subject Title</th>
+                    <th>Curriculum</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="subjectsTbody">
+                  <!-- Injected dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 5: RESULT INGEST & CLOUD SYNC -->
+        
+      <!-- ===================================================================
+           VIEW: NOTICES MANAGER (REDESIGNED ADAPTIVE DESKTOP & MOBILE)
+           =================================================================== -->
+      <section class="admin-view" id="view-notices">
+        <div class="view-header">
+          <div>
+            <h2>Campus & BTEB Notice Manager</h2>
+            <p>Publish, pin, and manage official notices, exam schedules, and academic bulletins synced with Supabase.</p>
+          </div>
+          <div class="view-actions">
+            <button class="btn btn-emerald" id="btnAddNewNoticeModal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <span>+ Publish New Notice</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Notice KPI Stats Row -->
+        <div class="notice-stats-grid">
+          <div class="notice-stat-card">
+            <div class="notice-stat-icon bg-emerald">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <div class="notice-stat-info">
+              <span class="notice-stat-label">TOTAL NOTICES</span>
+              <strong class="notice-stat-value" id="noticeStatTotal">0</strong>
+            </div>
+          </div>
+
+          <div class="notice-stat-card">
+            <div class="notice-stat-icon bg-amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v8"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h20"/><path d="M20 22H4"/><path d="m19.07 10.93-1.41 1.41"/><circle cx="12" cy="18" r="2"/></svg>
+            </div>
+            <div class="notice-stat-info">
+              <span class="notice-stat-label">PINNED BULLETINS</span>
+              <strong class="notice-stat-value" id="noticeStatPinned">0</strong>
+            </div>
+          </div>
+
+          <div class="notice-stat-card">
+            <div class="notice-stat-icon bg-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </div>
+            <div class="notice-stat-info">
+              <span class="notice-stat-label">EXAM & URGENT</span>
+              <strong class="notice-stat-value" id="noticeStatUrgent">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filter & Search Toolbar -->
+        <div class="admin-filter-bar notice-filter-bar">
+          <div class="search-input-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="adminNoticeSearchInput" placeholder="Search notices by keyword, title, or announcement details..." />
+          </div>
+          <select id="adminNoticeCategoryFilter" class="filter-select">
+            <option value="all">All Categories</option>
+            <option value="Exam">Exam & Routine</option>
+            <option value="Urgent">Urgent Announcements</option>
+            <option value="Academic">Academic Calendar</option>
+            <option value="Registration">Registration & Form Fillup</option>
+            <option value="Holiday">Holiday Notices</option>
+          </select>
+          <select id="adminNoticePinnedFilter" class="filter-select">
+            <option value="all">All Pinned Status</option>
+            <option value="pinned">Pinned Bulletins Only 📌</option>
+            <option value="unpinned">Standard Bulletins</option>
+          </select>
+        </div>
+
+        <!-- Adaptive Notice Views (Desktop Table + Mobile Card Feed) -->
+        <div class="panel-card notice-panel-container">
+          
+          <!-- DESKTOP VIEW: Data Table (Auto active on >= 900px) -->
+          <div class="notice-desktop-table-wrap">
+            <div class="table-responsive">
+              <table class="admin-table notice-admin-table">
+                <thead>
+                  <tr>
+                    <th style="width: 140px;">Category</th>
+                    <th>Notice Title & Preview</th>
+                    <th style="width: 130px;">Published Date</th>
+                    <th style="width: 100px;">Priority</th>
+                    <th style="width: 140px; text-align:right;">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="adminNoticesTbody">
+                  <!-- Dynamically loaded -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- MOBILE VIEW: Interactive Glassmorphic Card Feed (Auto active on <= 899px) -->
+          <div class="notice-mobile-cards-feed" id="adminNoticesMobileFeed">
+            <!-- Dynamically loaded on mobile -->
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           VIEW: EXAM ROUTINES MANAGER
+           =================================================================== -->
+      <section class="admin-view" id="view-exam-routines">
+        <!-- ===================================================================
+             VIEW: DIPLOMA EXAM ROUTINES MANAGER (MATCHING SCREENSHOT 020613)
+             =================================================================== -->
+        <section class="admin-view" id="view-exam-routines">
+          <div class="view-header cand-desktop-header">
+            <div>
+              <h2>Diploma Exam Routines Manager</h2>
+              <p>Manage official semester final examination timetables synced with Supabase.</p>
+            </div>
+          </div>
+
+          <!-- Top 3 Action Cards (Upload, Add Schedule, Clear All) -->
+          <div class="routine-top-actions-grid">
+            <button class="routine-action-card" id="btnOpenUploadRoutineModal" onclick="openRoutineUploadModal()">
+              <div class="routine-action-icon bg-upload-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              </div>
+              <div class="routine-action-text">
+                <strong>Upload Routine</strong>
+                <span>(JSON)</span>
+              </div>
+            </button>
+
+            <button class="routine-action-card primary-emerald" id="btnAddNewRoutineModal" onclick="openRoutineEditModal()">
+              <div class="routine-action-icon bg-add-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </div>
+              <div class="routine-action-text">
+                <strong>+ Add Exam</strong>
+                <span>Schedule</span>
+              </div>
+            </button>
+
+            <button class="routine-action-card danger-clear" id="btnClearAllRoutines">
+              <div class="routine-action-icon bg-clear-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+              </div>
+              <div class="routine-action-text">
+                <strong>Clear All</strong>
+                <span>Routines</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Search & Filter Controls -->
+          <div class="routine-search-filter-section">
+            <div class="search-input-box routine-search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="text" id="adminRoutineSearchInput" placeholder="Search by subject code, title or exam date..." />
+            </div>
+            
+            <div class="routine-dropdown-row">
+              <select id="adminRoutineDeptFilter" class="filter-select routine-select">
+                <option value="all">All Technologies</option>
+                <option value="Computer">Computer (CST)</option>
+                <option value="Civil">Civil (CT)</option>
+                <option value="Electrical">Electrical (ET)</option>
+                <option value="Mechanical">Mechanical (MT)</option>
+                <option value="Electronics">Electronics (ENT)</option>
+                <option value="Mechatronics">Mechatronics (MCT)</option>
+                <option value="Food">Food (FT)</option>
+                <option value="RAC">RAC</option>
+                <option value="Common">Common</option>
+              </select>
+
+              <select id="adminRoutineSemFilter" class="filter-select routine-select">
+                <option value="all">All Semesters</option>
+                <option value="1st">1st Semester</option>
+                <option value="2nd">2nd Semester</option>
+                <option value="3rd">3rd Semester</option>
+                <option value="4th">4th Semester</option>
+                <option value="5th">5th Semester</option>
+                <option value="6th">6th Semester</option>
+                <option value="7th">7th Semester</option>
+                <option value="8th">8th Semester</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Section Subheader -->
+          <div class="routine-section-header-row">
+            <h3 class="routine-section-title">Exam Schedules</h3>
+            <div class="routine-total-badge">
+              <span class="total-label">Total</span>
+              <strong class="total-count" id="routineTotalCount">0</strong>
+            </div>
+          </div>
+
+          <!-- Dual Adaptive Views -->
+          <div class="panel-card routine-panel-container">
+            <!-- DESKTOP VIEW: Data Table (>= 900px) -->
+            <div class="routine-desktop-table-wrap">
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 140px;">Exam Date & Day</th>
+                      <th style="width: 160px;">Shift / Time</th>
+                      <th style="width: 110px;">Subject Code</th>
+                      <th>Subject Title</th>
+                      <th style="width: 120px;">Technology</th>
+                      <th style="width: 110px;">Semester</th>
+                      <th style="width: 130px; text-align:right;">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminExamRoutinesTbody">
+                    <!-- Dynamically loaded -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- MOBILE VIEW: Exact Cards Feed (<= 899px) -->
+            <div class="routine-mobile-cards-feed" id="adminExamRoutinesMobileFeed">
+              <!-- Dynamically rendered mobile cards -->
+            </div>
+          </div>
+        </section>
+      
+      <!-- ===================================================================
+           VIEW: BOOKLIST & SYLLABUS MANAGER
+           =================================================================== -->
+      <section class="admin-view" id="view-books">
+        <div class="view-header">
+          <div>
+            <h2>Curriculum Booklist & Syllabus Manager</h2>
+            <p>Manage official polytechnic textbooks, credit hours, marks distributions, and subject codes synced with student portal.</p>
+          </div>
+          <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
+            <button class="btn btn-secondary" id="btnOpenUploadBookModal" onclick="openBookUploadModal()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              <span>📥 Upload Booklist (JSON)</span>
+            </button>
+            <button class="btn btn-emerald" id="btnAddNewBookModal" onclick="openBookModal()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <span>+ Add New Textbook</span>
+            </button>
+            <button class="btn btn-secondary" id="btnClearAllBooks" style="color:#ef4444;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+              <span>Clear All Books</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="admin-filter-bar">
+          <div class="search-input-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="adminBookSearchInput" placeholder="Search by book title or 5-digit subject code..." />
+          </div>
+          <select id="adminBookDeptFilter" class="filter-select">
+            <option value="all">All Technologies</option>
+            <option value="Computer">Computer (CST)</option>
+            <option value="Civil">Civil (CT)</option>
+            <option value="Electrical">Electrical (ET)</option>
+            <option value="Mechanical">Mechanical (MT)</option>
+            <option value="Electronics">Electronics (ENT)</option>
+            <option value="Common">Common Curriculum</option>
+          </select>
+          <select id="adminBookSemFilter" class="filter-select">
+            <option value="all">All Semesters</option>
+            <option value="1st">1st Semester</option>
+            <option value="2nd">2nd Semester</option>
+            <option value="3rd">3rd Semester</option>
+            <option value="4th">4th Semester</option>
+            <option value="5th">5th Semester</option>
+            <option value="6th">6th Semester</option>
+            <option value="7th">7th Semester</option>
+            <option value="8th">8th Semester</option>
+          </select>
+        </div>
+
+        <div class="panel-card">
+          <div class="table-responsive">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Subject Code</th>
+                  <th>Book / Subject Title</th>
+                  <th>Technology</th>
+                  <th>Semester</th>
+                  <th>Probidhan</th>
+                  <th>Credits (T/P/C)</th>
+                  <th>Total Marks</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="adminBooksTbody">
+                <!-- Populated via admin.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin-view" id="view-sync">
+          <div class="view-header">
+            <div>
+              <h2>Result Ingest & Supabase Cloud Sync</h2>
+              <p>Upload new result batches, synchronize with Supabase PostgreSQL, and verify data consistency.</p>
+            </div>
+          </div>
+
+          <div class="sync-grid-admin">
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>Direct File Ingest (JSON / CSV)</h3>
+                <span class="badge-tag">DRAG & DROP</span>
+              </div>
+              <div class="upload-dropzone" id="adminDropzone">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="drop-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <div class="drop-title">Drop <code>converted_results.json</code> or CSV here</div>
+                <p>Files generated by <code>process_bteb_pdf.py</code> will be merged and uploaded to Supabase automatically.</p>
+                <input type="file" id="adminFileInput" accept=".json,.csv" style="display: none;" />
+                <button class="btn btn-secondary" id="btnAdminBrowseFile">Select File from Computer</button>
+              </div>
+
+              <div class="progress-wrap" id="adminUploadProgress" style="display: none;">
+                <div class="progress-bar-track">
+                  <div class="progress-bar-fill" id="adminProgressBar" style="width: 0%;"></div>
+                </div>
+                <div class="progress-status-text" id="adminProgressStatus">Processing batch...</div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>1-Click Full Supabase Synchronization</h3>
+                <span class="badge-tag bg-emerald">CLOUD</span>
+              </div>
+              <p style="color: var(--text-secondary); font-size: 0.88rem; line-height: 1.5; margin-bottom: 1.25rem;">
+                Trigger a complete background synchronization of all local records into Supabase PostgreSQL Cloud tables (`institutes`, `candidates`, `semester_results`, `rescrutiny_records`).
+              </p>
+              <button class="btn btn-emerald" id="btnTriggerFullSync" style="width: 100%; justify-content: center; height: 46px;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+                <span>Synchronize All Tables to Supabase</span>
+              </button>
+
+              <div class="sync-logs-box" id="adminSyncLogsBox">
+                <div class="log-line">Ready for sync command.</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 6: AUDIT LOGS -->
+        <section class="admin-view" id="view-audit">
+          <div class="view-header">
+            <div>
+              <h2>Audit Logs & Security Stream</h2>
+              <p>Tamper-proof audit logs recorded in Supabase `admin_audit_logs` table.</p>
+            </div>
+            <div class="view-actions">
+              <button class="btn btn-secondary" id="btnRefreshAuditLogs">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+                <span>Refresh Logs</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Timestamp</th>
+                    <th>Administrator</th>
+                    <th>Action Taken</th>
+                    <th>Event Details</th>
+                    <th>IP / Origin</th>
+                  </tr>
+                </thead>
+                <tbody id="auditLogsTbody">
+                  <!-- Injected dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- =========================================================================
+       3. EDIT / ADD CANDIDATE MODAL
+       ========================================================================= -->
+  <div class="modal-backdrop" id="candidateModal" style="display: none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="candModalTitle">Edit Candidate Record</h3>
+        <button class="modal-close" id="btnCloseCandModal">✕</button>
+      </div>
+      <form id="candEditForm" class="modal-form" onsubmit="return false;">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Student Roll (6-Digit)</label>
+            <input type="text" id="editRoll" required maxlength="8" />
+          </div>
+          <div class="form-group">
+            <label>Academic Status</label>
+            <select id="editStatus">
+              <option value="PASSED">PASSED</option>
+              <option value="REFERRED">REFERRED</option>
+              <option value="RESULT UNCHANGED (VALID)">RESULT UNCHANGED (VALID)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Institute Name</label>
+            <input type="text" id="editInstitute" required />
+          </div>
+          <div class="form-group">
+            <label>Institute Code</label>
+            <input type="text" id="editInstCode" placeholder="e.g. 11044" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>District</label>
+            <input type="text" id="editDistrict" placeholder="e.g. Dhaka" />
+          </div>
+          <div class="form-group">
+            <label>Final CGPA (if graduated)</label>
+            <input type="number" id="editCgpa" step="0.01" min="0" max="4.00" placeholder="e.g. 3.60" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Referred Subjects (Comma Separated, e.g. 25931(T), 28541(T))</label>
+          <input type="text" id="editReferredSubjects" placeholder="25931(T), 28541(T)" />
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" id="btnCancelCandModal">Cancel</button>
+          <button type="submit" class="btn btn-emerald" id="btnSaveCandidate">Save Changes to Supabase</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  
+
+  <!-- NOTICE CREATE / EDIT MODAL -->
+  <div class="admin-modal-backdrop" id="noticeCreateModal" style="display: none;">
+    <div class="admin-modal-box">
+      <div class="modal-header">
+        <h3 id="noticeModalHeading">Publish New Notice</h3>
+        <button class="btn-close-modal" id="btnCloseNoticeEditModal">✕</button>
+      </div>
+
+      <form id="noticeSaveForm" class="modal-form">
+        <div class="form-group">
+          <label>Notice Title</label>
+          <input type="text" id="adminNoticeTitle" class="form-input" required placeholder="e.g. 7th Semester Midterm Examination Schedule">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Category</label>
+            <select id="adminNoticeCategory" class="form-input">
+              <option value="Exam">Exam & Routine</option>
+              <option value="Urgent">Urgent Announcement</option>
+              <option value="Academic">Academic Calendar</option>
+              <option value="Registration">Registration & Form Fillup</option>
+              <option value="Holiday">Holiday Notice</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Pin to Top of Notice Board</label>
+            <select id="adminNoticePinned" class="form-input">
+              <option value="false">No (Standard Notice)</option>
+              <option value="true">Yes 📌 (Pin to Top)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Detailed Announcement Text</label>
+          <textarea id="adminNoticeDescription" class="form-input" rows="5" required placeholder="Write detailed notice description for students..."></textarea>
+        </div>
+
+        <div class="modal-actions-row">
+          <button type="button" class="btn btn-secondary" id="btnCancelNoticeEditModal">Cancel</button>
+          <button type="submit" class="btn btn-accent">Publish & Sync to Supabase</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- NOTICE VIEW DETAILS MODAL -->
+  <div class="modal-backdrop" id="noticeViewModal" style="display: none;">
+    <div class="modal-card" style="max-width: 600px;">
+      <div class="modal-header">
+        <div style="display:flex; align-items:center; gap:0.5rem;">
+          <span id="viewNoticeCategoryBadge" class="table-tag tag-passed">Exam</span>
+          <span id="viewNoticePinnedBadge" style="display:none; font-size:0.75rem; background:rgba(245,158,11,0.2); color:#f59e0b; padding:0.2rem 0.5rem; border-radius:4px; font-weight:700;">📌 Pinned</span>
+        </div>
+        <button class="modal-close" id="btnCloseNoticeViewModal">✕</button>
+      </div>
+      <div class="modal-body" style="display:flex; flex-direction:column; gap:1rem; padding-top:0.5rem;">
+        <h3 id="viewNoticeTitle" style="font-size:1.15rem; font-weight:800; color:var(--text-primary); line-height:1.35;"></h3>
+        <div style="display:flex; align-items:center; gap:0.5rem; font-size:0.78rem; color:var(--text-muted);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px; height:14px;"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" y1="2" y2="6"/><line x1="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+          <span>Published on <strong id="viewNoticeDate" style="color:var(--text-secondary);"></strong></span>
+        </div>
+        <div style="background:var(--bg-input); border:1px solid var(--border-card); border-radius:var(--radius-md); padding:1rem; color:var(--text-secondary); font-size:0.88rem; line-height:1.6; white-space:pre-wrap;" id="viewNoticeContent"></div>
+      </div>
+      <div class="modal-actions" style="margin-top:1.25rem;">
+        <button type="button" class="btn btn-secondary" id="btnCopyNoticeText">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+          <span>Copy Text</span>
+        </button>
+        <button type="button" class="btn btn-emerald" id="btnEditFromViewNotice">
+          <span>Edit Notice</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- BOOKLIST CREATE / EDIT MODAL -->
+  <div class="modal-backdrop" id="bookEditModal" style="display: none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="bookModalHeading">Add / Edit Curriculum Textbook</h3>
+        <button class="modal-close" id="btnCloseBookEditModal">✕</button>
+      </div>
+
+      <form id="bookSaveForm" class="modal-form">
+        <input type="hidden" id="adminBookId">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Subject Code (5-Digit)</label>
+            <input type="text" id="adminBookCode" class="form-input" required placeholder="e.g. 28551" maxlength="5">
+          </div>
+          <div class="form-group">
+            <label>Probidhan Regulation</label>
+            <select id="adminBookProbidhan" class="form-input">
+              <option value="2022">Probidhan 2022</option>
+              <option value="2016">Probidhan 2016</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Book / Subject Title</label>
+          <input type="text" id="adminBookTitle" class="form-input" required placeholder="e.g. Application Development Using Java">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Technology / Department</label>
+            <select id="adminBookDept" class="form-input">
+              <option value="Computer">Computer Technology (CST)</option>
+              <option value="Civil">Civil Technology (CT)</option>
+              <option value="Electrical">Electrical Technology (ET)</option>
+              <option value="Mechanical">Mechanical Technology (MT)</option>
+              <option value="Electronics">Electronics Technology (ENT)</option>
+              <option value="Architecture">Architecture</option>
+              <option value="Common">Common Curriculum</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Semester</label>
+            <select id="adminBookSem" class="form-input">
+              <option value="1st">1st Semester</option>
+              <option value="2nd">2nd Semester</option>
+              <option value="3rd">3rd Semester</option>
+              <option value="4th">4th Semester</option>
+              <option value="5th">5th Semester</option>
+              <option value="6th">6th Semester</option>
+              <option value="7th">7th Semester</option>
+              <option value="8th">8th Semester</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Theory Credit (T)</label>
+            <input type="number" id="adminBookTheoryCredit" class="form-input" value="3" min="0" max="10">
+          </div>
+          <div class="form-group">
+            <label>Practical Credit (P)</label>
+            <input type="number" id="adminBookPracticalCredit" class="form-input" value="3" min="0" max="12">
+          </div>
+          <div class="form-group">
+            <label>Total Credit (C)</label>
+            <input type="number" id="adminBookTotalCredit" class="form-input" value="4" min="1" max="15">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Total Evaluation Marks</label>
+          <input type="number" id="adminBookTotalMarks" class="form-input" value="200" min="50" max="500">
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" id="btnCancelBookEditModal">Cancel</button>
+          <button type="submit" class="btn btn-emerald">Save Textbook & Sync Supabase</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  
+
+  <!-- BOOKLIST JSON UPLOAD MODAL -->
+  <div class="modal-backdrop" id="bookUploadJsonModal" style="display: none;">
+    <div class="modal-card" style="max-width: 680px;">
+      <div class="modal-header">
+        <div>
+          <h3>Upload Curriculum Booklist (JSON Format)</h3>
+          <p style="font-size:0.78rem; color:var(--text-muted); margin-top:0.25rem;">
+            Upload semester JSON files (e.g. <code>semester_1.json</code>) or catalog JSON to sync syllabus and subjects.
+          </p>
+        </div>
+        <button class="modal-close" id="btnCloseBookUploadModal">✕</button>
+      </div>
+
+      <div class="modal-body" style="display:flex; flex-direction:column; gap:1.25rem;">
+        
+        <!-- 1-Click Fast Import from Local Directory -->
+        <div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.25); border-radius:var(--radius-md); padding:1rem; display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap;">
+          <div>
+            <strong style="color:#10b981; font-size:0.88rem;">⚡ 1-Click Local Directory Auto-Import</strong>
+            <p style="font-size:0.75rem; color:var(--text-secondary); margin-top:0.2rem;">
+              Found 48 JSON semester files in <code>C:\Users\exten\Downloads\Booklist</code> (316 subjects).
+            </p>
+          </div>
+          <button class="btn btn-emerald" id="btnScanLocalBooklistDir">
+            <span>Scan & Import All 48 Files</span>
+          </button>
+        </div>
+
+        <!-- Drag & Drop Multiple Upload Zone -->
+        <div class="upload-dropzone" id="bookJsonDropzone" style="padding:2rem 1.25rem; border:2px dashed #10b981; background:rgba(16,185,129,0.03); transition:all 0.2s ease;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="drop-icon" style="width:48px; height:48px; color:#10b981; margin-bottom:0.5rem;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          <div class="drop-title" style="font-size:1.05rem; font-weight:700; color:var(--text-primary);">Drop One or Multiple JSON Files Here</div>
+          <p style="font-size:0.8rem; color:var(--text-secondary); margin:0.35rem 0 1rem 0;">
+            Drag & drop all semester files (e.g. <code>semester_1.json</code> to <code>semester_8.json</code>) or select multiple files at once.
+          </p>
+          <input type="file" id="bookJsonFileInput" accept=".json" style="display: none;" multiple />
+          <button class="btn btn-emerald" id="btnBrowseBookJson" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px; height:16px; margin-right:4px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <span>Select Multiple JSON Files (Ctrl / Shift + Click)</span>
+          </button>
+        </div>
+
+        <!-- Dropped Files Batch Chips -->
+        <div id="droppedFilesContainer" style="display:none; max-height:160px; overflow-y:auto; background:var(--bg-input); border:1px solid var(--border-card); border-radius:var(--radius-md); padding:0.75rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+            <strong style="font-size:0.8rem; color:var(--text-primary);">Selected Files in Batch (<span id="batchFilesCount">0</span>):</strong>
+            <button type="button" id="btnClearBatchFiles" style="background:none; border:none; color:#ef4444; font-size:0.75rem; cursor:pointer; font-weight:600;">Clear All</button>
+          </div>
+          <div id="droppedFilesList" style="display:flex; flex-direction:column; gap:0.35rem;"></div>
+        </div>
+
+        <!-- Or Paste Raw JSON -->
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+            <label style="font-size:0.8rem; font-weight:700; color:var(--text-secondary);">Or Paste JSON Content Directly:</label>
+            <span id="jsonFormatBadge" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--text-muted);">JSON Format</span>
+          </div>
+          <textarea id="bookJsonPasteArea" class="form-input" rows="5" placeholder='Paste JSON here (e.g. {"technology_name": "Electrical Technology", "regulation": "2022", "semester_number": 1, "subjects": [...]})' style="font-family:var(--font-mono); font-size:0.78rem; resize:vertical;"></textarea>
+        </div>
+
+        <!-- Upload Preview Strip -->
+        <div id="bookUploadPreviewBox" style="display:none; background:var(--bg-input); border:1px solid var(--border-card); border-radius:var(--radius-md); padding:0.85rem;">
+          <div style="font-size:0.82rem; font-weight:700; color:#10b981; margin-bottom:0.25rem;">Preview Detected Data:</div>
+          <div id="bookUploadPreviewText" style="font-size:0.75rem; color:var(--text-secondary); font-family:var(--font-mono);"></div>
+        </div>
+
+        <div class="modal-actions" style="margin-top:0.5rem;">
+          <button type="button" class="btn btn-secondary" id="btnCancelBookUploadModal">Cancel</button>
+          <button type="button" class="btn btn-emerald" id="btnExecuteBookJsonUpload">
+            <span>Upload & Synchronize Books</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ROUTINE JSON UPLOAD MODAL -->
+  <div class="modal-backdrop" id="routineUploadJsonModal" style="display: none;">
+    <div class="modal-card" style="max-width: 680px;">
+      <div class="modal-header">
+        <div>
+          <h3>Upload Exam Routine (JSON Format)</h3>
+          <p style="font-size:0.78rem; color:var(--text-muted); margin-top:0.25rem;">
+            Upload semester exam routine files (e.g. <code>semester_1.json</code> or <code>full_routine.json</code>) to sync student exam schedules.
+          </p>
+        </div>
+        <button class="modal-close" id="btnCloseRoutineUploadModal">✕</button>
+      </div>
+
+      <div class="modal-body" style="display:flex; flex-direction:column; gap:1.25rem;">
+        
+        <!-- 1-Click Fast Import from Local Directory -->
+        <div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.25); border-radius:var(--radius-md); padding:1rem; display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap;">
+          <div>
+            <strong style="color:#10b981; font-size:0.88rem;">⚡ 1-Click Local Directory Auto-Import</strong>
+            <p style="font-size:0.75rem; color:var(--text-secondary); margin-top:0.2rem;">
+              Found 49 JSON routine files in <code>C:\Users\exten\Downloads\Exam_Routine_2025</code>.
+            </p>
+          </div>
+          <button class="btn btn-emerald" id="btnScanLocalRoutineDir">
+            <span>Scan & Import All Routine Files</span>
+          </button>
+        </div>
+
+        <!-- Drag & Drop Multiple Upload Zone -->
+        <div class="upload-dropzone" id="routineJsonDropzone" style="padding:2rem 1.25rem; border:2px dashed #10b981; background:rgba(16,185,129,0.03); transition:all 0.2s ease;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="drop-icon" style="width:48px; height:48px; color:#10b981; margin-bottom:0.5rem;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          <div class="drop-title" style="font-size:1.05rem; font-weight:700; color:var(--text-primary);">Drop One or Multiple Routine JSON Files Here</div>
+          <p style="font-size:0.8rem; color:var(--text-secondary); margin:0.35rem 0 1rem 0;">
+            Drag & drop all semester routine files (e.g. <code>semester_1.json</code> to <code>semester_7.json</code>) or select multiple files at once.
+          </p>
+          <input type="file" id="routineJsonFileInput" accept=".json" style="display: none;" multiple />
+          <button class="btn btn-emerald" id="btnBrowseRoutineJson" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px; height:16px; margin-right:4px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <span>Select Multiple Routine JSON Files</span>
+          </button>
+        </div>
+
+        <!-- Dropped Files Batch Chips -->
+        <div id="droppedRoutineFilesContainer" style="display:none; max-height:160px; overflow-y:auto; background:var(--bg-input); border:1px solid var(--border-card); border-radius:var(--radius-md); padding:0.75rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+            <strong style="font-size:0.8rem; color:var(--text-primary);">Selected Routine Files in Batch (<span id="batchRoutineFilesCount">0</span>):</strong>
+            <button type="button" id="btnClearBatchRoutineFiles" style="background:none; border:none; color:#ef4444; font-size:0.75rem; cursor:pointer; font-weight:600;">Clear All</button>
+          </div>
+          <div id="droppedRoutineFilesList" style="display:flex; flex-direction:column; gap:0.35rem;"></div>
+        </div>
+
+        <!-- Or Paste Raw JSON -->
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+            <label style="font-size:0.8rem; font-weight:700; color:var(--text-secondary);">Or Paste Routine JSON Directly:</label>
+            <span style="font-size:0.72rem; font-family:var(--font-mono); color:var(--text-muted);">JSON Format</span>
+          </div>
+          <textarea id="routineJsonPasteArea" class="form-input" rows="5" placeholder='Paste Routine JSON here (e.g. {"technology_name": "Computer Technology", "semester_title": "5th Semester", "exams": [...]})' style="font-family:var(--font-mono); font-size:0.78rem; resize:vertical;"></textarea>
+        </div>
+
+        <!-- Upload Preview Strip -->
+        <div id="routineUploadPreviewBox" style="display:none; background:var(--bg-input); border:1px solid var(--border-card); border-radius:var(--radius-md); padding:0.85rem;">
+          <div style="font-size:0.82rem; font-weight:700; color:#10b981; margin-bottom:0.25rem;">Preview Detected Routine Data:</div>
+          <div id="routineUploadPreviewText" style="font-size:0.75rem; color:var(--text-secondary); font-family:var(--font-mono);"></div>
+        </div>
+
+        <div class="modal-actions" style="margin-top:0.5rem;">
+          <button type="button" class="btn btn-secondary" id="btnCancelRoutineUploadModal">Cancel</button>
+          <button type="button" class="btn btn-emerald" id="btnExecuteRoutineJsonUpload">
+            <span>Upload & Synchronize Routines</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ROUTINE MANUAL EDIT / ADD MODAL -->
+  <div class="modal-backdrop" id="routineEditModal" style="display: none;">
+    <div class="modal-card" style="max-width: 600px;">
+      <div class="modal-header">
+        <h3 id="routineModalTitle">Add Exam Schedule</h3>
+        <button class="modal-close" id="btnCloseRoutineEditModal">✕</button>
+      </div>
+      <form id="routineSaveForm" class="modal-body">
+        <input type="hidden" id="adminRoutineId" />
+
+        <div class="form-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+          <div class="form-group">
+            <label>Exam Date (YYYY-MM-DD)</label>
+            <input type="date" id="adminRoutineDate" class="form-input" required />
+          </div>
+          <div class="form-group">
+            <label>Day of Week</label>
+            <select id="adminRoutineDay" class="form-input">
+              <option value="Thursday">Thursday</option>
+              <option value="Sunday">Sunday</option>
+              <option value="Monday">Monday</option>
+              <option value="Tuesday">Tuesday</option>
+              <option value="Wednesday">Wednesday</option>
+              <option value="Saturday">Saturday</option>
+              <option value="Friday">Friday</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+          <div class="form-group">
+            <label>Shift</label>
+            <select id="adminRoutineShift" class="form-input">
+              <option value="Morning (10:00 AM)">Morning (10:00 AM)</option>
+              <option value="Afternoon (02:00 PM)">Afternoon (02:00 PM)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Time Slot</label>
+            <input type="text" id="adminRoutineTimeSlot" class="form-input" value="10:00 AM - 01:00 PM" required />
+          </div>
+        </div>
+
+        <div class="form-grid" style="display:grid; grid-template-columns:1fr 2fr; gap:1rem;">
+          <div class="form-group">
+            <label>Subject Code</label>
+            <input type="text" id="adminRoutineCode" class="form-input" placeholder="e.g. 28551" required />
+          </div>
+          <div class="form-group">
+            <label>Subject Title</label>
+            <input type="text" id="adminRoutineTitle" class="form-input" placeholder="e.g. Application Development Using Java" required />
+          </div>
+        </div>
+
+        <div class="form-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+          <div class="form-group">
+            <label>Technology</label>
+            <select id="adminRoutineDept" class="form-input">
+              <option value="Computer">Computer (CST)</option>
+              <option value="Civil">Civil (CT)</option>
+              <option value="Electrical">Electrical (ET)</option>
+              <option value="Mechanical">Mechanical (MT)</option>
+              <option value="Electronics">Electronics (ENT)</option>
+              <option value="Mechatronics">Mechatronics (MCT)</option>
+              <option value="Food">Food (FT)</option>
+              <option value="RAC">RAC</option>
+              <option value="Common">Common</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Semester</label>
+            <select id="adminRoutineSem" class="form-input">
+              <option value="1st">1st Semester</option>
+              <option value="2nd">2nd Semester</option>
+              <option value="3rd">3rd Semester</option>
+              <option value="4th">4th Semester</option>
+              <option value="5th">5th Semester</option>
+              <option value="6th">6th Semester</option>
+              <option value="7th">7th Semester</option>
+              <option value="8th">8th Semester</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="modal-actions" style="margin-top:1rem;">
+          <button type="button" class="btn btn-secondary" id="btnCancelRoutineEditModal">Cancel</button>
+          <button type="submit" class="btn btn-emerald">Save Schedule & Sync Supabase</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
